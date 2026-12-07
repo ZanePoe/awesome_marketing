@@ -1,0 +1,43 @@
+repo,name,category,scope,baseline,license,license_status,stars,commits_30d,commits_90d,last_commit_at,maintenance_tier,score,as_of
+coreyhaines31/marketingskills,Marketing Skills,skills,core,False,MIT,verified,64849,270,1208,2026-12-06T21:58:05Z,0,98.38,2026-12-07T08:17:04+00:00
+twentyhq/twenty,Twenty,crm_email,core,False,AGPL-3.0 + 企业文件商业许可 + 部分 MIT,custom,61960,1954,4768,2026-12-07T08:06:39Z,0,98.33,2026-12-07T08:17:04+00:00
+mvanhorn/last30days-skill,Last 30 Days,social_data,core,False,MIT,verified,81610,284,501,2026-12-02T23:03:27Z,0,98.11,2026-12-07T08:17:04+00:00
+gitroomhq/postiz-app,Postiz,publishing,core,False,AGPL-3.0,verified,43210,311,934,2026-12-07T06:29:10Z,0,97.06,2026-12-07T08:17:04+00:00
+dgtlmoon/changedetection.io,changedetection.io,social_data,adjacent,False,Apache-2.0,verified,36262,188,465,2026-12-06T21:43:51Z,0,95.95,2026-12-07T08:17:04+00:00
+umami-software/umami,Umami,analytics,core,False,MIT,verified,40642,96,428,2026-12-03T01:22:02Z,0,94.84,2026-12-07T08:17:04+00:00
+AgriciDaniel/claude-seo,Claude SEO,seo_geo,core,False,MIT,verified,34979,312,563,2026-12-01T02:24:55Z,0,94.67,2026-12-07T08:17:04+00:00
+Evil0ctal/Douyin_TikTok_Download_API,Douyin/TikTok Download API,social_data,core,False,Apache-2.0,verified,21783,73,494,2026-12-06T07:26:03Z,0,94.35,2026-12-07T08:17:04+00:00
+dubinc/dub.link,Dub Links,analytics,core,False,AGPL-3.0 + ee 目录商业许可,custom,25256,1,1506,2026-12-03T20:32:56Z,0,94.27,2026-12-07T08:17:04+00:00
+nexu-io/openmotion,OpenMotion,automation,adjacent,False,Apache-2.0,verified,19012,897,905,2026-12-07T05:26:12Z,0,94.2,2026-12-07T08:17:04+00:00
+knadh/listmonk,listmonk,crm_email,core,False,AGPL-3.0,verified,24601,92,351,2026-12-05T11:40:43Z,0,92.63,2026-12-07T08:17:04+00:00
+mautic/mautic,Mautic,crm_email,core,False,GPL-3.0-or-later,verified,11179,1214,2633,2026-12-06T19:45:40Z,0,92.24,2026-12-07T08:17:04+00:00
+woocommerce/woocommerce,WooCommerce,commerce,core,False,GPL-2.0,verified,10623,642,1885,2026-12-07T07:54:12Z,0,92.21,2026-12-07T08:17:04+00:00
+plausible/analytics,Plausible Analytics,analytics,core,False,AGPL-3.0,verified,30040,86,226,2026-12-07T08:03:23Z,0,91.36,2026-12-07T08:17:04+00:00
+Panniantong/Agent-Reach,Agent Reach,social_data,core,False,MIT,verified,117726,36,163,2026-11-24T12:25:15Z,0,90.39,2026-12-07T08:17:04+00:00
+ZJU-REAL/Easel,Easel,social_data,core,False,Apache-2.0,verified,5230,49,453,2026-12-07T04:15:02Z,0,89.15,2026-12-07T08:17:04+00:00
+pimcore/pimcore,Pimcore,commerce,core,False,POCL（Pimcore Open Core License）,source_available,3895,188,484,2026-12-06T23:07:08Z,0,88.44,2026-12-07T08:17:04+00:00
+saleor/saleor,Saleor,commerce,core,False,BSD-3-Clause,verified,23639,17,79,2026-12-04T10:02:13Z,0,83.86,2026-12-07T08:17:04+00:00
+yikart/AiToEarn,AiToEarn,publishing,core,False,MIT,verified,29117,28,60,2026-12-04T08:54:13Z,0,83.05,2026-12-07T08:17:04+00:00
+yaojingang/GEOInflow,GEOInflow,seo_geo,core,False,MIT,verified,897,16,518,2026-12-01T13:42:38Z,0,82.07,2026-12-07T08:17:04+00:00
+JoeanAmier/XHS-Downloader,XHS-Downloader,social_data,core,False,GPL-3.0,verified,13546,11,33,2026-12-06T02:35:54Z,0,77.57,2026-12-07T08:17:04+00:00
+YILS-LIN/short-video-factory,Short Video Factory,automation,core,False,AGPL-3.0,verified,6408,22,46,2026-12-04T08:41:18Z,0,76.32,2026-12-07T08:17:04+00:00
+langchain-ai/social-media-agent,Social Media Agent,automation,core,False,MIT,verified,3081,15,71,2026-12-04T07:12:53Z,0,76.16,2026-12-07T08:17:04+00:00
+indranilbanerjee/digital-marketing-pro,Digital Marketing Pro,skills,core,False,AGPL-3.0,verified,1008,46,112,2026-12-02T20:12:53Z,0,74.43,2026-12-07T08:17:04+00:00
+dreammis/social-auto-upload,social-auto-upload,publishing,core,False,MIT,verified,17321,5,21,2026-11-27T03:07:42Z,0,73.63,2026-12-07T08:17:04+00:00
+beikeshop/beikeshop,BeikeShop,commerce,core,False,自定义商业限制,custom,1999,5,26,2026-12-01T02:19:11Z,0,68.29,2026-12-07T08:17:04+00:00
+ALwrity/ALwrity,ALwrity,automation,core,False,MIT（仅 README 徽章，无 LICENSE 文件）,unverified,1235,2,21,2026-11-30T05:41:54Z,0,65.24,2026-12-07T08:17:04+00:00
+yuzushi-dev/hermes-seo,Hermes SEO,seo_geo,core,False,MIT,verified,131,0,211,2026-10-22T15:42:23Z,0,62.17,2026-12-07T08:17:04+00:00
+naxiaoduo/1000UserGuide,1000UserGuide,resources,adjacent,False,Apache-2.0（仅 README 徽章，无 LICENSE 文件）,unverified,4172,4,5,2026-11-19T12:53:51Z,0,59.56,2026-12-07T08:17:04+00:00
+yanhua1010/self-media-content-workflow,Self-media Content Workflow,skills,core,False,MIT,verified,763,7,23,2026-11-09T10:54:15Z,0,59.3,2026-12-07T08:17:04+00:00
+feichanggege/ecommerce-visual-copywriting-skill,E-commerce Visual Copywriting,skills,core,False,MIT,verified,1666,0,13,2026-10-30T03:59:50Z,0,56.99,2026-12-07T08:17:04+00:00
+leaperone/MultiPost-Extension,MultiPost Extension,publishing,core,False,Apache-2.0,verified,3974,0,7,2026-10-24T15:29:46Z,0,55.89,2026-12-07T08:17:04+00:00
+oil-oil/oil-tone,Oil Tone,skills,core,False,MIT,verified,290,5,8,2026-11-28T03:57:02Z,0,54.66,2026-12-07T08:17:04+00:00
+BeatAPI/BeatGEO,BeatGEO,seo_geo,core,False,MIT,verified,64,14,19,2026-11-30T08:21:28Z,0,54.5,2026-12-07T08:17:04+00:00
+yuwen-cool/yuwen-publish-precheck,Publish Precheck,skills,core,False,MIT,verified,827,0,4,2026-10-08T09:53:26Z,0,45.25,2026-12-07T08:17:04+00:00
+ScrapeCreators/social-media-research-skills,Social Media Research Skills,skills,core,False,MIT,verified,8966,0,0,2026-08-26T17:26:01Z,1,39.61,2026-12-07T08:17:04+00:00
+garmeeh/next-seo,Next SEO,seo_geo,adjacent,False,MIT,verified,8549,0,0,2026-07-29T19:23:40Z,1,37.32,2026-12-07T08:17:04+00:00
+Billionmail/BillionMail,BillionMail,crm_email,core,False,AGPL-3.0,verified,16524,0,0,2026-06-11T06:42:43Z,1,37.16,2026-12-07T08:17:04+00:00
+aigclink/geolook,geolook,seo_geo,core,False,MIT,verified,845,0,0,2026-08-10T11:16:54Z,1,30.09,2026-12-07T08:17:04+00:00
+goenning/google-indexing-script,Google Indexing Script,seo_geo,core,False,MIT,verified,7721,0,0,2024-10-10T18:39:11Z,2,31.11,2026-12-07T08:17:04+00:00
+ericciarla/trendFinder,trendFinder,social_data,core,False,MIT,verified,4133,0,0,2025-02-17T00:10:51Z,2,28.95,2026-12-07T08:17:04+00:00
+vercel/commerce,Next.js Commerce,commerce,core,False,MIT,verified,14304,0,1,2026-10-19T17:00:02Z,3,51.71,2026-12-07T08:17:04+00:00

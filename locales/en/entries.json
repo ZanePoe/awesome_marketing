@@ -1,0 +1,296 @@
+{
+  "indranilbanerjee/digital-marketing-pro": {
+    "name": "Digital Marketing Pro",
+    "description": "An open-source digital marketing operating-system skill covering strategy, SEO, AEO/GEO, paid media, content, CRM and analytics.",
+    "boundary": "The skill supplies processes and checklists, not live ad accounts, attribution data or legal review; outcomes need validation against your own data, and examples are the author method.",
+    "license_label": "AGPL-3.0",
+    "license_note": "Repo LICENSE identified as AGPL-3.0; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "feichanggege/ecommerce-visual-copywriting-skill": {
+    "name": "E-commerce Visual Copywriting",
+    "description": "An e-commerce visual and copy SOP skill for product images, PDP and A+ pages.",
+    "boundary": "Output depends on image models and licensed brand assets; platform image rules, fonts and model likeness rights need separate checks; no conversion lift is guaranteed.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "coreyhaines31/marketingskills": {
+    "name": "Marketing Skills",
+    "description": "A marketing skill collection for Claude Code, Codex and other agents covering CRO, copywriting, SEO, analytics and growth engineering.",
+    "boundary": "The skills supply processes and templates, not ad budget, brand strategy or legal review; example metrics and outcomes are author claims and were not independently retested. A host agent with Skills support is required.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "oil-oil/oil-tone": {
+    "name": "Oil Tone",
+    "description": "A writing skill that keeps Chinese and English drafts and product copy in a specific author voice: truthful, clear and natural.",
+    "boundary": "It is a tone and editing rule set, not fact-checking or translation certification; fitting a personal style needs samples and the result is subjective.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "yuwen-cool/yuwen-publish-precheck": {
+    "name": "Publish Precheck",
+    "description": "A pre-publish compliance skill that flags risky lines for Douyin, Xiaohongshu and WeChat Channels, cites official rules and suggests fixes.",
+    "boundary": "It does not guarantee approval and does not teach evasion; the rule base and official quotations age, platform review remains the final decision, and the local rule base needs maintenance.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "yanhua1010/self-media-content-workflow": {
+    "name": "Self-media Content Workflow",
+    "description": "A modular, tool-agnostic social content skill covering topic selection, trend research, platform-native copy, publishing and analysis.",
+    "boundary": "The workflow is not tied to a specific model or publishing tool; platform copy rules and account strategy change by platform; examples reflect the author practice and were not benchmarked.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "ScrapeCreators/social-media-research-skills": {
+    "name": "Social Media Research Skills",
+    "description": "Agent skills for social research: outlier posts, comment mining, competitor teardowns and ad-library lookup.",
+    "boundary": "Data sources and ad-library access are limited by platform terms and API quotas; findings depend on the sample and platform visibility and are not a full market view.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "Panniantong/Agent-Reach": {
+    "name": "Agent Reach",
+    "description": "A CLI/MCP that lets agents read and search X, Reddit, YouTube, GitHub, Bilibili, Xiaohongshu and more.",
+    "boundary": "It depends on public pages, signed-in sessions and scraping quotas; platform terms, rate limits and content rights must be respected, and interface changes can break it.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "dgtlmoon/changedetection.io": {
+    "name": "changedetection.io",
+    "description": "A website change-detection and alerting tool for competitor pages, prices and restocks, with built-in MCP.",
+    "boundary": "Crawl frequency and target-site terms must be controlled; anti-bot measures, login walls and JS rendering affect results, and notification channels are configured separately.",
+    "license_label": "Apache-2.0",
+    "license_note": "Repo LICENSE identified as Apache-2.0; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "Evil0ctal/Douyin_TikTok_Download_API": {
+    "name": "Douyin/TikTok Download API",
+    "description": "A self-hosted Douyin/TikTok data-collection and watermark-free download API with MCP and offline speech-to-text.",
+    "boundary": "Collection and downloads are constrained by platform terms and copyright, so only use content you have rights to; endpoints change with the platform and self-hosting needs maintenance.",
+    "license_label": "Apache-2.0",
+    "license_note": "Repo LICENSE identified as Apache-2.0; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "ZJU-REAL/Easel": {
+    "name": "Easel",
+    "description": "A social-media AI agent that discovers trends, creates content, publishes across platforms and learns from results.",
+    "boundary": "Publishing depends on platform accounts and APIs, and trend/result learning is the author workflow; content compliance and account risk stay with the user.",
+    "license_label": "Apache-2.0",
+    "license_note": "Repo LICENSE identified as Apache-2.0; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "mvanhorn/last30days-skill": {
+    "name": "Last 30 Days",
+    "description": "An agent skill for market and sentiment research across Reddit, X, YouTube, TikTok and more, summarising the last 30 days of discussion.",
+    "boundary": "It depends on public data, sessions and API quotas, with scraping and redistribution limited by platform terms; summaries and trend calls are model output and need checking against source posts.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "ericciarla/trendFinder": {
+    "name": "trendFinder",
+    "description": "A tool for tracking trending topics on social media and the web with AI.",
+    "boundary": "It depends on platform data sources and model APIs; trend calls are time-sensitive and sample-biased, and scraping or redistribution is limited by platform terms.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "JoeanAmier/XHS-Downloader": {
+    "name": "XHS-Downloader",
+    "description": "A Xiaohongshu link extractor and post collector for images, videos and batch export.",
+    "boundary": "Collection is limited by Xiaohongshu terms and copyright, so only process content you have rights to; sessions, rate limits and interface changes are your responsibility.",
+    "license_label": "GPL-3.0",
+    "license_note": "Repo LICENSE identified as GPL-3.0; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "yikart/AiToEarn": {
+    "name": "AiToEarn",
+    "description": "An AI content-publishing and account-matrix tool for Douyin, Kuaishou, WeChat Channels and Xiaohongshu, with MCP.",
+    "boundary": "It needs platform account authorization; automated publishing and matrix operations are limited by platform risk controls and terms, and earnings or traffic figures are author scenarios not independently verified.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "leaperone/MultiPost-Extension": {
+    "name": "MultiPost Extension",
+    "description": "A browser extension that publishes content to multiple social platforms in one click.",
+    "boundary": "It depends on browser sessions and platform page structure and breaks when those change; bulk publishing is limited by platform risk controls and terms.",
+    "license_label": "Apache-2.0",
+    "license_note": "Repo LICENSE identified as Apache-2.0; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "gitroomhq/postiz-app": {
+    "name": "Postiz",
+    "description": "An open-source social scheduling and publishing platform with multi-platform accounts, team collaboration and agent/MCP access.",
+    "boundary": "Self-hosting needs a database, queue, OAuth apps and ongoing upgrades; platform API review and posting limits apply separately, and the hosted edition has paid terms.",
+    "license_label": "AGPL-3.0",
+    "license_note": "Repo LICENSE identified as AGPL-3.0; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "dreammis/social-auto-upload": {
+    "name": "social-auto-upload",
+    "description": "A tool for automatically uploading videos to Douyin, Xiaohongshu, WeChat Channels, TikTok, YouTube and Bilibili, with multi-account and scheduled publishing.",
+    "boundary": "It needs signed-in sessions or cookies for each platform, and automated publishing is constrained by platform risk controls, captchas and terms; account security and content compliance stay with the user.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "BeatAPI/BeatGEO": {
+    "name": "BeatGEO",
+    "description": "An open-source GEO/AEO workspace from BeatAPI: track brand mentions and citations in AI answers, build question sets and rerun them for comparison.",
+    "boundary": "Local MVP/source preview: the ChatGPT collection to database to worker path passed live smoke tests, while other engines, paid research and unattended operation have separate acceptance boundaries; it needs a signed-in session and self-hosting and guarantees no AI citations.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "AgriciDaniel/claude-seo": {
+    "name": "Claude SEO",
+    "description": "A universal SEO skill for Claude Code: 29 sub-skills and 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO and llms.txt.",
+    "boundary": "SEO advice depends on crawlability and current search-engine rules; GEO/AEO metrics have no shared standard and no ranking or indexing is guaranteed; optional integrations such as Google OAuth need your own account.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "yaojingang/GEOInflow": {
+    "name": "GEOInflow",
+    "description": "Self-hosted web and AI-crawler analytics for GEO: track visitors, AI-search citations and content performance.",
+    "boundary": "GEO metrics have no shared standard and AI answers change with model and time; self-hosting needs a database and collection pipeline, and data compliance stays with the deployer.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "aigclink/geolook": {
+    "name": "geolook",
+    "description": "An end-to-end open-source GEO implementation: status analysis, diagnosis, strategy, tickets, execution and verification.",
+    "boundary": "GEO results depend on model and search-entry changes and task execution needs human confirmation; examples and strategies are the author method and were not benchmarked uniformly.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "goenning/google-indexing-script": {
+    "name": "Google Indexing Script",
+    "description": "A script that submits site URLs through the Google Indexing API in an attempt to get them indexed within 48 hours.",
+    "boundary": "It needs a Google Cloud service account and Indexing API quota and may only be used for sites you control; Google decides indexing and timing, so 48 hours is not guaranteed.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "yuzushi-dev/hermes-seo": {
+    "name": "Hermes SEO",
+    "description": "An SEO plugin for Hermes porting Claude SEO v2.4.2: 25 workflow skills, 19 specialist role skills and 56 utility scripts.",
+    "boundary": "It is a community port that needs the Hermes host; Google OAuth workflows are disabled because Hermes lacks a profile-scoped authorization route; SEO advice guarantees no ranking and upstream attribution must be kept.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "garmeeh/next-seo": {
+    "name": "Next SEO",
+    "description": "A Next.js SEO plugin for meta tags, Open Graph, JSON-LD, canonical URLs and sitemap helpers.",
+    "boundary": "It only assists with front-end tags and structured data and guarantees no indexing or ranking; Next.js upgrades may change its API.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "Billionmail/BillionMail": {
+    "name": "BillionMail",
+    "description": "A self-hosted all-in-one mail server, newsletter and email-marketing platform.",
+    "boundary": "It needs your own domain, IP reputation and SPF/DKIM/DMARC setup; sending compliance, unsubscribe handling and anti-spam responsibility stay with the deployer.",
+    "license_label": "AGPL-3.0",
+    "license_note": "Repo LICENSE identified as AGPL-3.0; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "knadh/listmonk": {
+    "name": "listmonk",
+    "description": "A high-performance self-hosted newsletter and mailing-list manager shipped as a single binary.",
+    "boundary": "Sending needs your own SMTP service and compliance with anti-spam law such as GDPR or CAN-SPAM; unsubscribe, domain authentication (SPF/DKIM/DMARC) and deliverability stay with the deployer.",
+    "license_label": "AGPL-3.0",
+    "license_note": "Repo LICENSE identified as AGPL-3.0; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "mautic/mautic": {
+    "name": "Mautic",
+    "description": "An open-source marketing automation platform for contacts, segments, email, landing pages, campaigns and attribution.",
+    "boundary": "Self-hosting needs a LAMP stack, database and cron, with upgrade and plugin compatibility work; email compliance and CRM data governance stay with the deployer.",
+    "license_label": "GPL-3.0-or-later",
+    "license_note": "LICENSE is GPL-3.0-or-later; plugins, themes and hosted services have separate terms."
+  },
+  "twentyhq/twenty": {
+    "name": "Twenty",
+    "description": "An open-source CRM positioned as a Salesforce alternative, built for AI-assisted sales pipeline management.",
+    "boundary": "AGPL-3.0 plus commercial terms for files marked @license Enterprise and MIT for some packages; self-hosting needs Postgres/Redis operations, and email, calendar and AI features depend on external services.",
+    "license_label": "AGPL-3.0 + commercial terms for Enterprise files + MIT packages",
+    "license_note": "Licensed under AGPL-3.0, with commercial terms for files marked @license Enterprise and MIT for some packages; self-hosting and third-party services have separate terms."
+  },
+  "dubinc/dub.link": {
+    "name": "Dub Links",
+    "description": "An open-source short-link and conversion-attribution platform with link management, click analytics and affiliate/conversion tracking.",
+    "boundary": "AGPL-3.0 with separate commercial terms for the (ee) directories under apps/web; self-hosting needs a database, Redis and domains/SSL; attribution is affected by cookies, cross-domain rules and ad blockers.",
+    "license_label": "AGPL-3.0 + commercial terms for ee directories",
+    "license_note": "Mostly AGPL-3.0 with separate commercial terms for the (ee) directories under apps/web; branding, domains and hosted services have their own terms."
+  },
+  "plausible/analytics": {
+    "name": "Plausible Analytics",
+    "description": "Open-source, privacy-first, cookie-free lightweight web analytics, self-hosted or as a paid cloud service.",
+    "boundary": "Self-hosting needs components such as ClickHouse/Postgres; being cookie-free does not automatically make a deployment compliant, so privacy and consent rules still need regional review.",
+    "license_label": "AGPL-3.0",
+    "license_note": "Repo LICENSE identified as AGPL-3.0; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "umami-software/umami": {
+    "name": "Umami",
+    "description": "A privacy-first web and product analytics platform for traffic, campaigns, behaviour, conversions and retention.",
+    "boundary": "Self-hosting needs a database and upgrade operations; cookie/privacy compliance and retention policy stay with the deployer, and the cloud edition is paid.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "beikeshop/beikeshop": {
+    "name": "BeikeShop",
+    "description": "A Laravel cross-border e-commerce platform with multiple languages and currencies, plugins and AI agent/MCP integration.",
+    "boundary": "Custom license: copyright belongs to Chengdu Guangda Network Technology, and the system or derivatives may not be sold or leased without written permission; copyright notices must stay. Payments, shipping, tax and PCI compliance stay with the deployer.",
+    "license_label": "Custom commercial restrictions",
+    "license_note": "LICENSE is custom: copyright belongs to Chengdu Guangda Network Technology, selling or leasing the system or derivatives needs written permission, and copyright notices must remain; payments, shipping and tax compliance are separate."
+  },
+  "vercel/commerce": {
+    "name": "Next.js Commerce",
+    "description": "A Next.js storefront template that can connect to several headless commerce backends.",
+    "boundary": "It is a front-end template only; products, inventory, payments and fulfilment need a backend, and the sample brand and assets are for demonstration.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "pimcore/pimcore": {
+    "name": "Pimcore",
+    "description": "An open-core PIM/MDM/CDP/DAM/DXP platform for product data and multi-channel experience management.",
+    "boundary": "POCL (Pimcore Open Core License) is not OSI open source; some enterprise features need a commercial license; self-hosting needs PHP/MySQL operations and data migration is costly.",
+    "license_label": "POCL (Pimcore Open Core License)",
+    "license_note": "LICENSE is POCL, an open-core rather than OSI open-source license; some enterprise features need a commercial license; third-party components and hosted services have their own terms."
+  },
+  "saleor/saleor": {
+    "name": "Saleor",
+    "description": "A high-performance, composable headless commerce API (Saleor Core).",
+    "boundary": "It is a backend API only, so front end, payments, shipping and search must be built or integrated; transaction compliance and payment terms apply separately, and the cloud edition is managed.",
+    "license_label": "BSD-3-Clause",
+    "license_note": "Repo LICENSE identified as BSD-3-Clause; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "woocommerce/woocommerce": {
+    "name": "WooCommerce",
+    "description": "An open-source e-commerce plugin for WordPress covering products, orders, payments, shipping and an extension ecosystem.",
+    "boundary": "It depends on WordPress hosting and the plugin/theme ecosystem, whose quality and licenses vary; payments, tax and PCI compliance stay with the site owner.",
+    "license_label": "GPL-2.0",
+    "license_note": "Repo LICENSE identified as GPL-2.0; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "ALwrity/ALwrity": {
+    "name": "ALwrity",
+    "description": "An AI digital-marketing platform for content strategy, SEO, multimodal content generation and analytics.",
+    "boundary": "The README shows an MIT badge but the repository has no LICENSE file, so the license needs confirmation from the author; self-hosting needs Python/React and several model APIs, and generated content needs human review.",
+    "license_label": "MIT (README badge only; no LICENSE file)",
+    "license_note": "There is no LICENSE file, only a README badge; confirm the grant with the author before use, and third-party dependencies or content have separate terms."
+  },
+  "nexu-io/openmotion": {
+    "name": "OpenMotion",
+    "description": "An open-source workbench that turns a reference video into editable motion graphics for brand kits and agent workflows.",
+    "boundary": "It needs Node 22.18+ and a local rendering environment; templates, fonts, music and brand assets are licensed separately, and output quality needs human review.",
+    "license_label": "Apache-2.0",
+    "license_note": "Repo LICENSE identified as Apache-2.0; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "YILS-LIN/short-video-factory": {
+    "name": "Short Video Factory",
+    "description": "A desktop tool for one-click product-marketing and general short videos with AI batch editing and multi-platform formats.",
+    "boundary": "It depends on local compute/models and licensed assets; batch output quality, platform rules and music rights still need human review.",
+    "license_label": "AGPL-3.0",
+    "license_note": "Repo LICENSE identified as AGPL-3.0; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "langchain-ai/social-media-agent": {
+    "name": "Social Media Agent",
+    "description": "A LangChain social-media agent that sources material, curates content and schedules posts with human-in-the-loop approval.",
+    "boundary": "It needs LangChain/LangGraph, a model and platform API keys; human-in-the-loop still requires human judgement, and publishing is limited by platform terms.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms."
+  },
+  "naxiaoduo/1000UserGuide": {
+    "name": "1000UserGuide",
+    "description": "An early-user channel library for indie developers and founders, collecting 300+ domestic and international promotion channels.",
+    "boundary": "The repository is mostly a channel list and experience notes; the README shows an Apache-2.0 badge but there is no LICENSE file. Channel effectiveness, pricing and platform policy change and need item-by-item checks.",
+    "license_label": "Apache-2.0 (README badge only; no LICENSE file)",
+    "license_note": "There is no LICENSE file, only a README badge; confirm the grant with the author before use, and third-party dependencies or content have separate terms."
+  }
+}
