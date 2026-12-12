@@ -148,10 +148,10 @@
   },
   "aigclink/geolook": {
     "name": "geolook",
-    "description": "An end-to-end open-source GEO implementation: status analysis, diagnosis, strategy, tickets, execution and verification.",
-    "boundary": "GEO results depend on model and search-entry changes and task execution needs human confirmation; examples and strategies are the author method and were not benchmarked uniformly.",
+    "description": "A self-hosted end-to-end GEO implementation platform: sample 17 engines for mention rate, rank and citation share, run a four-layer site audit and gap diagnosis, generate structured tickets with acceptance criteria and risk grades, work content and deployment assets, auto-verify before/after, and produce client delivery packages; includes a Chrome sampling assistant and a China/global engine matrix.",
+    "boundary": "macOS/Linux (Windows via WSL), Python 3.9+ with only requests, beautifulsoup4 and lxml; it binds 127.0.0.1:8765 by default and a public deployment needs a token plus an HTTPS reverse proxy. Zero API keys still allows manual sampling; automated sampling bills each engine API, with 10 of the 17 engines automated and 7 manual. It is a single-machine tool with no accounts or team collaboration; automated Chrome sampling carries platform ToS risk, defaults to manual and expects a person present. The README's 86% auto-verifiable (18/21), 602 prompts/21,143 citations/187,818 CN citations are project-sample/author data and were not independently retested; suspected-negative flags are leads for human review, not verdicts.",
     "license_label": "MIT",
-    "license_note": "Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms."
+    "license_note": "Repo LICENSE is MIT; engine APIs, the platform terms of the Chrome extension, the citation corpus under references/, third-party dependencies and sample data keep their own terms; project data lives locally in work/ and .env by default, and public deployments need their own token, HTTPS and permissions."
   },
   "goenning/google-indexing-script": {
     "name": "Google Indexing Script",
@@ -162,10 +162,10 @@
   },
   "yuzushi-dev/hermes-seo": {
     "name": "Hermes SEO",
-    "description": "An SEO plugin for Hermes porting Claude SEO v2.4.2: 25 workflow skills, 19 specialist role skills and 56 utility scripts.",
-    "boundary": "It is a community port that needs the Hermes host; Google OAuth workflows are disabled because Hermes lacks a profile-scoped authorization route; SEO advice guarantees no ranking and upstream attribution must be kept.",
-    "license_label": "MIT",
-    "license_note": "Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms."
+    "description": "A native Hermes SEO plugin porting Claude SEO v2.4.2: 25 workflow skills plus the `seo` router, 19 specialist role skills, 56 utility scripts and Schema.org templates, covering site audits, technical SEO, page/content work, structured data, GEO, local SEO and planning.",
+    "boundary": "Requires Hermes Agent 0.22.2+ and declares Linux/macOS only (Windows is not declared because the runtime launches through Bash), with Python 3.10+; `hermes seo setup` downloads pinned Python packages and Chromium and may use substantial disk. Google Search Console/GA4/Ads/Indexing OAuth flows are disabled until Hermes provides profile-scoped authorization; DataForSEO, Firecrawl, Ahrefs, SE Ranking, Profound and similar integrations need their own credentials, may incur charges and stay inactive by default. `hermes_seo_run` does not enforce approval for external calls and can start host subprocesses with host paths, which a Docker terminal sandbox does not contain; SEO advice guarantees no ranking, and upstream attribution plus the FLOW CC BY 4.0 terms must be kept.",
+    "license_label": "MIT (core) + CC BY 4.0 (FLOW skill)",
+    "license_note": "Repo LICENSE is MIT; the README states the core is MIT while the FLOW framework and prompt materials are CC BY 4.0 with attribution (skills/seo-flow), and media/upstream assets are covered in assets/media-credits.md; optional third-party services, MCP servers and dependencies keep their own terms."
   },
   "garmeeh/next-seo": {
     "name": "Next SEO",
@@ -292,5 +292,61 @@
     "boundary": "The repository is mostly a channel list and experience notes; the README shows an Apache-2.0 badge but there is no LICENSE file. Channel effectiveness, pricing and platform policy change and need item-by-item checks.",
     "license_label": "Apache-2.0 (README badge only; no LICENSE file)",
     "license_note": "There is no LICENSE file, only a README badge; confirm the grant with the author before use, and third-party dependencies or content have separate terms."
+  },
+  "Albert-Weasker/niubigeo": {
+    "name": "NiubiGEO",
+    "description": "A self-hosted GEO and AI-visibility research tool: enter a domain, compare how multiple models describe the brand, name competitors and cite sources, then retest, schedule hourly/daily/weekly monitoring and compare changes in Diff View; ships 20 real cases with the evidence behind them, under Apache-2.0.",
+    "boundary": "Apache-2.0 covers the code only; model and search APIs plus hosting cost extra and need your own OpenRouter or compatible endpoint key; self-hosting does not mean zero data exposure because queries still go to model providers. It observes Provider API responses, not consumer chat interfaces such as ChatGPT; offline and web-enabled results must be read separately and traditional search-engine ranking is not included. v0.3 has no separate competitor dashboard, scheduled monitoring needs a running worker, and a few repeated tests do not establish long-term growth. Optional official paid services (human AI testing, GEO optimisation and content publishing) are separate from the open-source edition, and the in-UI video advisor links to an external service.",
+    "license_label": "Apache-2.0",
+    "license_note": "Repo LICENSE is Apache-2.0; model/search APIs, hosting and infrastructure cost extra; assets/brand are NiubiGEO brand assets and assets/providers are third-party platform marks, which may be trademark-constrained and carry their own LICENSE; official paid services are outside the open-source grant."
+  },
+  "yaojingang/yao-geo-skills": {
+    "name": "Yao GEO Skills",
+    "description": "A collection of 24 GEO workflow Skill packages covering strategy diagnosis, page technique, content production, knowledge assets, measurement and attribution, research and keyword mining, and GEOFlow operations; each skill ships SKILL.md, a manifest, a brief template, eval cases and a reader page, plus repository structure validation.",
+    "boundary": "The packages need a host agent to execute each SKILL.md; some skills depend on a real browser or platform login (Baidu, Xiaohongshu, Douyin, DeepSeek/Doubao/ChatGPT sampling) or external models/APIs, with platform terms, rate limits and account risk borne by the user. Public examples are synthetic or redacted and do not represent real business outcomes; MIT covers the repository only, while platform data, model services and trademarks are separate.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE is MIT (Copyright 2026 Yao); the platform pages/APIs, model services, sample data and trademarks used by the skills keep their own terms; public examples are synthetic or redacted and are not evidence of real business or ranking results."
+  },
+  "yaojingang/GEORank": {
+    "name": "GEOrank",
+    "description": "An open-source GEO workbench: diagnose a website or brand's visibility in AI search, then produce structured Q&A, 30/60/90-day plans, keyword expansion, JSON-LD/llms.txt tools and a content knowledge base; includes a FastAPI + Next.js front end and admin, plus Docker Compose deployment.",
+    "boundary": "Self-hosting needs Docker Compose and PostgreSQL/Redis/Qdrant/Neo4j/MinIO; AI features need an OpenAI-compatible model API and your own key, with cost, privacy and compliance on you. The repository contains code, configuration templates and demo data only, not real keys, production databases, client plans/Q&A history, keyword packs or private tutorials. Expert profiles, names, likenesses, brands and the built-in homepage are outside Apache-2.0 (DATA_LICENSE.md) and need separate rights; no AI ranking or recommendation is guaranteed, and the project represents no AI search platform.",
+    "license_label": "Apache-2.0 (code) + additional public-data rights",
+    "license_note": "Code, engineering docs and configuration templates are Apache-2.0; expert profiles, names, likenesses, book covers, brands and the built-in homepage fall under the additional rights in DATA_LICENSE.md, and Apache-2.0 grants no publicity, portrait, privacy, trademark or endorsement rights; model APIs, databases and third-party dependencies keep their own terms."
+  },
+  "heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit": {
+    "description": "Turns a cross-border ecommerce SOP into seven reusable agent workflows: market research, product strategy, listing copy, product images, short video, advertising optimisation and review analysis; each module has a SKILL.md, prompts, input/output templates, examples and deterministic scripts, usable alone or as a closed loop, with Shopee and Mercado Livre as first-class platforms.",
+    "boundary": "It is not software or SaaS and does not call platform APIs; prompts plus templates go into any LLM, and some modules rely on local Python scripts and input data. Platform title, image and video hard limits must follow the live back office rules; Shopee and Mercado Livre are first-class today, while Amazon, TikTok Shop and Shopify are field-adapted only. The original SOP PDF contains practices platforms forbid; the repo implements compliant alternatives only, logs unimplemented items in a gap register, and generated content needs human compliance and fact checks before publishing. Examples and retests are author cases, not independently verified; it is v0.3 beta and the full asset pack remains on the v1.0 roadmap.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE is MIT (Copyright 2026 AI Cross Border Ecommerce Agent Toolkit Contributors); the original SOP PDF, sample data, platform rules, LLM services and trademarks keep their own terms; the repo contains no real shop, account or buyer data, and contributed cases must be redacted.",
+    "name": "AI Cross-Border Ecommerce Agent Toolkit"
+  },
+  "woniuniuniu/dsh-media-desk": {
+    "description": "A DeepSeek Harness self-media workbench plugin: an inspiration wall turns one line into titles, a spoken script, cover, illustrations and a six-panel storyboard, with chat-based edits, drag-and-drop scheduling and analytics that become writing rules; five pages cover inspiration, content, schedule, review and style, for Xiaohongshu, Douyin, Bilibili, WeChat Official Accounts plus TikTok, Instagram, YouTube and X.",
+    "boundary": "A community plugin, not an official DeepSeek product; it needs DeepSeek Harness 0.2.x (0.2.1-rc.5+, tested on the 0.2.2-rc.1 desktop and web builds). Text generation uses the model you already configured; covers, illustrations and storyboards need your own OpenAI-compatible or Alibaba Cloud Bailian image key, or a DSH subscription image tool, otherwise only a text-only cover is produced. Importing your own account goes through the third-party Monid and is billed per call (about $0.02 per Xiaohongshu account, under $0.01 elsewhere), reads public content only, and cannot read play counts on Xiaohongshu or Douyin; WeChat Official Accounts, Channels and YouTube cannot be imported yet. It cannot publish directly, so you copy or export a folder; data stays locally in ~/.dsh/media-desk/. The sample data and output quality are the author's demonstration, not independently verified; platform terms, model costs and generated-content compliance are yours to check.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE is MIT (Copyright 2026 woniuniuniu); the DeepSeek Harness name and marks belong to their owner, and Monid, image-model APIs, platform content and sample assets keep their own terms.",
+    "name": "DSH Media Desk"
+  },
+  "dansugc/reverse-engineer-marketing": {
+    "description": "Paste a link and reverse-engineer a company's full marketing machine: Meta/Google/LinkedIn/Apple ad libraries, organic social, SEO and AI crawlers, Reddit, founders, pixels and stack, funnel and Wayback positioning history; every claim carries E1…En evidence and unknowns are listed separately. Ships a CLI, an MCP server, a local web app and report writing through a Claude Code/Codex subscription.",
+    "boundary": "Needs Node.js ≥22. With no keys it covers the website, pixels/GTM, SEO/sitemaps, llms.txt, Wayback, App Store/Google Play and Hacker News; ad libraries, social data, founder enrichment and Reddit need a Scrape Creators key (about 25–50 credits per run), and writing the report needs an Anthropic key or a logged-in Claude Code/Codex subscription. It reads public pages and ad transparency libraries only, never logs in or touches private data. Apple Search Ads are visible only in the EU, TikTok/X have no global ad library, Reddit's ad library is closed, ad counts come from sampled first pages, founder/TikTok/Product Hunt matches can be wrong, and server-side tracking and email tools are invisible. Reports are observations plus inferences; a pixel shows intent, not current spend, and dollar amounts are never invented. Respect platform terms, local law and competitors' IP: do not republish their ads or copy. Example reports and scores are the author's tests, not independently reproduced.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE is MIT (Copyright 2026 Daniel Hangan / DansUGC); Scrape Creators, Anthropic/Claude Code/Codex, each ad library and platform content, and third-party ads/assets in example reports keep their own terms.",
+    "name": "Reverse Engineer Marketing"
+  },
+  "chainepic/gsc-bing-yandex-dashboard": {
+    "description": "Self-hosted search-performance dashboard: connect Google Search Console, Bing Webmaster and Yandex Webmaster (any one to three), sync 28/56/90 days of clicks, impressions, positions and queries into one SQLite database, and get a cross-engine overview, site and keyword comparisons, per-site detail and a daily Markdown/JSON digest over webhook or SMTP.",
+    "boundary": "Self-hosted, needs Node.js 20+/pnpm 9+ or Docker Compose; credentials are encrypted in ./data with APP_SECRET, so backup/restore requires the same secret, and public hosts need PANEL_PASSWORD or reverse-proxy auth. GSC is best with OAuth (webmasters.readonly), while a service account must be added to every property; Bing uses an API key and Yandex uses OAuth. v1 excludes GA4, Yandex Metrica, sitemap submission, multi-tenancy and multiple login seats; Export and the optional BYOK Report AI are aids only. Platform API quotas, rate limits and terms still apply, and the screenshots use fictional example.com data. Last commit 2026-10-12; not independently deployed or verified.",
+    "license_label": "MIT (code) + trademarks/brand excluded",
+    "license_note": "Repo LICENSE is MIT (Copyright 2026 Chainepic LTD); NOTICE states that Google/Bing/Yandex marks belong to their owners with no affiliation or endorsement, and that Chainepic, GSC · Bing · Yandex Dashboard and Search Triad names/logos are Chainepic trademarks; platform API terms and data ownership are separate.",
+    "name": "GSC - Bing - Yandex Dashboard"
+  },
+  "KylonAI/self-driving-seo": {
+    "description": "An open-source SEO loop run by AI agents, packaged as an Agent Skill, Python scripts and Automation templates: Find → Draft → You publish → Watch; pull Search Console queries and pages, filter brand terms, surface position 4–15 pages with rising impressions, consolidate safe fixes into one daily rolling draft, have a human click Publish once, then check live HTTP/tags and traffic for 14 days; includes a four-track weekly scoreboard and Keyword Desk schema.",
+    "boundary": "Needs a Google Search Console export or connection plus a domain and brand regex; the README's 8x non-brand clicks is the author's four-week measurement on kylon.io, not an independent reproduction. The scripts are unit-tested only on synthetic fixtures, and the Skill and automations are production-derived templates not run live from this new repository. It never auto-publishes: a human reviews the combined diff and clicks Publish once, and agents must not change robots.txt, delete live URLs or ship unverified tracking. GSC lags 2–3 days, so missing or incomplete windows return waiting_for_data, and real rankings/traffic still depend on the site, content, competition and algorithm updates; no growth is guaranteed. MIT covers code only; GSC data, Kylon/Claude/Codex platforms, third-party content and trademarks are separate. Not installed, connected to GSC or run.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE is MIT (Copyright 2026 Pure Reason Inc.); GSC data, Kylon/Claude/Codex platforms, third-party content and trademarks keep their own terms; examples and fixtures use synthetic example.com data.",
+    "name": "Self-driving SEO"
   }
 }
