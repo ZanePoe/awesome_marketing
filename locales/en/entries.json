@@ -348,5 +348,40 @@
     "license_label": "MIT",
     "license_note": "Repo LICENSE is MIT (Copyright 2026 Pure Reason Inc.); GSC data, Kylon/Claude/Codex platforms, third-party content and trademarks keep their own terms; examples and fixtures use synthetic example.com data.",
     "name": "Self-driving SEO"
+  },
+  "ethanplusai/sellbird": {
+    "name": "Sellbird (formerly Harvey)",
+    "description": "Open-source outreach platform that lives inside your agent and runs on your existing Claude or ChatGPT plan: it finds companies that need what you sell and the people who decide, checks their email addresses, writes each recipient a personal cold email, sends nothing until you approve by default, and keeps handling the replies on your own machine.",
+    "boundary": "AGPL-3.0 strong copyleft: modifications served over a network must stay open. Needs local Python 3.11+ plus your own LLM plan or API credentials. Bulk cold email is bound by recipient mailbox providers' anti-spam and rate policies; you own SPF/DKIM/DMARC setup, opt-out obligations and deliverability risk for the sending domain. The project was renamed from Harvey, and README feature claims are not independently tested here.",
+    "license_label": "AGPL-3.0",
+    "license_note": "Repo LICENSE is AGPL-3.0; third-party platform terms (Claude/ChatGPT, email providers) are separate; badges and Trendshift mentions are author self-promotion."
+  },
+  "warmbly/warmbly": {
+    "name": "Warmbly",
+    "description": "Open-source agentic cold email and warmup platform: a self-hosted B2B cold outreach service covering multi-mailbox management, AI-generated email sequences, automated warmup and reply tracking; the README bills it as the largest open-source B2B cold outreach and warmup service.",
+    "boundary": "Automated sending and warmup must respect Gmail/Outlook-style anti-spam and rate policies, and aggressive warmup can get a domain throttled; self-hosting means running your own database and queue workers; you own sending-domain reputation, SPF/DKIM/DMARC and recipient opt-out duties. “Largest open source” is the author's claim and features are not independently tested here.",
+    "license_label": "Apache-2.0",
+    "license_note": "Repo LICENSE is Apache-2.0; mailbox provider APIs and third-party model services keep their own terms."
+  },
+  "trypostit/trypost": {
+    "name": "TryPost",
+    "description": "Open-source social media scheduler built for humans and AI agents: Claude, ChatGPT, Cursor or any MCP client can create, schedule and publish posts to every network through MCP or the REST API, while teams keep a composer, calendar and pre-publish approval flow; most posts, per the README, already come from agents and scripts.",
+    "boundary": "Licensed AGPL-3.0 (LICENSE.md). Publishing depends on each social platform's OAuth grants and API quotas, and platform policy changes or account risk fall on the operator; TryPost Cloud is commercial hosting and the self-hosted feature subset follows its docs. Channel coverage and agent capabilities follow README claims and are not independently verified here.",
+    "license_label": "AGPL-3.0",
+    "license_note": "The license file is LICENSE.md (AGPL-3.0); social platform API terms and TryPost Cloud terms are separate."
+  },
+  "saurabhsharma2u/search-console-mcp": {
+    "name": "Search Console MCP",
+    "description": "An MCP server that unifies Google Search Console, Bing Webmaster Tools, GA4 and AdSense in one context window so an AI agent can answer questions about your traffic, rankings and revenue instead of CSV exports; v2.1.5 adds Google's official generativeAi GSC scope (AI Overviews, AI Mode, Discover AI) and GA4 AI-assistant referral traffic.",
+    "boundary": "Requires your own Google/Bing OAuth grants and stays bound by official API quotas and field availability; Google's generativeAi scope omits query and position, so query-level AI performance is the author's heuristic addition, and Bing AI performance is a custom heuristic detector. MIT-licensed; not installed or connected to a live account here.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE is MIT; Google/Bing official API data and service terms are separate."
+  },
+  "dalroot/agentic-seo": {
+    "name": "Agentic SEO",
+    "description": "An autonomous AI SEO and GEO engine: one command audits the site with deterministic code checks instead of LLM guesswork, covering technical SEO, Core Web Vitals, Schema.org validation, AI-search (GEO/AEO) optimization and continuous Google Search Console sync; ships on PyPI and deploys to Cloudflare Workers or DigitalOcean.",
+    "boundary": "A young project (around 30 stars) with limited community maturity; parts of GEO/AEO detection are heuristic; “100% deterministic” and “optimize everything in one command” are the author's claims; full functionality needs your own GSC grant and optional third-party API credentials; MIT; not run live here.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE is MIT; Google Search Console data and third-party deployment platforms keep their own terms."
   }
 }

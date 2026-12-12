@@ -556,19 +556,74 @@
     "reviewed_at": "2026-12-08",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 5, "url": "https://github.com/aigclink/geolook/blob/9492cb3a1952f1370cca0f66715f87165fd56e2c/README.md#L5", "note": "官方 README 的开源自托管端到端 GEO 平台定位；非实机测试"},
-      {"path": "README.md", "line": 7, "url": "https://github.com/aigclink/geolook/blob/9492cb3a1952f1370cca0f66715f87165fd56e2c/README.md#L7", "note": "官方 README 的现状→诊断→策略→任务→执行→验证流程"},
-      {"path": "README.md", "line": 31, "url": "https://github.com/aigclink/geolook/blob/9492cb3a1952f1370cca0f66715f87165fd56e2c/README.md#L31", "note": "官方 README 的逐引擎真实回答采样与提及率/排名/引用份额"},
-      {"path": "README.md", "line": 33, "url": "https://github.com/aigclink/geolook/blob/9492cb3a1952f1370cca0f66715f87165fd56e2c/README.md#L33", "note": "官方 README 的验收标准与 18/21 自动可验样本（作者数据）"},
-      {"path": "README.md", "line": 48, "url": "https://github.com/aigclink/geolook/blob/9492cb3a1952f1370cca0f66715f87165fd56e2c/README.md#L48", "note": "官方 README 的 Access→Orientation→Understanding→Quotability 四层审计"},
-      {"path": "README.md", "line": 61, "url": "https://github.com/aigclink/geolook/blob/9492cb3a1952f1370cca0f66715f87165fd56e2c/README.md#L61", "note": "官方 README 的定时复跑、多品牌与手动采样循环"},
-      {"path": "README.md", "line": 63, "url": "https://github.com/aigclink/geolook/blob/9492cb3a1952f1370cca0f66715f87165fd56e2c/README.md#L63", "note": "官方 README 的 Chrome 采样助手、自动模式护栏与 ToS 风险"},
-      {"path": "README.md", "line": 80, "url": "https://github.com/aigclink/geolook/blob/9492cb3a1952f1370cca0f66715f87165fd56e2c/README.md#L80", "note": "官方 README 的单机、无账号协作、API 预算与 suspected-negative 边界"},
-      {"path": "README.md", "line": 99, "url": "https://github.com/aigclink/geolook/blob/9492cb3a1952f1370cca0f66715f87165fd56e2c/README.md#L99", "note": "官方 README 的 Python 3.9+、三依赖与本地 8765 启动"},
-      {"path": "README.md", "line": 108, "url": "https://github.com/aigclink/geolook/blob/9492cb3a1952f1370cca0f66715f87165fd56e2c/README.md#L108", "note": "官方 README 的零 key 手动采样与单 key 解锁能力"}
+      {
+        "path": "README.md",
+        "line": 5,
+        "url": "https://github.com/aigclink/geolook/blob/9492cb3a1952f1370cca0f66715f87165fd56e2c/README.md#L5",
+        "note": "官方 README 的开源自托管端到端 GEO 平台定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 7,
+        "url": "https://github.com/aigclink/geolook/blob/9492cb3a1952f1370cca0f66715f87165fd56e2c/README.md#L7",
+        "note": "官方 README 的现状→诊断→策略→任务→执行→验证流程"
+      },
+      {
+        "path": "README.md",
+        "line": 31,
+        "url": "https://github.com/aigclink/geolook/blob/9492cb3a1952f1370cca0f66715f87165fd56e2c/README.md#L31",
+        "note": "官方 README 的逐引擎真实回答采样与提及率/排名/引用份额"
+      },
+      {
+        "path": "README.md",
+        "line": 33,
+        "url": "https://github.com/aigclink/geolook/blob/9492cb3a1952f1370cca0f66715f87165fd56e2c/README.md#L33",
+        "note": "官方 README 的验收标准与 18/21 自动可验样本（作者数据）"
+      },
+      {
+        "path": "README.md",
+        "line": 48,
+        "url": "https://github.com/aigclink/geolook/blob/9492cb3a1952f1370cca0f66715f87165fd56e2c/README.md#L48",
+        "note": "官方 README 的 Access→Orientation→Understanding→Quotability 四层审计"
+      },
+      {
+        "path": "README.md",
+        "line": 61,
+        "url": "https://github.com/aigclink/geolook/blob/9492cb3a1952f1370cca0f66715f87165fd56e2c/README.md#L61",
+        "note": "官方 README 的定时复跑、多品牌与手动采样循环"
+      },
+      {
+        "path": "README.md",
+        "line": 63,
+        "url": "https://github.com/aigclink/geolook/blob/9492cb3a1952f1370cca0f66715f87165fd56e2c/README.md#L63",
+        "note": "官方 README 的 Chrome 采样助手、自动模式护栏与 ToS 风险"
+      },
+      {
+        "path": "README.md",
+        "line": 80,
+        "url": "https://github.com/aigclink/geolook/blob/9492cb3a1952f1370cca0f66715f87165fd56e2c/README.md#L80",
+        "note": "官方 README 的单机、无账号协作、API 预算与 suspected-negative 边界"
+      },
+      {
+        "path": "README.md",
+        "line": 99,
+        "url": "https://github.com/aigclink/geolook/blob/9492cb3a1952f1370cca0f66715f87165fd56e2c/README.md#L99",
+        "note": "官方 README 的 Python 3.9+、三依赖与本地 8765 启动"
+      },
+      {
+        "path": "README.md",
+        "line": 108,
+        "url": "https://github.com/aigclink/geolook/blob/9492cb3a1952f1370cca0f66715f87165fd56e2c/README.md#L108",
+        "note": "官方 README 的零 key 手动采样与单 key 解锁能力"
+      }
     ],
     "evidence_commit": "9492cb3a1952f1370cca0f66715f87165fd56e2c",
-    "license_review": {"status": "verified", "label": "MIT", "source": "https://github.com/aigclink/geolook/blob/9492cb3a1952f1370cca0f66715f87165fd56e2c/LICENSE", "note": "仓库 LICENSE 为 MIT；引擎 API、Chrome 扩展所在平台条款、references/ 引用语料、第三方依赖与示例数据各自条款；项目数据默认保存在本机 work/ 与 .env，公网部署需自行配置 token、HTTPS 与权限。"}
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/aigclink/geolook/blob/9492cb3a1952f1370cca0f66715f87165fd56e2c/LICENSE",
+      "note": "仓库 LICENSE 为 MIT；引擎 API、Chrome 扩展所在平台条款、references/ 引用语料、第三方依赖与示例数据各自条款；项目数据默认保存在本机 work/ 与 .env，公网部署需自行配置 token、HTTPS 与权限。"
+    }
   },
   {
     "repo": "goenning/google-indexing-script",
@@ -607,18 +662,68 @@
     "reviewed_at": "2026-12-08",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 9, "url": "https://github.com/yuzushi-dev/hermes-seo/blob/540b657852234b5be21286760d1ec55e9175de02/README.md#L9", "note": "官方 README 的 Claude SEO v2.4.2 移植、25 工作流 + seo 路由、19 角色与 56 脚本；非实机测试"},
-      {"path": "README.md", "line": 17, "url": "https://github.com/yuzushi-dev/hermes-seo/blob/540b657852234b5be21286760d1ec55e9175de02/README.md#L17", "note": "官方 README 的可选 provider 集成与 Google OAuth 禁用原因"},
-      {"path": "README.md", "line": 28, "url": "https://github.com/yuzushi-dev/hermes-seo/blob/540b657852234b5be21286760d1ec55e9175de02/README.md#L28", "note": "官方 README 的 Hermes Git 安装与 v0.1.0 提交固定"},
-      {"path": "README.md", "line": 32, "url": "https://github.com/yuzushi-dev/hermes-seo/blob/540b657852234b5be21286760d1ec55e9175de02/README.md#L32", "note": "官方 README 的命名空间 Skills、hermes seo setup/doctor/run 命令"},
-      {"path": "README.md", "line": 94, "url": "https://github.com/yuzushi-dev/hermes-seo/blob/540b657852234b5be21286760d1ec55e9175de02/README.md#L94", "note": "官方 README 的 Hermes 0.22.2+、Linux/macOS 与 Python 3.10+ 兼容范围"},
-      {"path": "README.md", "line": 100, "url": "https://github.com/yuzushi-dev/hermes-seo/blob/540b657852234b5be21286760d1ec55e9175de02/README.md#L100", "note": "官方 README 的 Google OAuth 禁用清单与 profile vault 名称"},
-      {"path": "README.md", "line": 102, "url": "https://github.com/yuzushi-dev/hermes-seo/blob/540b657852234b5be21286760d1ec55e9175de02/README.md#L102", "note": "官方 README 的脚本 allowlist、路径穿越与 SSRF/DNS 防护"},
-      {"path": "README.md", "line": 104, "url": "https://github.com/yuzushi-dev/hermes-seo/blob/540b657852234b5be21286760d1ec55e9175de02/README.md#L104", "note": "官方 README 的宿主子进程、Chromium 下载、可选付费集成与无遥测/自更新"},
-      {"path": "README.md", "line": 106, "url": "https://github.com/yuzushi-dev/hermes-seo/blob/540b657852234b5be21286760d1ec55e9175de02/README.md#L106", "note": "官方 README 的核心 MIT 与 FLOW 框架 CC BY 4.0 许可分界"}
+      {
+        "path": "README.md",
+        "line": 9,
+        "url": "https://github.com/yuzushi-dev/hermes-seo/blob/540b657852234b5be21286760d1ec55e9175de02/README.md#L9",
+        "note": "官方 README 的 Claude SEO v2.4.2 移植、25 工作流 + seo 路由、19 角色与 56 脚本；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 17,
+        "url": "https://github.com/yuzushi-dev/hermes-seo/blob/540b657852234b5be21286760d1ec55e9175de02/README.md#L17",
+        "note": "官方 README 的可选 provider 集成与 Google OAuth 禁用原因"
+      },
+      {
+        "path": "README.md",
+        "line": 28,
+        "url": "https://github.com/yuzushi-dev/hermes-seo/blob/540b657852234b5be21286760d1ec55e9175de02/README.md#L28",
+        "note": "官方 README 的 Hermes Git 安装与 v0.1.0 提交固定"
+      },
+      {
+        "path": "README.md",
+        "line": 32,
+        "url": "https://github.com/yuzushi-dev/hermes-seo/blob/540b657852234b5be21286760d1ec55e9175de02/README.md#L32",
+        "note": "官方 README 的命名空间 Skills、hermes seo setup/doctor/run 命令"
+      },
+      {
+        "path": "README.md",
+        "line": 94,
+        "url": "https://github.com/yuzushi-dev/hermes-seo/blob/540b657852234b5be21286760d1ec55e9175de02/README.md#L94",
+        "note": "官方 README 的 Hermes 0.22.2+、Linux/macOS 与 Python 3.10+ 兼容范围"
+      },
+      {
+        "path": "README.md",
+        "line": 100,
+        "url": "https://github.com/yuzushi-dev/hermes-seo/blob/540b657852234b5be21286760d1ec55e9175de02/README.md#L100",
+        "note": "官方 README 的 Google OAuth 禁用清单与 profile vault 名称"
+      },
+      {
+        "path": "README.md",
+        "line": 102,
+        "url": "https://github.com/yuzushi-dev/hermes-seo/blob/540b657852234b5be21286760d1ec55e9175de02/README.md#L102",
+        "note": "官方 README 的脚本 allowlist、路径穿越与 SSRF/DNS 防护"
+      },
+      {
+        "path": "README.md",
+        "line": 104,
+        "url": "https://github.com/yuzushi-dev/hermes-seo/blob/540b657852234b5be21286760d1ec55e9175de02/README.md#L104",
+        "note": "官方 README 的宿主子进程、Chromium 下载、可选付费集成与无遥测/自更新"
+      },
+      {
+        "path": "README.md",
+        "line": 106,
+        "url": "https://github.com/yuzushi-dev/hermes-seo/blob/540b657852234b5be21286760d1ec55e9175de02/README.md#L106",
+        "note": "官方 README 的核心 MIT 与 FLOW 框架 CC BY 4.0 许可分界"
+      }
     ],
     "evidence_commit": "540b657852234b5be21286760d1ec55e9175de02",
-    "license_review": {"status": "custom", "label": "MIT（主体）+ CC BY 4.0（FLOW skill）", "source": "https://github.com/yuzushi-dev/hermes-seo/blob/540b657852234b5be21286760d1ec55e9175de02/LICENSE", "note": "仓库 LICENSE 为 MIT；README 声明核心项目 MIT，FLOW 框架与提示材料为 CC BY 4.0 并需署名（skills/seo-flow）；媒体与上游素材见 assets/media-credits.md；可选第三方服务、MCP 与依赖各自条款。"}
+    "license_review": {
+      "status": "custom",
+      "label": "MIT（主体）+ CC BY 4.0（FLOW skill）",
+      "source": "https://github.com/yuzushi-dev/hermes-seo/blob/540b657852234b5be21286760d1ec55e9175de02/LICENSE",
+      "note": "仓库 LICENSE 为 MIT；README 声明核心项目 MIT，FLOW 框架与提示材料为 CC BY 4.0 并需署名（skills/seo-flow）；媒体与上游素材见 assets/media-credits.md；可选第三方服务、MCP 与依赖各自条款。"
+    }
   },
   {
     "repo": "garmeeh/next-seo",
@@ -1099,19 +1204,74 @@
     "reviewed_at": "2026-12-08",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 23, "url": "https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L23", "note": "官方 README 的开源 GEO/AI 可见性研究工具定位；非实机测试"},
-      {"path": "README.md", "line": 29, "url": "https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L29", "note": "官方 README 的自托管、自带模型密钥与数据留在本地环境"},
-      {"path": "README.md", "line": 31, "url": "https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L31", "note": "官方 README 的模型 API、托管与基础设施成本另计"},
-      {"path": "README.md", "line": 65, "url": "https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L65", "note": "官方 README 的 Question → 模型 → 回答 → 提及/竞品/引用 → 历史run 证据链"},
-      {"path": "README.md", "line": 72, "url": "https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L72", "note": "官方 README 的自托管数据归属与「不等于零暴露」说明"},
-      {"path": "README.md", "line": 134, "url": "https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L134", "note": "官方 README 的 Node.js 22.13+ 与 OpenRouter API key 要求"},
-      {"path": "README.md", "line": 202, "url": "https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L202", "note": "官方 README 的 Diff View 示例为示意值、不是已发表实验"},
-      {"path": "README.md", "line": 208, "url": "https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L208", "note": "官方 README 的定时监控需 worker、短时复测不代表长期增长"},
-      {"path": "README.md", "line": 331, "url": "https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L331", "note": "官方 README 的 Community Edition Apache-2.0、自带密钥与自付模型/搜索/托管"},
-      {"path": "README.md", "line": 361, "url": "https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L361", "note": "官方 README 的观察对象是 Provider API 响应，不含消费端聊天界面与传统排名"}
+      {
+        "path": "README.md",
+        "line": 23,
+        "url": "https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L23",
+        "note": "官方 README 的开源 GEO/AI 可见性研究工具定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 29,
+        "url": "https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L29",
+        "note": "官方 README 的自托管、自带模型密钥与数据留在本地环境"
+      },
+      {
+        "path": "README.md",
+        "line": 31,
+        "url": "https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L31",
+        "note": "官方 README 的模型 API、托管与基础设施成本另计"
+      },
+      {
+        "path": "README.md",
+        "line": 65,
+        "url": "https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L65",
+        "note": "官方 README 的 Question → 模型 → 回答 → 提及/竞品/引用 → 历史run 证据链"
+      },
+      {
+        "path": "README.md",
+        "line": 72,
+        "url": "https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L72",
+        "note": "官方 README 的自托管数据归属与「不等于零暴露」说明"
+      },
+      {
+        "path": "README.md",
+        "line": 134,
+        "url": "https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L134",
+        "note": "官方 README 的 Node.js 22.13+ 与 OpenRouter API key 要求"
+      },
+      {
+        "path": "README.md",
+        "line": 202,
+        "url": "https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L202",
+        "note": "官方 README 的 Diff View 示例为示意值、不是已发表实验"
+      },
+      {
+        "path": "README.md",
+        "line": 208,
+        "url": "https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L208",
+        "note": "官方 README 的定时监控需 worker、短时复测不代表长期增长"
+      },
+      {
+        "path": "README.md",
+        "line": 331,
+        "url": "https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L331",
+        "note": "官方 README 的 Community Edition Apache-2.0、自带密钥与自付模型/搜索/托管"
+      },
+      {
+        "path": "README.md",
+        "line": 361,
+        "url": "https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L361",
+        "note": "官方 README 的观察对象是 Provider API 响应，不含消费端聊天界面与传统排名"
+      }
     ],
     "evidence_commit": "d1beb8bb2c5827e96640968c1b984f439995133c",
-    "license_review": {"status": "verified", "label": "Apache-2.0", "source": "https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/LICENSE", "note": "仓库 LICENSE 为 Apache-2.0；模型/搜索 API、托管与基础设施成本另计；assets/brand 为 NiubiGEO 品牌资产、assets/providers 为第三方平台标识（可能受商标约束），另有 LICENSE；官方付费服务不在开源许可内。"}
+    "license_review": {
+      "status": "verified",
+      "label": "Apache-2.0",
+      "source": "https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/LICENSE",
+      "note": "仓库 LICENSE 为 Apache-2.0；模型/搜索 API、托管与基础设施成本另计；assets/brand 为 NiubiGEO 品牌资产、assets/providers 为第三方平台标识（可能受商标约束），另有 LICENSE；官方付费服务不在开源许可内。"
+    }
   },
   {
     "repo": "yaojingang/yao-geo-skills",
@@ -1124,16 +1284,56 @@
     "reviewed_at": "2026-12-08",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 3, "url": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L3", "note": "官方 README 的 GEO 工作流开源 Skill 仓库定位；非实机测试"},
-      {"path": "README.md", "line": 16, "url": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L16", "note": "官方 README 的 24 个 skill 与 7 类覆盖范围"},
-      {"path": "README.md", "line": 28, "url": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L28", "note": "官方 README 的 SKILL.md、manifest、brief、eval 与说明页结构"},
-      {"path": "README.md", "line": 44, "url": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L44", "note": "官方 README 的完整执行资产与 interface.yaml 定位"},
-      {"path": "README.md", "line": 64, "url": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L64", "note": "官方 README 的可复用、可验证、边界与开源安全原则"},
-      {"path": "README.md", "line": 605, "url": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L605", "note": "官方 README 的设计原则：一个 skill 一件事、公开可验证、eval 默认"},
-      {"path": "README.md", "line": 621, "url": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L621", "note": "官方 README 的 validate_repository.py 仓库校验"}
+      {
+        "path": "README.md",
+        "line": 3,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L3",
+        "note": "官方 README 的 GEO 工作流开源 Skill 仓库定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 16,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L16",
+        "note": "官方 README 的 24 个 skill 与 7 类覆盖范围"
+      },
+      {
+        "path": "README.md",
+        "line": 28,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L28",
+        "note": "官方 README 的 SKILL.md、manifest、brief、eval 与说明页结构"
+      },
+      {
+        "path": "README.md",
+        "line": 44,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L44",
+        "note": "官方 README 的完整执行资产与 interface.yaml 定位"
+      },
+      {
+        "path": "README.md",
+        "line": 64,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L64",
+        "note": "官方 README 的可复用、可验证、边界与开源安全原则"
+      },
+      {
+        "path": "README.md",
+        "line": 605,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L605",
+        "note": "官方 README 的设计原则：一个 skill 一件事、公开可验证、eval 默认"
+      },
+      {
+        "path": "README.md",
+        "line": 621,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L621",
+        "note": "官方 README 的 validate_repository.py 仓库校验"
+      }
     ],
     "evidence_commit": "d21bfc1a7729a4b1baee896bdc51aab1caaf602a",
-    "license_review": {"status": "verified", "label": "MIT", "source": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/LICENSE", "note": "仓库 LICENSE 为 MIT（版权 2026 Yao）；Skill 调用的平台网页/API、模型服务、示例数据与商标各自条款；公开示例为合成或脱敏内容，不构成真实经营或排名结论。"}
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/LICENSE",
+      "note": "仓库 LICENSE 为 MIT（版权 2026 Yao）；Skill 调用的平台网页/API、模型服务、示例数据与商标各自条款；公开示例为合成或脱敏内容，不构成真实经营或排名结论。"
+    }
   },
   {
     "repo": "yaojingang/GEORank",
@@ -1146,18 +1346,68 @@
     "reviewed_at": "2026-12-08",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 9, "url": "https://github.com/yaojingang/GEORank/blob/424a0cf92b37ad63c94ae9dc6f39745189ab7c94/README.md#L9", "note": "官方 README 的 GEO 开源工作台定位；非实机测试"},
-      {"path": "README.md", "line": 30, "url": "https://github.com/yaojingang/GEORank/blob/424a0cf92b37ad63c94ae9dc6f39745189ab7c94/README.md#L30", "note": "官方 README 的诊断→提问→方案→关键词/结构化/知识库工作流"},
-      {"path": "README.md", "line": 43, "url": "https://github.com/yaojingang/GEORank/blob/424a0cf92b37ad63c94ae9dc6f39745189ab7c94/README.md#L43", "note": "官方 README 的发现/诊断/问答/规划/拓展/结构化/管理七步"},
-      {"path": "README.md", "line": 55, "url": "https://github.com/yaojingang/GEORank/blob/424a0cf92b37ad63c94ae9dc6f39745189ab7c94/README.md#L55", "note": "官方 README 的公司目录、诊断、问答、方案、拓词、工具与后台模块"},
-      {"path": "README.md", "line": 78, "url": "https://github.com/yaojingang/GEORank/blob/424a0cf92b37ad63c94ae9dc6f39745189ab7c94/README.md#L78", "note": "官方 README 的 monorepo 技术栈与数据服务"},
-      {"path": "README.md", "line": 123, "url": "https://github.com/yaojingang/GEORank/blob/424a0cf92b37ad63c94ae9dc6f39745189ab7c94/README.md#L123", "note": "官方 README 的 Docker Compose 本地部署与迁移服务"},
-      {"path": "README.md", "line": 172, "url": "https://github.com/yaojingang/GEORank/blob/424a0cf92b37ad63c94ae9dc6f39745189ab7c94/README.md#L172", "note": "官方 README 的开源边界：不含真实 key、生产库、客户记录与私有内容"},
-      {"path": "README.md", "line": 216, "url": "https://github.com/yaojingang/GEORank/blob/424a0cf92b37ad63c94ae9dc6f39745189ab7c94/README.md#L216", "note": "官方 README 的不出售排名、不保证推荐与平台无关声明"},
-      {"path": "README.md", "line": 220, "url": "https://github.com/yaojingang/GEORank/blob/424a0cf92b37ad63c94ae9dc6f39745189ab7c94/README.md#L220", "note": "官方 README 的 Apache-2.0 代码与 DATA_LICENSE 数据权利分界"}
+      {
+        "path": "README.md",
+        "line": 9,
+        "url": "https://github.com/yaojingang/GEORank/blob/424a0cf92b37ad63c94ae9dc6f39745189ab7c94/README.md#L9",
+        "note": "官方 README 的 GEO 开源工作台定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 30,
+        "url": "https://github.com/yaojingang/GEORank/blob/424a0cf92b37ad63c94ae9dc6f39745189ab7c94/README.md#L30",
+        "note": "官方 README 的诊断→提问→方案→关键词/结构化/知识库工作流"
+      },
+      {
+        "path": "README.md",
+        "line": 43,
+        "url": "https://github.com/yaojingang/GEORank/blob/424a0cf92b37ad63c94ae9dc6f39745189ab7c94/README.md#L43",
+        "note": "官方 README 的发现/诊断/问答/规划/拓展/结构化/管理七步"
+      },
+      {
+        "path": "README.md",
+        "line": 55,
+        "url": "https://github.com/yaojingang/GEORank/blob/424a0cf92b37ad63c94ae9dc6f39745189ab7c94/README.md#L55",
+        "note": "官方 README 的公司目录、诊断、问答、方案、拓词、工具与后台模块"
+      },
+      {
+        "path": "README.md",
+        "line": 78,
+        "url": "https://github.com/yaojingang/GEORank/blob/424a0cf92b37ad63c94ae9dc6f39745189ab7c94/README.md#L78",
+        "note": "官方 README 的 monorepo 技术栈与数据服务"
+      },
+      {
+        "path": "README.md",
+        "line": 123,
+        "url": "https://github.com/yaojingang/GEORank/blob/424a0cf92b37ad63c94ae9dc6f39745189ab7c94/README.md#L123",
+        "note": "官方 README 的 Docker Compose 本地部署与迁移服务"
+      },
+      {
+        "path": "README.md",
+        "line": 172,
+        "url": "https://github.com/yaojingang/GEORank/blob/424a0cf92b37ad63c94ae9dc6f39745189ab7c94/README.md#L172",
+        "note": "官方 README 的开源边界：不含真实 key、生产库、客户记录与私有内容"
+      },
+      {
+        "path": "README.md",
+        "line": 216,
+        "url": "https://github.com/yaojingang/GEORank/blob/424a0cf92b37ad63c94ae9dc6f39745189ab7c94/README.md#L216",
+        "note": "官方 README 的不出售排名、不保证推荐与平台无关声明"
+      },
+      {
+        "path": "README.md",
+        "line": 220,
+        "url": "https://github.com/yaojingang/GEORank/blob/424a0cf92b37ad63c94ae9dc6f39745189ab7c94/README.md#L220",
+        "note": "官方 README 的 Apache-2.0 代码与 DATA_LICENSE 数据权利分界"
+      }
     ],
     "evidence_commit": "424a0cf92b37ad63c94ae9dc6f39745189ab7c94",
-    "license_review": {"status": "custom", "label": "Apache-2.0（代码）+ 公共数据附加权利", "source": "https://github.com/yaojingang/GEORank/blob/424a0cf92b37ad63c94ae9dc6f39745189ab7c94/LICENSE", "note": "代码、工程文档与配置模板为 Apache-2.0；专家资料、姓名、肖像、书籍封面、品牌与内置首页内容受 DATA_LICENSE.md 的额外权利边界，Apache-2.0 不授予公开权、肖像权、隐私权、商标权或背书权；模型 API、数据库与第三方依赖各自条款。"}
+    "license_review": {
+      "status": "custom",
+      "label": "Apache-2.0（代码）+ 公共数据附加权利",
+      "source": "https://github.com/yaojingang/GEORank/blob/424a0cf92b37ad63c94ae9dc6f39745189ab7c94/LICENSE",
+      "note": "代码、工程文档与配置模板为 Apache-2.0；专家资料、姓名、肖像、书籍封面、品牌与内置首页内容受 DATA_LICENSE.md 的额外权利边界，Apache-2.0 不授予公开权、肖像权、隐私权、商标权或背书权；模型 API、数据库与第三方依赖各自条款。"
+    }
   },
   {
     "repo": "heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit",
@@ -1170,18 +1420,68 @@
     "reviewed_at": "2026-12-08",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 3, "url": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit/blob/cec98a9cab382d28dfe5b4ed0de444f33c455cb5/README.md#L3", "note": "官方 README 的把跨境 SOP 转成可复用 Agent 工作流定位；非实机测试"},
-      {"path": "README.md", "line": 13, "url": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit/blob/cec98a9cab382d28dfe5b4ed0de444f33c455cb5/README.md#L13", "note": "官方 README 的标准 Prompt + 输入模板 + 真实案例交付方式"},
-      {"path": "README.md", "line": 36, "url": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit/blob/cec98a9cab382d28dfe5b4ed0de444f33c455cb5/README.md#L36", "note": "官方 README 的原始 SOP 含禁止做法、仓库只实现合规路径"},
-      {"path": "README.md", "line": 50, "url": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit/blob/cec98a9cab382d28dfe5b4ed0de444f33c455cb5/README.md#L50", "note": "官方 README 的 7 个 Agent 模块与版本"},
-      {"path": "README.md", "line": 78, "url": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit/blob/cec98a9cab382d28dfe5b4ed0de444f33c455cb5/README.md#L78", "note": "官方 README 的零 API key、三文件即可跑与任意 LLM"},
-      {"path": "README.md", "line": 108, "url": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit/blob/cec98a9cab382d28dfe5b4ed0de444f33c455cb5/README.md#L108", "note": "官方 README 的指标交脚本、卖点收敛与 06/07 回流闭环"},
-      {"path": "README.md", "line": 201, "url": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit/blob/cec98a9cab382d28dfe5b4ed0de444f33c455cb5/README.md#L201", "note": "官方 README 的 Shopee/Mercado Livre 一等支持与其他平台字段适配"},
-      {"path": "README.md", "line": 222, "url": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit/blob/cec98a9cab382d28dfe5b4ed0de444f33c455cb5/README.md#L222", "note": "官方 README 的合规声明与平台规则复核责任"},
-      {"path": "README.md", "line": 239, "url": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit/blob/cec98a9cab382d28dfe5b4ed0de444f33c455cb5/README.md#L239", "note": "官方 README 的 v0.3 beta 现状与 v1.0 完整素材包路线图"}
+      {
+        "path": "README.md",
+        "line": 3,
+        "url": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit/blob/cec98a9cab382d28dfe5b4ed0de444f33c455cb5/README.md#L3",
+        "note": "官方 README 的把跨境 SOP 转成可复用 Agent 工作流定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 13,
+        "url": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit/blob/cec98a9cab382d28dfe5b4ed0de444f33c455cb5/README.md#L13",
+        "note": "官方 README 的标准 Prompt + 输入模板 + 真实案例交付方式"
+      },
+      {
+        "path": "README.md",
+        "line": 36,
+        "url": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit/blob/cec98a9cab382d28dfe5b4ed0de444f33c455cb5/README.md#L36",
+        "note": "官方 README 的原始 SOP 含禁止做法、仓库只实现合规路径"
+      },
+      {
+        "path": "README.md",
+        "line": 50,
+        "url": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit/blob/cec98a9cab382d28dfe5b4ed0de444f33c455cb5/README.md#L50",
+        "note": "官方 README 的 7 个 Agent 模块与版本"
+      },
+      {
+        "path": "README.md",
+        "line": 78,
+        "url": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit/blob/cec98a9cab382d28dfe5b4ed0de444f33c455cb5/README.md#L78",
+        "note": "官方 README 的零 API key、三文件即可跑与任意 LLM"
+      },
+      {
+        "path": "README.md",
+        "line": 108,
+        "url": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit/blob/cec98a9cab382d28dfe5b4ed0de444f33c455cb5/README.md#L108",
+        "note": "官方 README 的指标交脚本、卖点收敛与 06/07 回流闭环"
+      },
+      {
+        "path": "README.md",
+        "line": 201,
+        "url": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit/blob/cec98a9cab382d28dfe5b4ed0de444f33c455cb5/README.md#L201",
+        "note": "官方 README 的 Shopee/Mercado Livre 一等支持与其他平台字段适配"
+      },
+      {
+        "path": "README.md",
+        "line": 222,
+        "url": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit/blob/cec98a9cab382d28dfe5b4ed0de444f33c455cb5/README.md#L222",
+        "note": "官方 README 的合规声明与平台规则复核责任"
+      },
+      {
+        "path": "README.md",
+        "line": 239,
+        "url": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit/blob/cec98a9cab382d28dfe5b4ed0de444f33c455cb5/README.md#L239",
+        "note": "官方 README 的 v0.3 beta 现状与 v1.0 完整素材包路线图"
+      }
     ],
     "evidence_commit": "cec98a9cab382d28dfe5b4ed0de444f33c455cb5",
-    "license_review": {"status": "verified", "label": "MIT", "source": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit/blob/cec98a9cab382d28dfe5b4ed0de444f33c455cb5/LICENSE", "note": "仓库 LICENSE 为 MIT（版权 2026 AI Cross Border Ecommerce Agent Toolkit Contributors）；原始 SOP PDF、示例数据、平台规则、LLM 服务与商标各自条款；仓库不含真实店铺/账号/买家信息，案例需脱敏。"}
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit/blob/cec98a9cab382d28dfe5b4ed0de444f33c455cb5/LICENSE",
+      "note": "仓库 LICENSE 为 MIT（版权 2026 AI Cross Border Ecommerce Agent Toolkit Contributors）；原始 SOP PDF、示例数据、平台规则、LLM 服务与商标各自条款；仓库不含真实店铺/账号/买家信息，案例需脱敏。"
+    }
   },
   {
     "repo": "woniuniuniu/dsh-media-desk",
@@ -1194,17 +1494,62 @@
     "reviewed_at": "2026-12-08",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 10, "url": "https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L10", "note": "官方 README 的 DSH 插件与一句话出脚本/封面/配图/分镜定位；非实机测试"},
-      {"path": "README.md", "line": 49, "url": "https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L49", "note": "官方 README 的五个页面与一键成稿流程"},
-      {"path": "README.md", "line": 53, "url": "https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L53", "note": "官方 README 支持的中外平台列表"},
-      {"path": "README.md", "line": 169, "url": "https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L169", "note": "官方 README 的 DSH 版本要求与测试环境"},
-      {"path": "README.md", "line": 207, "url": "https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L207", "note": "官方 README 的免费插件、自备模型与生图 Key"},
-      {"path": "README.md", "line": 213, "url": "https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L213", "note": "官方 README 的 Monid 账号导入与按次计费"},
-      {"path": "README.md", "line": 259, "url": "https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L259", "note": "官方 README：不能直接发布，需复制或导出"},
-      {"path": "README.md", "line": 267, "url": "https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L267", "note": "官方 README 的本机存储位置与无云端账号"}
+      {
+        "path": "README.md",
+        "line": 10,
+        "url": "https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L10",
+        "note": "官方 README 的 DSH 插件与一句话出脚本/封面/配图/分镜定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 49,
+        "url": "https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L49",
+        "note": "官方 README 的五个页面与一键成稿流程"
+      },
+      {
+        "path": "README.md",
+        "line": 53,
+        "url": "https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L53",
+        "note": "官方 README 支持的中外平台列表"
+      },
+      {
+        "path": "README.md",
+        "line": 169,
+        "url": "https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L169",
+        "note": "官方 README 的 DSH 版本要求与测试环境"
+      },
+      {
+        "path": "README.md",
+        "line": 207,
+        "url": "https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L207",
+        "note": "官方 README 的免费插件、自备模型与生图 Key"
+      },
+      {
+        "path": "README.md",
+        "line": 213,
+        "url": "https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L213",
+        "note": "官方 README 的 Monid 账号导入与按次计费"
+      },
+      {
+        "path": "README.md",
+        "line": 259,
+        "url": "https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L259",
+        "note": "官方 README：不能直接发布，需复制或导出"
+      },
+      {
+        "path": "README.md",
+        "line": 267,
+        "url": "https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L267",
+        "note": "官方 README 的本机存储位置与无云端账号"
+      }
     ],
     "evidence_commit": "d51464345705489b942bdcec242375ee3930c2b6",
-    "license_review": {"status": "verified", "label": "MIT", "source": "https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/LICENSE", "note": "仓库 LICENSE 为 MIT（Copyright 2026 woniuniuniu / 蜗牛的科技笔记）；DeepSeek Harness 名称与标识归其所有者，Monid、生图模型 API、平台内容与示例素材各自条款。"}
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/LICENSE",
+      "note": "仓库 LICENSE 为 MIT（Copyright 2026 woniuniuniu / 蜗牛的科技笔记）；DeepSeek Harness 名称与标识归其所有者，Monid、生图模型 API、平台内容与示例素材各自条款。"
+    }
   },
   {
     "repo": "dansugc/reverse-engineer-marketing",
@@ -1217,18 +1562,68 @@
     "reviewed_at": "2026-12-08",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 5, "url": "https://github.com/dansugc/reverse-engineer-marketing/blob/5b78198b2578997412853ab0858b10670fa74984/README.md#L5", "note": "官方 README 的贴链接即得整套营销机器定位；非实机测试"},
-      {"path": "README.md", "line": 19, "url": "https://github.com/dansugc/reverse-engineer-marketing/blob/5b78198b2578997412853ab0858b10670fa74984/README.md#L19", "note": "官方 README 的逐条证据与未知项原则"},
-      {"path": "README.md", "line": 40, "url": "https://github.com/dansugc/reverse-engineer-marketing/blob/5b78198b2578997412853ab0858b10670fa74984/README.md#L40", "note": "官方 README 的无 Key 免费数据源范围"},
-      {"path": "README.md", "line": 45, "url": "https://github.com/dansugc/reverse-engineer-marketing/blob/5b78198b2578997412853ab0858b10670fa74984/README.md#L45", "note": "官方 README 的 Scrape Creators 与 Anthropic Key"},
-      {"path": "README.md", "line": 116, "url": "https://github.com/dansugc/reverse-engineer-marketing/blob/5b78198b2578997412853ab0858b10670fa74984/README.md#L116", "note": "官方 README 的 MCP server 与 agent 自写报告"},
-      {"path": "README.md", "line": 212, "url": "https://github.com/dansugc/reverse-engineer-marketing/blob/5b78198b2578997412853ab0858b10670fa74984/README.md#L212", "note": "官方 README 的证据契约：观察/推导/未知与不臆造花费"},
-      {"path": "README.md", "line": 216, "url": "https://github.com/dansugc/reverse-engineer-marketing/blob/5b78198b2578997412853ab0858b10670fa74984/README.md#L216", "note": "官方 README 的单次成本与 24 小时缓存"},
-      {"path": "README.md", "line": 220, "url": "https://github.com/dansugc/reverse-engineer-marketing/blob/5b78198b2578997412853ab0858b10670fa74984/README.md#L220", "note": "官方 README 的只读公开信息与竞品 IP 边界"},
-      {"path": "README.md", "line": 226, "url": "https://github.com/dansugc/reverse-engineer-marketing/blob/5b78198b2578997412853ab0858b10670fa74984/README.md#L226", "note": "官方 README 的可见性限制与匹配误差"}
+      {
+        "path": "README.md",
+        "line": 5,
+        "url": "https://github.com/dansugc/reverse-engineer-marketing/blob/5b78198b2578997412853ab0858b10670fa74984/README.md#L5",
+        "note": "官方 README 的贴链接即得整套营销机器定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 19,
+        "url": "https://github.com/dansugc/reverse-engineer-marketing/blob/5b78198b2578997412853ab0858b10670fa74984/README.md#L19",
+        "note": "官方 README 的逐条证据与未知项原则"
+      },
+      {
+        "path": "README.md",
+        "line": 40,
+        "url": "https://github.com/dansugc/reverse-engineer-marketing/blob/5b78198b2578997412853ab0858b10670fa74984/README.md#L40",
+        "note": "官方 README 的无 Key 免费数据源范围"
+      },
+      {
+        "path": "README.md",
+        "line": 45,
+        "url": "https://github.com/dansugc/reverse-engineer-marketing/blob/5b78198b2578997412853ab0858b10670fa74984/README.md#L45",
+        "note": "官方 README 的 Scrape Creators 与 Anthropic Key"
+      },
+      {
+        "path": "README.md",
+        "line": 116,
+        "url": "https://github.com/dansugc/reverse-engineer-marketing/blob/5b78198b2578997412853ab0858b10670fa74984/README.md#L116",
+        "note": "官方 README 的 MCP server 与 agent 自写报告"
+      },
+      {
+        "path": "README.md",
+        "line": 212,
+        "url": "https://github.com/dansugc/reverse-engineer-marketing/blob/5b78198b2578997412853ab0858b10670fa74984/README.md#L212",
+        "note": "官方 README 的证据契约：观察/推导/未知与不臆造花费"
+      },
+      {
+        "path": "README.md",
+        "line": 216,
+        "url": "https://github.com/dansugc/reverse-engineer-marketing/blob/5b78198b2578997412853ab0858b10670fa74984/README.md#L216",
+        "note": "官方 README 的单次成本与 24 小时缓存"
+      },
+      {
+        "path": "README.md",
+        "line": 220,
+        "url": "https://github.com/dansugc/reverse-engineer-marketing/blob/5b78198b2578997412853ab0858b10670fa74984/README.md#L220",
+        "note": "官方 README 的只读公开信息与竞品 IP 边界"
+      },
+      {
+        "path": "README.md",
+        "line": 226,
+        "url": "https://github.com/dansugc/reverse-engineer-marketing/blob/5b78198b2578997412853ab0858b10670fa74984/README.md#L226",
+        "note": "官方 README 的可见性限制与匹配误差"
+      }
     ],
     "evidence_commit": "5b78198b2578997412853ab0858b10670fa74984",
-    "license_review": {"status": "verified", "label": "MIT", "source": "https://github.com/dansugc/reverse-engineer-marketing/blob/5b78198b2578997412853ab0858b10670fa74984/LICENSE", "note": "仓库 LICENSE 为 MIT（Copyright 2026 Daniel Hangan / DansUGC）；Scrape Creators、Anthropic/Claude Code/Codex、各广告库与平台内容、示例报告中的第三方广告与素材各自条款。"}
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/dansugc/reverse-engineer-marketing/blob/5b78198b2578997412853ab0858b10670fa74984/LICENSE",
+      "note": "仓库 LICENSE 为 MIT（Copyright 2026 Daniel Hangan / DansUGC）；Scrape Creators、Anthropic/Claude Code/Codex、各广告库与平台内容、示例报告中的第三方广告与素材各自条款。"
+    }
   },
   {
     "repo": "chainepic/gsc-bing-yandex-dashboard",
@@ -1241,17 +1636,62 @@
     "reviewed_at": "2026-12-08",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 3, "url": "https://github.com/chainepic/gsc-bing-yandex-dashboard/blob/ae81e4b40a73d704a8195edb51ba070d1527c158/README.md#L3", "note": "官方 README 的三引擎自托管看板定位；非实机测试"},
-      {"path": "README.md", "line": 31, "url": "https://github.com/chainepic/gsc-bing-yandex-dashboard/blob/ae81e4b40a73d704a8195edb51ba070d1527c158/README.md#L31", "note": "官方 README 的单 SQLite、三官方 API 与 28/56/90 天窗口"},
-      {"path": "README.md", "line": 33, "url": "https://github.com/chainepic/gsc-bing-yandex-dashboard/blob/ae81e4b40a73d704a8195edb51ba070d1527c158/README.md#L33", "note": "官方 README 的凭证加密存本机 ./data"},
-      {"path": "README.md", "line": 179, "url": "https://github.com/chainepic/gsc-bing-yandex-dashboard/blob/ae81e4b40a73d704a8195edb51ba070d1527c158/README.md#L179", "note": "官方 README 的每日 cron 与日报推送"},
-      {"path": "README.md", "line": 182, "url": "https://github.com/chainepic/gsc-bing-yandex-dashboard/blob/ae81e4b40a73d704a8195edb51ba070d1527c158/README.md#L182", "note": "官方 README 的 v1 范围外功能"},
-      {"path": "README.md", "line": 205, "url": "https://github.com/chainepic/gsc-bing-yandex-dashboard/blob/ae81e4b40a73d704a8195edb51ba070d1527c158/README.md#L205", "note": "官方 README 的 Node.js 20+/pnpm 9+ 与 Docker 要求"},
-      {"path": "README.md", "line": 251, "url": "https://github.com/chainepic/gsc-bing-yandex-dashboard/blob/ae81e4b40a73d704a8195edb51ba070d1527c158/README.md#L251", "note": "官方 README 的三引擎认证方式与 GSC 服务账号限制"},
-      {"path": "README.md", "line": 327, "url": "https://github.com/chainepic/gsc-bing-yandex-dashboard/blob/ae81e4b40a73d704a8195edb51ba070d1527c158/README.md#L327", "note": "官方 README 的 MIT 代码与 Chainepic/产品商标边界"}
+      {
+        "path": "README.md",
+        "line": 3,
+        "url": "https://github.com/chainepic/gsc-bing-yandex-dashboard/blob/ae81e4b40a73d704a8195edb51ba070d1527c158/README.md#L3",
+        "note": "官方 README 的三引擎自托管看板定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 31,
+        "url": "https://github.com/chainepic/gsc-bing-yandex-dashboard/blob/ae81e4b40a73d704a8195edb51ba070d1527c158/README.md#L31",
+        "note": "官方 README 的单 SQLite、三官方 API 与 28/56/90 天窗口"
+      },
+      {
+        "path": "README.md",
+        "line": 33,
+        "url": "https://github.com/chainepic/gsc-bing-yandex-dashboard/blob/ae81e4b40a73d704a8195edb51ba070d1527c158/README.md#L33",
+        "note": "官方 README 的凭证加密存本机 ./data"
+      },
+      {
+        "path": "README.md",
+        "line": 179,
+        "url": "https://github.com/chainepic/gsc-bing-yandex-dashboard/blob/ae81e4b40a73d704a8195edb51ba070d1527c158/README.md#L179",
+        "note": "官方 README 的每日 cron 与日报推送"
+      },
+      {
+        "path": "README.md",
+        "line": 182,
+        "url": "https://github.com/chainepic/gsc-bing-yandex-dashboard/blob/ae81e4b40a73d704a8195edb51ba070d1527c158/README.md#L182",
+        "note": "官方 README 的 v1 范围外功能"
+      },
+      {
+        "path": "README.md",
+        "line": 205,
+        "url": "https://github.com/chainepic/gsc-bing-yandex-dashboard/blob/ae81e4b40a73d704a8195edb51ba070d1527c158/README.md#L205",
+        "note": "官方 README 的 Node.js 20+/pnpm 9+ 与 Docker 要求"
+      },
+      {
+        "path": "README.md",
+        "line": 251,
+        "url": "https://github.com/chainepic/gsc-bing-yandex-dashboard/blob/ae81e4b40a73d704a8195edb51ba070d1527c158/README.md#L251",
+        "note": "官方 README 的三引擎认证方式与 GSC 服务账号限制"
+      },
+      {
+        "path": "README.md",
+        "line": 327,
+        "url": "https://github.com/chainepic/gsc-bing-yandex-dashboard/blob/ae81e4b40a73d704a8195edb51ba070d1527c158/README.md#L327",
+        "note": "官方 README 的 MIT 代码与 Chainepic/产品商标边界"
+      }
     ],
     "evidence_commit": "ae81e4b40a73d704a8195edb51ba070d1527c158",
-    "license_review": {"status": "verified", "label": "MIT（代码）+ 商标/品牌除外", "source": "https://github.com/chainepic/gsc-bing-yandex-dashboard/blob/ae81e4b40a73d704a8195edb51ba070d1527c158/LICENSE", "note": "仓库 LICENSE 为 MIT（Copyright 2026 Chainepic LTD）；NOTICE 明确 Google/Bing/Yandex 商标归各自所有者，本项目无关联或背书，Chainepic、GSC · Bing · Yandex Dashboard 与 Search Triad 名称/logo 为 Chainepic 商标；平台 API 条款与数据归属另计。"}
+    "license_review": {
+      "status": "verified",
+      "label": "MIT（代码）+ 商标/品牌除外",
+      "source": "https://github.com/chainepic/gsc-bing-yandex-dashboard/blob/ae81e4b40a73d704a8195edb51ba070d1527c158/LICENSE",
+      "note": "仓库 LICENSE 为 MIT（Copyright 2026 Chainepic LTD）；NOTICE 明确 Google/Bing/Yandex 商标归各自所有者，本项目无关联或背书，Chainepic、GSC · Bing · Yandex Dashboard 与 Search Triad 名称/logo 为 Chainepic 商标；平台 API 条款与数据归属另计。"
+    }
   },
   {
     "repo": "KylonAI/self-driving-seo",
@@ -1264,18 +1704,269 @@
     "reviewed_at": "2026-12-11",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 3, "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L3", "note": "官方 README 的开源 Agent SEO 闭环与 Skills/scripts/Automation 定位；非实机测试"},
-      {"path": "README.md", "line": 9, "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L9", "note": "官方 README 的 8x 非品牌点击自测与人工发布边界"},
-      {"path": "README.md", "line": 13, "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L13", "note": "官方 README 的四步循环"},
-      {"path": "README.md", "line": 16, "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L16", "note": "官方 README 的每日一个滚动 draft 与安全机械修复范围"},
-      {"path": "README.md", "line": 17, "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L17", "note": "官方 README 的人工发布与禁止改 robots.txt/删页/tracking"},
-      {"path": "README.md", "line": 18, "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L18", "note": "官方 README 的 14 天发布后回归监控"},
-      {"path": "README.md", "line": 35, "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L35", "note": "官方 README 的 Skill、四轨规则与 Keyword Desk schema"},
-      {"path": "README.md", "line": 56, "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L56", "note": "官方 README 的 Python 3.10+ 与仅标准库要求"},
-      {"path": "README.md", "line": 86, "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L86", "note": "官方 README：automations 与 Skill 为模板,未从该仓库实跑"},
-      {"path": "README.md", "line": 90, "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L90", "note": "官方 README 的 MIT 许可"}
+      {
+        "path": "README.md",
+        "line": 3,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L3",
+        "note": "官方 README 的开源 Agent SEO 闭环与 Skills/scripts/Automation 定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 9,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L9",
+        "note": "官方 README 的 8x 非品牌点击自测与人工发布边界"
+      },
+      {
+        "path": "README.md",
+        "line": 13,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L13",
+        "note": "官方 README 的四步循环"
+      },
+      {
+        "path": "README.md",
+        "line": 16,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L16",
+        "note": "官方 README 的每日一个滚动 draft 与安全机械修复范围"
+      },
+      {
+        "path": "README.md",
+        "line": 17,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L17",
+        "note": "官方 README 的人工发布与禁止改 robots.txt/删页/tracking"
+      },
+      {
+        "path": "README.md",
+        "line": 18,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L18",
+        "note": "官方 README 的 14 天发布后回归监控"
+      },
+      {
+        "path": "README.md",
+        "line": 35,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L35",
+        "note": "官方 README 的 Skill、四轨规则与 Keyword Desk schema"
+      },
+      {
+        "path": "README.md",
+        "line": 56,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L56",
+        "note": "官方 README 的 Python 3.10+ 与仅标准库要求"
+      },
+      {
+        "path": "README.md",
+        "line": 86,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L86",
+        "note": "官方 README：automations 与 Skill 为模板,未从该仓库实跑"
+      },
+      {
+        "path": "README.md",
+        "line": 90,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L90",
+        "note": "官方 README 的 MIT 许可"
+      }
     ],
     "evidence_commit": "d6e0cb4580a8b6cca5810a7416a24442ace42813",
-    "license_review": {"status": "verified", "label": "MIT", "source": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/LICENSE", "note": "仓库 LICENSE 为 MIT（Copyright 2026 Pure Reason Inc.）；GSC 数据、Kylon/Claude/Codex 平台、第三方内容与商标各自条款；示例与 fixture 使用 synthetic example.com 数据。"}
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/LICENSE",
+      "note": "仓库 LICENSE 为 MIT（Copyright 2026 Pure Reason Inc.）；GSC 数据、Kylon/Claude/Codex 平台、第三方内容与商标各自条款；示例与 fixture 使用 synthetic example.com 数据。"
+    }
+  },
+  {
+    "repo": "ethanplusai/sellbird",
+    "name": "Sellbird（原 Harvey）",
+    "category": "crm_email",
+    "scope": "core",
+    "description": "开源冷邮件触达平台，运行在你已有的 Agent 与 Claude/ChatGPT 会员计划内：自动查找符合你产品需求的公司与决策人、验证邮箱地址、逐封撰写个性化冷邮件，默认在你确认后才发出，并持续处理回信；数据与执行都留在本机。",
+    "boundary": "AGPL-3.0 强 copyleft，对外提供网络服务时的修改需开源；需本地 Python 3.11+ 与自有 LLM 会员或 API 凭据；冷邮件群发受目标邮箱服务商反垃圾与频控规则约束，发送域需自行配置 SPF/DKIM/DMARC 并履行退订义务，送达率与合规风险由自托管方承担；项目由 Harvey 更名而来，README 功能描述未经本文实测验证。",
+    "baseline": false,
+    "reviewed_at": "2026-12-12",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 10,
+        "url": "https://github.com/ethanplusai/sellbird/blob/b9787e43dd06f75fb000b42aab8cd611fd93abb4/README.md#L10",
+        "note": "官方 README 对“运行在 Agent 与会员计划内的开源触达平台”的定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 13,
+        "url": "https://github.com/ethanplusai/sellbird/blob/b9787e43dd06f75fb000b42aab8cd611fd93abb4/README.md#L13",
+        "note": "官方 README 的公司/决策人发现、邮箱验证与逐封个性化冷邮件流程"
+      },
+      {
+        "path": "README.md",
+        "line": 14,
+        "url": "https://github.com/ethanplusai/sellbird/blob/b9787e43dd06f75fb000b42aab8cd611fd93abb4/README.md#L14",
+        "note": "官方 README 的默认人工审批后才外发机制"
+      },
+      {
+        "path": "README.md",
+        "line": 21,
+        "url": "https://github.com/ethanplusai/sellbird/blob/b9787e43dd06f75fb000b42aab8cd611fd93abb4/README.md#L21",
+        "note": "官方 README 徽章声明的 AGPL-3.0 许可"
+      }
+    ],
+    "evidence_commit": "b9787e43dd06f75fb000b42aab8cd611fd93abb4",
+    "license_review": {
+      "status": "verified",
+      "label": "AGPL-3.0",
+      "source": "https://github.com/ethanplusai/sellbird/blob/b9787e43dd06f75fb000b42aab8cd611fd93abb4/LICENSE",
+      "note": "仓库 LICENSE 为 AGPL-3.0；Claude/ChatGPT 等第三方平台服务条款另计；README 徽章与 Trendshift 引用为作者自我宣传。"
+    }
+  },
+  {
+    "repo": "warmbly/warmbly",
+    "name": "Warmbly",
+    "category": "crm_email",
+    "scope": "core",
+    "description": "开源 agentic 冷邮件与邮箱预热（warmup）平台：自托管的 B2B 冷触达服务，覆盖多邮箱管理、AI 生成邮件序列、自动化预热与回复跟踪，README 自称是目前最大的开源 B2B 冷邮件外联与预热服务。",
+    "boundary": "自动发送与预热行为受 Gmail/Outlook 等服务商反垃圾与频控政策约束，激进预热易导致域名被限流；自托管需自建数据库与队列 worker；发送域声誉、SPF/DKIM/DMARC 与收件人退订义务由运营者承担；“最大开源”为作者宣称，功能完整度未经本文实测。",
+    "baseline": false,
+    "reviewed_at": "2026-12-12",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 8,
+        "url": "https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L8",
+        "note": "官方 README 的 agentic 冷邮件与预热平台定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 36,
+        "url": "https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L36",
+        "note": "官方 README 的使用自有邮箱跑冷邮件活动的说明"
+      },
+      {
+        "path": "README.md",
+        "line": 49,
+        "url": "https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L49",
+        "note": "官方 README 的送达率管理（退信/投诉/抑制/收件箱放置）能力"
+      }
+    ],
+    "evidence_commit": "2340a10072efa5f8b7828f1e260e3b34a02eaf01",
+    "license_review": {
+      "status": "verified",
+      "label": "Apache-2.0",
+      "source": "https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/LICENSE",
+      "note": "仓库 LICENSE 为 Apache-2.0；邮箱服务商 API 与第三方模型服务条款另计。"
+    }
+  },
+  {
+    "repo": "trypostit/trypost",
+    "name": "TryPost",
+    "category": "publishing",
+    "scope": "core",
+    "description": "面向人与 AI Agent 的开源社媒调度器：通过 MCP 或 REST API 让 Claude、ChatGPT、Cursor 等 Agent 用自然语言创作、排期并把帖子发布到各社交平台，同时为团队保留编辑器、日历与发布前审批流；README 称多数帖子已由 Agent 与脚本产生。",
+    "boundary": "许可证为 AGPL-3.0（LICENSE.md）；发布依赖各社交平台 OAuth 授权与 API 配额，平台政策变化或账号风控由运营者承担；TryPost Cloud 为商业托管、自托管功能子集以文档为准；多渠道与 Agent 能力范围按 README 描述，未经本文实机验证。",
+    "baseline": false,
+    "reviewed_at": "2026-12-12",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 5,
+        "url": "https://github.com/trypostit/trypost/blob/fdfdcbc7d39fc074237267ea324695ca12b07a69/README.md#L5",
+        "note": "官方 README 的人机共用作社媒调度器定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 8,
+        "url": "https://github.com/trypostit/trypost/blob/fdfdcbc7d39fc074237267ea324695ca12b07a69/README.md#L8",
+        "note": "官方 README 的 Agent 经 MCP/REST 创作、排期与发布说明"
+      },
+      {
+        "path": "README.md",
+        "line": 36,
+        "url": "https://github.com/trypostit/trypost/blob/fdfdcbc7d39fc074237267ea324695ca12b07a69/README.md#L36",
+        "note": "官方 README 的 MCP 客户端连接与队列/洞察用法示例"
+      }
+    ],
+    "evidence_commit": "fdfdcbc7d39fc074237267ea324695ca12b07a69",
+    "license_review": {
+      "status": "verified",
+      "label": "AGPL-3.0",
+      "source": "https://github.com/trypostit/trypost/blob/fdfdcbc7d39fc074237267ea324695ca12b07a69/LICENSE.md",
+      "note": "许可证文件为 LICENSE.md（AGPL-3.0）；社交平台 API 条款与 TryPost Cloud 服务条款另计。"
+    }
+  },
+  {
+    "repo": "saurabhsharma2u/search-console-mcp",
+    "name": "Search Console MCP",
+    "category": "seo_geo",
+    "scope": "adjacent",
+    "description": "把 Google Search Console、Bing Webmaster Tools、GA4 与 AdSense 合并进同一个上下文窗口的 MCP 服务器：让 AI Agent 直接回答站点流量、排名与收入问题，v2.1.5 起支持 GSC 官方 generativeAi 口径（AI Overviews、AI Mode 与 Discover AI）及 GA4 的 AI 助手引荐流量分析。",
+    "boundary": "需自有 Google/Bing 账户 OAuth 授权并受官方 API 配额与字段限制；GSC generativeAi 官方口径不返回 query 与 position，query 级 AI 表现为作者启发式补充，Bing AI 表现为自建启发式检测；MIT；本文未安装、未连接真实账户实测。",
+    "baseline": false,
+    "reviewed_at": "2026-12-12",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 5,
+        "url": "https://github.com/saurabhsharma2u/search-console-mcp/blob/4eed1e2908a04bf3bcce64239193b51c27366ae9/README.md#L5",
+        "note": "官方 README 的四合一上下文定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 7,
+        "url": "https://github.com/saurabhsharma2u/search-console-mcp/blob/4eed1e2908a04bf3bcce64239193b51c27366ae9/README.md#L7",
+        "note": "官方 README 的用 Agent 直接问答替代 CSV 导出"
+      },
+      {
+        "path": "README.md",
+        "line": 25,
+        "url": "https://github.com/saurabhsharma2u/search-console-mcp/blob/4eed1e2908a04bf3bcce64239193b51c27366ae9/README.md#L25",
+        "note": "官方 README 的 v2.1.5 generativeAi 官方口径与启发式补充说明"
+      }
+    ],
+    "evidence_commit": "4eed1e2908a04bf3bcce64239193b51c27366ae9",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/saurabhsharma2u/search-console-mcp/blob/4eed1e2908a04bf3bcce64239193b51c27366ae9/LICENSE",
+      "note": "仓库 LICENSE 为 MIT；Google/Bing 官方 API 数据与服务条款另计。"
+    }
+  },
+  {
+    "repo": "dalroot/agentic-seo",
+    "name": "Agentic SEO",
+    "category": "seo_geo",
+    "scope": "adjacent",
+    "description": "自主式 AI SEO 与 GEO 引擎：一条命令完成全站审计，用确定性代码审计替代 LLM 幻觉，覆盖技术 SEO、Core Web Vitals、Schema.org 校验、AI 搜索（GEO/AEO）优化与 Google Search Console 持续同步，以 PyPI 包发布并可一键部署到 Cloudflare Workers/DigitalOcean。",
+    "boundary": "较新项目（约 30 star），社区成熟度有限；GEO/AEO 检测部分为启发式方法；“100% deterministic”“一条命令优化一切”为作者自述；完整功能需自有 GSC 授权与可选第三方 API 凭据；MIT；未经本文实机验证。",
+    "baseline": false,
+    "reviewed_at": "2026-12-12",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 5,
+        "url": "https://github.com/dalroot/agentic-seo/blob/076298081f5d922add5ca96eb87dd1f733072c2a/README.md#L5",
+        "note": "官方 README 的自主 SEO/GEO 引擎定位；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 26,
+        "url": "https://github.com/dalroot/agentic-seo/blob/076298081f5d922add5ca96eb87dd1f733072c2a/README.md#L26",
+        "note": "官方 README 的确定性代码审计替代幻觉自述"
+      },
+      {
+        "path": "README.md",
+        "line": 26,
+        "url": "https://github.com/dalroot/agentic-seo/blob/076298081f5d922add5ca96eb87dd1f733072c2a/README.md#L26",
+        "note": "官方 README 的 GEO/AEO 优化与 GSC 持续同步能力"
+      }
+    ],
+    "evidence_commit": "076298081f5d922add5ca96eb87dd1f733072c2a",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/dalroot/agentic-seo/blob/076298081f5d922add5ca96eb87dd1f733072c2a/LICENSE",
+      "note": "仓库 LICENSE 为 MIT；Google Search Console 数据与第三方部署平台条款另计。"
+    }
   }
 ]
