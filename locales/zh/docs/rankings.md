@@ -1,6 +1,6 @@
 # 排行视图
 
-快照：`2026-12-12T07:53:26+00:00`。这是 GitHub 维护元数据排行，不是营销影响力榜。所有视图都先按维护状态分层。
+快照：`2026-12-12T07:55:09+00:00`。这是 GitHub 维护元数据排行，不是营销影响力榜。所有视图都先按维护状态分层。
 
 ## 综合维护分
 
@@ -11,7 +11,7 @@
 | [Twenty](https://github.com/twentyhq/twenty) | CRM、生命周期与邮件 | 近 90 天有提交 | 62168 | 5118 | 2026-12-12 | 98.35 |
 | [Postiz](https://github.com/gitroomhq/postiz-app) | 排期、发布与分发 | 近 90 天有提交 | 43594 | 1002 | 2026-12-11 | 96.84 |
 | [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | 社媒数据、监控与调研 | 近 90 天有提交 | 36349 | 458 | 2026-12-11 | 95.83 |
-| [OpenMotion](https://github.com/nexu-io/openmotion) | 内容生产与营销自动化 | 近 90 天有提交 | 19679 | 944 | 2026-12-11 | 94.1 |
+| [OpenMotion](https://github.com/nexu-io/openmotion) | 内容生产与营销自动化 | 近 90 天有提交 | 19680 | 944 | 2026-12-11 | 94.1 |
 | [Agent Reach](https://github.com/Panniantong/Agent-Reach) | 社媒数据、监控与调研 | 近 90 天有提交 | 119698 | 166 | 2026-12-12 | 93.81 |
 | [Umami](https://github.com/umami-software/umami) | 分析、归因与转化 | 近 90 天有提交 | 40743 | 387 | 2026-12-03 | 92.99 |
 | [Dub Links](https://github.com/dubinc/dub.link) | 分析、归因与转化 | 近 90 天有提交 | 25288 | 1431 | 2026-12-03 | 92.98 |
@@ -43,7 +43,7 @@
 | [1000UserGuide](https://github.com/naxiaoduo/1000UserGuide) | 渠道库、手册与参考索引 | 近 90 天有提交 | 4174 | 5 | 2026-11-19 | 58.46 |
 | [Self-media Content Workflow](https://github.com/yanhua1010/self-media-content-workflow) | 营销 Skills 与 agent 工作流 | 近 90 天有提交 | 771 | 23 | 2026-11-09 | 58.34 |
 | [Search Console MCP](https://github.com/saurabhsharma2u/search-console-mcp) | SEO 与生成式引擎优化 | 近 90 天有提交 | 340 | 8 | 2026-12-11 | 57.45 |
-| [Hermes SEO](https://github.com/yuzushi-dev/hermes-seo) | SEO 与生成式引擎优化 | 近 90 天有提交 | 132 | 99 | 2026-10-22 | 57.16 |
+| [Hermes SEO](https://github.com/yuzushi-dev/hermes-seo) | SEO 与生成式引擎优化 | 近 90 天有提交 | 132 | 99 | 2026-10-22 | 57.15 |
 | [E-commerce Visual Copywriting](https://github.com/feichanggege/ecommerce-visual-copywriting-skill) | 营销 Skills 与 agent 工作流 | 近 90 天有提交 | 1746 | 13 | 2026-10-30 | 56.27 |
 | [AI Cross-Border Ecommerce Agent Toolkit](https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit) | 营销 Skills 与 agent 工作流 | 近 90 天有提交 | 1599 | 18 | 2026-10-18 | 55.77 |
 | [MultiPost Extension](https://github.com/leaperone/MultiPost-Extension) | 排期、发布与分发 | 近 90 天有提交 | 3983 | 7 | 2026-10-24 | 55.07 |
@@ -80,7 +80,7 @@
 | [listmonk](https://github.com/knadh/listmonk) | CRM、生命周期与邮件 | 近 90 天有提交 | 24665 | 351 | 2026-12-05 | 91.32 |
 | [Saleor](https://github.com/saleor/saleor) | 电商、PIM 与店面 | 近 90 天有提交 | 23656 | 84 | 2026-12-11 | 84.82 |
 | [Douyin/TikTok Download API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) | 社媒数据、监控与调研 | 近 90 天有提交 | 21876 | 336 | 2026-12-06 | 90.87 |
-| [OpenMotion](https://github.com/nexu-io/openmotion) | 内容生产与营销自动化 | 近 90 天有提交 | 19679 | 944 | 2026-12-11 | 94.1 |
+| [OpenMotion](https://github.com/nexu-io/openmotion) | 内容生产与营销自动化 | 近 90 天有提交 | 19680 | 944 | 2026-12-11 | 94.1 |
 | [social-auto-upload](https://github.com/dreammis/social-auto-upload) | 排期、发布与分发 | 近 90 天有提交 | 17467 | 21 | 2026-11-27 | 72.46 |
 | [XHS-Downloader](https://github.com/JoeanAmier/XHS-Downloader) | 社媒数据、监控与调研 | 近 90 天有提交 | 13602 | 28 | 2026-12-09 | 76.17 |
 | [Mautic](https://github.com/mautic/mautic) | CRM、生命周期与邮件 | 近 90 天有提交 | 11212 | 1944 | 2026-12-11 | 92.13 |
@@ -109,7 +109,7 @@
 | [Self-media Content Workflow](https://github.com/yanhua1010/self-media-content-workflow) | 营销 Skills 与 agent 工作流 | 近 90 天有提交 | 771 | 23 | 2026-11-09 | 58.34 |
 | [Search Console MCP](https://github.com/saurabhsharma2u/search-console-mcp) | SEO 与生成式引擎优化 | 近 90 天有提交 | 340 | 8 | 2026-12-11 | 57.45 |
 | [Oil Tone](https://github.com/oil-oil/oil-tone) | 营销 Skills 与 agent 工作流 | 近 90 天有提交 | 293 | 7 | 2026-11-28 | 52.81 |
-| [Hermes SEO](https://github.com/yuzushi-dev/hermes-seo) | SEO 与生成式引擎优化 | 近 90 天有提交 | 132 | 99 | 2026-10-22 | 57.16 |
+| [Hermes SEO](https://github.com/yuzushi-dev/hermes-seo) | SEO 与生成式引擎优化 | 近 90 天有提交 | 132 | 99 | 2026-10-22 | 57.15 |
 | [GSC · Bing · Yandex Dashboard](https://github.com/chainepic/gsc-bing-yandex-dashboard) | SEO 与生成式引擎优化 | 近 90 天有提交 | 89 | 8 | 2026-10-12 | 40.75 |
 | [Self-driving SEO](https://github.com/KylonAI/self-driving-seo) | SEO 与生成式引擎优化 | 近 90 天有提交 | 87 | 2 | 2026-12-09 | 45.84 |
 | [BeatGEO](https://github.com/BeatAPI/BeatGEO) | SEO 与生成式引擎优化 | 近 90 天有提交 | 68 | 19 | 2026-11-30 | 53.46 |
@@ -133,7 +133,7 @@
 | [Dub Links](https://github.com/dubinc/dub.link) | 分析、归因与转化 | 近 90 天有提交 | 25288 | 1431 | 2026-12-03 | 92.98 |
 | [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | 营销 Skills 与 agent 工作流 | 近 90 天有提交 | 65859 | 1323 | 2026-12-11 | 98.39 |
 | [Postiz](https://github.com/gitroomhq/postiz-app) | 排期、发布与分发 | 近 90 天有提交 | 43594 | 1002 | 2026-12-11 | 96.84 |
-| [OpenMotion](https://github.com/nexu-io/openmotion) | 内容生产与营销自动化 | 近 90 天有提交 | 19679 | 944 | 2026-12-11 | 94.1 |
+| [OpenMotion](https://github.com/nexu-io/openmotion) | 内容生产与营销自动化 | 近 90 天有提交 | 19680 | 944 | 2026-12-11 | 94.1 |
 | [Sellbird（原 Harvey）](https://github.com/ethanplusai/sellbird) | CRM、生命周期与邮件 | 近 90 天有提交 | 10677 | 546 | 2026-12-11 | 91.95 |
 | [Last 30 Days](https://github.com/mvanhorn/last30days-skill) | 社媒数据、监控与调研 | 近 90 天有提交 | 83640 | 535 | 2026-12-11 | 99.27 |
 | [GEOInflow](https://github.com/yaojingang/GEOInflow) | SEO 与生成式引擎优化 | 近 90 天有提交 | 901 | 522 | 2026-12-10 | 83.11 |
@@ -148,7 +148,7 @@
 | [Agent Reach](https://github.com/Panniantong/Agent-Reach) | 社媒数据、监控与调研 | 近 90 天有提交 | 119698 | 166 | 2026-12-12 | 93.81 |
 | [TryPost](https://github.com/trypostit/trypost) | 排期、发布与分发 | 近 90 天有提交 | 1662 | 129 | 2026-12-11 | 78.03 |
 | [Digital Marketing Pro](https://github.com/indranilbanerjee/digital-marketing-pro) | 营销 Skills 与 agent 工作流 | 近 90 天有提交 | 1023 | 112 | 2026-12-02 | 73.2 |
-| [Hermes SEO](https://github.com/yuzushi-dev/hermes-seo) | SEO 与生成式引擎优化 | 近 90 天有提交 | 132 | 99 | 2026-10-22 | 57.16 |
+| [Hermes SEO](https://github.com/yuzushi-dev/hermes-seo) | SEO 与生成式引擎优化 | 近 90 天有提交 | 132 | 99 | 2026-10-22 | 57.15 |
 | [Saleor](https://github.com/saleor/saleor) | 电商、PIM 与店面 | 近 90 天有提交 | 23656 | 84 | 2026-12-11 | 84.82 |
 | [AiToEarn](https://github.com/yikart/AiToEarn) | 排期、发布与分发 | 近 90 天有提交 | 29253 | 73 | 2026-12-11 | 84.71 |
 | [Social Media Agent](https://github.com/langchain-ai/social-media-agent) | 内容生产与营销自动化 | 近 90 天有提交 | 3090 | 67 | 2026-12-09 | 75.95 |
@@ -201,7 +201,7 @@
 | [Search Console MCP](https://github.com/saurabhsharma2u/search-console-mcp) | SEO 与生成式引擎优化 | 近 90 天有提交 | 340 | 8 | 2026-12-11 | 57.45 |
 | [Plausible Analytics](https://github.com/plausible/analytics) | 分析、归因与转化 | 近 90 天有提交 | 30084 | 234 | 2026-12-11 | 91.35 |
 | [AiToEarn](https://github.com/yikart/AiToEarn) | 排期、发布与分发 | 近 90 天有提交 | 29253 | 73 | 2026-12-11 | 84.71 |
-| [OpenMotion](https://github.com/nexu-io/openmotion) | 内容生产与营销自动化 | 近 90 天有提交 | 19679 | 944 | 2026-12-11 | 94.1 |
+| [OpenMotion](https://github.com/nexu-io/openmotion) | 内容生产与营销自动化 | 近 90 天有提交 | 19680 | 944 | 2026-12-11 | 94.1 |
 | [Mautic](https://github.com/mautic/mautic) | CRM、生命周期与邮件 | 近 90 天有提交 | 11212 | 1944 | 2026-12-11 | 92.13 |
 | [Postiz](https://github.com/gitroomhq/postiz-app) | 排期、发布与分发 | 近 90 天有提交 | 43594 | 1002 | 2026-12-11 | 96.84 |
 | [Sellbird（原 Harvey）](https://github.com/ethanplusai/sellbird) | CRM、生命周期与邮件 | 近 90 天有提交 | 10677 | 546 | 2026-12-11 | 91.95 |
@@ -229,7 +229,7 @@
 | [Self-media Content Workflow](https://github.com/yanhua1010/self-media-content-workflow) | 营销 Skills 与 agent 工作流 | 近 90 天有提交 | 771 | 23 | 2026-11-09 | 58.34 |
 | [E-commerce Visual Copywriting](https://github.com/feichanggege/ecommerce-visual-copywriting-skill) | 营销 Skills 与 agent 工作流 | 近 90 天有提交 | 1746 | 13 | 2026-10-30 | 56.27 |
 | [MultiPost Extension](https://github.com/leaperone/MultiPost-Extension) | 排期、发布与分发 | 近 90 天有提交 | 3983 | 7 | 2026-10-24 | 55.07 |
-| [Hermes SEO](https://github.com/yuzushi-dev/hermes-seo) | SEO 与生成式引擎优化 | 近 90 天有提交 | 132 | 99 | 2026-10-22 | 57.16 |
+| [Hermes SEO](https://github.com/yuzushi-dev/hermes-seo) | SEO 与生成式引擎优化 | 近 90 天有提交 | 132 | 99 | 2026-10-22 | 57.15 |
 | [AI Cross-Border Ecommerce Agent Toolkit](https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit) | 营销 Skills 与 agent 工作流 | 近 90 天有提交 | 1599 | 18 | 2026-10-18 | 55.77 |
 | [GSC · Bing · Yandex Dashboard](https://github.com/chainepic/gsc-bing-yandex-dashboard) | SEO 与生成式引擎优化 | 近 90 天有提交 | 89 | 8 | 2026-10-12 | 40.75 |
 | [Publish Precheck](https://github.com/yuwen-cool/yuwen-publish-precheck) | 营销 Skills 与 agent 工作流 | 近 90 天有提交 | 830 | 4 | 2026-10-08 | 44.57 |
