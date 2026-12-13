@@ -1968,5 +1968,49 @@
       "source": "https://github.com/dalroot/agentic-seo/blob/076298081f5d922add5ca96eb87dd1f733072c2a/LICENSE",
       "note": "仓库 LICENSE 为 MIT；Google Search Console 数据与第三方部署平台条款另计。"
     }
+  },
+  {
+    "repo": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+    "name": "Akii: SEO & AI Search Optimizer",
+    "category": "seo_geo",
+    "scope": "adjacent",
+    "description": "Akii Technologies 维护的 Claude Code 插件，包含 12 个技能、5 个代理和 3 条命令。支持站点 SEO 审计、内容规划、JSON-LD 结构化数据、断链检查，以及基于公开信号的 AI 搜索可见性检查。",
+    "boundary": "需安装 Claude Code。AI 搜索可见性通常来自标注来源的公开信号代理估计；已连接的 Ahrefs Brand Radar 观察数据为可选。可见性检查并非直接查询引擎，审计结果不保证搜索排名或引用。此记录根据固定提交的文档核对，未实机运行。",
+    "baseline": false,
+    "reviewed_at": "2026-12-14",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 87,
+        "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/aed4de4e3beb80b812c82f628e5a40c36477f15c/README.md#L87",
+        "note": "官方 README 的技能列表"
+      },
+      {
+        "path": "README.md",
+        "line": 94,
+        "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/aed4de4e3beb80b812c82f628e5a40c36477f15c/README.md#L94",
+        "note": "站点 SEO 审计"
+      },
+      {
+        "path": "README.md",
+        "line": 102,
+        "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/aed4de4e3beb80b812c82f628e5a40c36477f15c/README.md#L102",
+        "note": "JSON-LD 结构化数据"
+      },
+      {
+        "path": "README.md",
+        "line": 115,
+        "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/aed4de4e3beb80b812c82f628e5a40c36477f15c/README.md#L115",
+        "note": "对公开信号、代理估计和可选 Brand Radar 数据的说明"
+      }
+    ],
+    "evidence_commit": "aed4de4e3beb80b812c82f628e5a40c36477f15c",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/aed4de4e3beb80b812c82f628e5a40c36477f15c/LICENSE",
+      "note": "仓库 LICENSE 为 MIT；Claude Code、Ahrefs、第三方数据和商标各有独立条款。"
+    }
   }
 ]
