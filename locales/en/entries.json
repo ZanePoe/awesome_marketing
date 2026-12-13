@@ -383,5 +383,12 @@
     "boundary": "A young project (around 30 stars) with limited community maturity; parts of GEO/AEO detection are heuristic; “100% deterministic” and “optimize everything in one command” are the author's claims; full functionality needs your own GSC grant and optional third-party API credentials; MIT; not run live here.",
     "license_label": "MIT",
     "license_note": "Repo LICENSE is MIT; Google Search Console data and third-party deployment platforms keep their own terms."
+  },
+  "akii-technologies-ltd/akii-seo-ai-search-optimizer": {
+    "name": "Akii: SEO & AI Search Optimizer",
+    "description": "A Claude Code plugin from Akii Technologies with 12 skills, five agents and three commands for site SEO audits, content planning, JSON-LD, broken-link checks and AI-search visibility checks based on public signals.",
+    "boundary": "Requires Claude Code. AI-search visibility usually uses labeled estimates from public signals, with optional observations from connected Ahrefs Brand Radar. The visibility checks make no direct queries to the AI engines and do not guarantee rankings or citations. Reviewed against a pinned source revision without running the plugin.",
+    "license_label": "MIT",
+    "license_note": "The repository license is MIT. Claude Code, Ahrefs, third-party data and trademarks retain their own terms."
   }
 }

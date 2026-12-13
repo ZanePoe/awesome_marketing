@@ -9,7 +9,7 @@ Claude Code、Codex 等 agent 的营销技能集合，覆盖 CRO、文案、SEO�
 
 - 分类：营销 Skills 与 agent 工作流；核心候选。
 - 范围边界：技能提供流程与模板，不替代投放预算、品牌策略与法务审查；示例指标与效果为作者自述，未独立复测。需宿主 agent 支持 Skills。
-- 维护状态：近 90 天有提交；30 天 334 次提交，90 天 1323 次提交。
+- 维护状态：近 90 天有提交；30 天 332 次提交，90 天 1323 次提交。
 - 许可：[MIT](https://github.com/coreyhaines31/marketingskills/blob/b985a4d730746020a35e0cc5b40b41ce09b296d4/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 MIT；第三方依赖、素材、数据源与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/coreyhaines31/marketingskills/blob/b985a4d730746020a35e0cc5b40b41ce09b296d4/README.md#L1)。
 
@@ -89,7 +89,7 @@ Claude Code、Codex 等 agent 的营销技能集合，覆盖 CRO、文案、SEO�
 
 - 分类：社媒数据、监控与调研；核心候选。
 - 范围边界：依赖平台公开数据与登录态/接口配额，抓取与再分发受平台条款限制；摘要与趋势判断为模型输出，需人工核对原始帖。
-- 维护状态：近 90 天有提交；30 天 303 次提交，90 天 536 次提交。
+- 维护状态：近 90 天有提交；30 天 301 次提交，90 天 536 次提交。
 - 许可：[MIT](https://github.com/mvanhorn/last30days-skill/blob/f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 MIT；第三方依赖、素材、数据源与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/mvanhorn/last30days-skill/blob/f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7/README.md#L1)。
 
@@ -99,7 +99,7 @@ Claude Code、Codex 等 agent 的营销技能集合，覆盖 CRO、文案、SEO�
 
 - 分类：社媒数据、监控与调研；相邻基础设施。
 - 范围边界：抓取频率与目标站点条款需自行控制；反爬、登录墙与 JS 渲染会影响结果，通知渠道另配。
-- 维护状态：近 90 天有提交；30 天 208 次提交，90 天 463 次提交。
+- 维护状态：近 90 天有提交；30 天 208 次提交，90 天 460 次提交。
 - 许可：[Apache-2.0](https://github.com/dgtlmoon/changedetection.io/blob/70d51430c4d360c1dedba6232c4e253dc63c2b9e/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 Apache-2.0；第三方依赖、素材、数据源与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/dgtlmoon/changedetection.io/blob/70d51430c4d360c1dedba6232c4e253dc63c2b9e/README.md#L3)。
 
@@ -129,7 +129,7 @@ Claude Code、Codex 等 agent 的营销技能集合，覆盖 CRO、文案、SEO�
 
 - 分类：社媒数据、监控与调研；核心候选。
 - 范围边界：发布依赖平台账号与 API，趋势与效果学习为作者流程；内容合规与账号风险由使用者承担。
-- 维护状态：近 90 天有提交；30 天 25 次提交，90 天 415 次提交。
+- 维护状态：近 90 天有提交；30 天 25 次提交，90 天 412 次提交。
 - 许可：[Apache-2.0](https://github.com/ZJU-REAL/Easel/blob/3294244f25bfc15db4fac027a5a5474f282ad1fa/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 Apache-2.0；第三方依赖、素材、数据源与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/ZJU-REAL/Easel/blob/3294244f25bfc15db4fac027a5a5474f282ad1fa/README.md#L21)。
 
@@ -169,7 +169,7 @@ Claude Code、Codex 等 agent 的营销技能集合，覆盖 CRO、文案、SEO�
 
 - 分类：排期、发布与分发；核心候选。
 - 范围边界：自托管需数据库、队列、OAuth 应用与持续升级；各平台 API 审核与发布限制另计，托管版有付费条款。
-- 维护状态：近 90 天有提交；30 天 295 次提交，90 天 997 次提交。
+- 维护状态：近 90 天有提交；30 天 293 次提交，90 天 997 次提交。
 - 许可：[AGPL-3.0](https://github.com/gitroomhq/postiz-app/blob/49b808b2309fa1d8d05d6697fa3aa433f01dc1d8/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 AGPL-3.0；第三方依赖、素材、数据源与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/gitroomhq/postiz-app/blob/49b808b2309fa1d8d05d6697fa3aa433f01dc1d8/README.md#L20)。
 
@@ -189,7 +189,7 @@ Claude Code、Codex 等 agent 的营销技能集合，覆盖 CRO、文案、SEO�
 
 - 分类：排期、发布与分发；核心候选。
 - 范围边界：许可证为 AGPL-3.0（LICENSE.md）；发布依赖各社交平台 OAuth 授权与 API 配额，平台政策变化或账号风控由运营者承担；TryPost Cloud 为商业托管、自托管功能子集以文档为准；多渠道与 Agent 能力范围按 README 描述，未经本文实机验证。
-- 维护状态：近 90 天有提交；30 天 55 次提交，90 天 131 次提交。
+- 维护状态：近 90 天有提交；30 天 54 次提交，90 天 130 次提交。
 - 许可：[AGPL-3.0](https://github.com/trypostit/trypost/blob/fdfdcbc7d39fc074237267ea324695ca12b07a69/LICENSE.md)；开放许可证已核验。许可证文件为 LICENSE.md（AGPL-3.0）；社交平台 API 条款与 TryPost Cloud 服务条款另计。
 - 功能核验：2026-12-12；[来源 1](https://github.com/trypostit/trypost/blob/fdfdcbc7d39fc074237267ea324695ca12b07a69/README.md#L5) · [来源 2](https://github.com/trypostit/trypost/blob/fdfdcbc7d39fc074237267ea324695ca12b07a69/README.md#L8) · [来源 3](https://github.com/trypostit/trypost/blob/fdfdcbc7d39fc074237267ea324695ca12b07a69/README.md#L36)。
 
@@ -219,7 +219,7 @@ Claude Code、Codex 等 agent 的营销技能集合，覆盖 CRO、文案、SEO�
 
 - 分类：SEO 与生成式引擎优化；核心候选。
 - 范围边界：SEO 建议依赖站点可抓取性与搜索引擎当前规则；GEO/AEO 指标无统一标准，结果不保证排名或收录；Google OAuth 等可选集成需自备账号。
-- 维护状态：近 90 天有提交；30 天 212 次提交，90 天 474 次提交。
+- 维护状态：近 90 天有提交；30 天 208 次提交，90 天 474 次提交。
 - 许可：[MIT](https://github.com/AgriciDaniel/claude-seo/blob/b209a0976b2bf5b1363c537c2505a53c2680316f/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 MIT；第三方依赖、素材、数据源与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/AgriciDaniel/claude-seo/blob/b209a0976b2bf5b1363c537c2505a53c2680316f/README.md#L2)。
 
@@ -273,6 +273,16 @@ BeatAPI 开源的 GEO/AEO 工作台：跟踪品牌在 AI 答案中的提及与�
 - 许可：[MIT](https://github.com/BeatAPI/BeatGEO/blob/ecb9921b96e3d04dbb665e9cbc1585729a3f0d1b/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 MIT；第三方依赖、素材、数据源与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/BeatAPI/BeatGEO/blob/ecb9921b96e3d04dbb665e9cbc1585729a3f0d1b/README.md#L7)。
 
+## [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)
+
+Akii Technologies 维护的 Claude Code 插件，包含 12 个技能、5 个代理和 3 条命令。支持站点 SEO 审计、内容规划、JSON-LD 结构化数据、断链检查，以及基于公开信号的 AI 搜索可见性检查。
+
+- 分类：SEO 与生成式引擎优化；相邻基础设施。
+- 范围边界：需安装 Claude Code。AI 搜索可见性通常来自标注来源的公开信号代理估计；已连接的 Ahrefs Brand Radar 观察数据为可选。可见性检查并非直接查询引擎，审计结果不保证搜索排名或引用。此记录根据固定提交的文档核对，未实机运行。
+- 维护状态：近 90 天有提交；30 天 2 次提交，90 天 8 次提交。
+- 许可：[MIT](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/aed4de4e3beb80b812c82f628e5a40c36477f15c/LICENSE)；开放许可证已核验。仓库 LICENSE 为 MIT；Claude Code、Ahrefs、第三方数据和商标各有独立条款。
+- 功能核验：2026-12-14；[来源 1](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/aed4de4e3beb80b812c82f628e5a40c36477f15c/README.md#L87) · [来源 2](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/aed4de4e3beb80b812c82f628e5a40c36477f15c/README.md#L94) · [来源 3](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/aed4de4e3beb80b812c82f628e5a40c36477f15c/README.md#L102) · [来源 4](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/aed4de4e3beb80b812c82f628e5a40c36477f15c/README.md#L115)。
+
 ## [Yao GEO Skills](https://github.com/yaojingang/yao-geo-skills)
 
 24 个 GEO 工作流 Skill 包，覆盖战略诊断、页面技术、内容生产、知识资产、监测归因、研究拓词与 GEOFlow 运营；每个 skill 含 SKILL.md、manifest、brief 模板、eval 用例与说明页，并提供仓库结构校验。
@@ -289,7 +299,7 @@ BeatAPI 开源的 GEO/AEO 工作台：跟踪品牌在 AI 答案中的提及与�
 
 - 分类：SEO 与生成式引擎优化；相邻基础设施。
 - 范围边界：较新项目（约 30 star），社区成熟度有限；GEO/AEO 检测部分为启发式方法；“100% deterministic”“一条命令优化一切”为作者自述；完整功能需自有 GSC 授权与可选第三方 API 凭据；MIT；未经本文实机验证。
-- 维护状态：近 90 天有提交；30 天 8 次提交，90 天 20 次提交。
+- 维护状态：近 90 天有提交；30 天 3 次提交，90 天 20 次提交。
 - 许可：[MIT](https://github.com/dalroot/agentic-seo/blob/076298081f5d922add5ca96eb87dd1f733072c2a/LICENSE)；开放许可证已核验。仓库 LICENSE 为 MIT；Google Search Console 数据与第三方部署平台条款另计。
 - 功能核验：2026-12-12；[来源 1](https://github.com/dalroot/agentic-seo/blob/076298081f5d922add5ca96eb87dd1f733072c2a/README.md#L5) · [来源 2](https://github.com/dalroot/agentic-seo/blob/076298081f5d922add5ca96eb87dd1f733072c2a/README.md#L26) · [来源 3](https://github.com/dalroot/agentic-seo/blob/076298081f5d922add5ca96eb87dd1f733072c2a/README.md#L26)。
 
@@ -359,7 +369,7 @@ Next.js 的 SEO 管理插件：meta、Open Graph、JSON-LD、canonical 与 sitem
 
 - 分类：CRM、生命周期与邮件；核心候选。
 - 范围边界：AGPL-3.0 + 标记 @license Enterprise 的文件为商业许可 + 部分包 MIT；自托管需 Postgres/Redis 等运维；邮件、日历与 AI 功能依赖外部服务。
-- 维护状态：近 90 天有提交；30 天 2088 次提交，90 天 5085 次提交。
+- 维护状态：近 90 天有提交；30 天 2065 次提交，90 天 5084 次提交。
 - 许可：[AGPL-3.0 + 企业文件商业许可 + 部分 MIT](https://github.com/twentyhq/twenty/blob/991f0e5c8aa7e62e7bbc4b7e99f9c80493333e4b/LICENSE)；复合/条件许可。许可为 AGPL-3.0，标记 @license Enterprise 的文件与部分包分别采用商业许可和 MIT；自托管与第三方服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/twentyhq/twenty/blob/991f0e5c8aa7e62e7bbc4b7e99f9c80493333e4b/README.md#L7)。
 
@@ -369,7 +379,7 @@ Next.js 的 SEO 管理插件：meta、Open Graph、JSON-LD、canonical 与 sitem
 
 - 分类：CRM、生命周期与邮件；核心候选。
 - 范围边界：自托管需 LAMP/数据库与 cron，升级与插件兼容需维护；邮件发送合规与 CRM 数据治理由部署方负责。
-- 维护状态：近 90 天有提交；30 天 2016 次提交，90 天 4864 次提交。
+- 维护状态：近 90 天有提交；30 天 1936 次提交，90 天 4860 次提交。
 - 许可：[GPL-3.0-or-later](https://github.com/mautic/mautic/blob/6f990688d4fc852f8994666ea3ecf76c4cc6bf07/LICENSE.txt)；开放许可证已核验。LICENSE 为 GPL-3.0-or-later 正文；插件、主题与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/mautic/mautic/blob/6f990688d4fc852f8994666ea3ecf76c4cc6bf07/README.md#L4)。
 
@@ -399,7 +409,7 @@ Next.js 的 SEO 管理插件：meta、Open Graph、JSON-LD、canonical 与 sitem
 
 - 分类：CRM、生命周期与邮件；核心候选。
 - 范围边界：自动发送与预热行为受 Gmail/Outlook 等服务商反垃圾与频控政策约束，激进预热易导致域名被限流；自托管需自建数据库与队列 worker；发送域声誉、SPF/DKIM/DMARC 与收件人退订义务由运营者承担；“最大开源”为作者宣称，功能完整度未经本文实测。
-- 维护状态：近 90 天有提交；30 天 344 次提交，90 天 2676 次提交。
+- 维护状态：近 90 天有提交；30 天 333 次提交，90 天 2674 次提交。
 - 许可：[Apache-2.0](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/LICENSE)；开放许可证已核验。仓库 LICENSE 为 Apache-2.0；邮箱服务商 API 与第三方模型服务条款另计。
 - 功能核验：2026-12-12；[来源 1](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L8) · [来源 2](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L36) · [来源 3](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L49)。
 
@@ -419,7 +429,7 @@ Next.js 的 SEO 管理插件：meta、Open Graph、JSON-LD、canonical 与 sitem
 
 - 分类：分析、归因与转化；核心候选。
 - 范围边界：AGPL-3.0，apps/web 下 (ee) 目录另有商业许可；自托管需数据库、Redis 与域名/SSL；归因结果受 Cookie、跨域与广告拦截影响。
-- 维护状态：近 90 天有提交；30 天 1 次提交，90 天 1426 次提交。
+- 维护状态：近 90 天有提交；30 天 1 次提交，90 天 1418 次提交。
 - 许可：[AGPL-3.0 + ee 目录商业许可](https://github.com/dubinc/dub.link/blob/d491d094ff6d0285916338ce9df27a21690df4e8/LICENSE.md)；复合/条件许可。主体为 AGPL-3.0，apps/web 下 (ee) 目录另有商业许可；品牌、域名与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/dubinc/dub.link/blob/d491d094ff6d0285916338ce9df27a21690df4e8/README.md#L8)。
 
@@ -439,7 +449,7 @@ Next.js 的 SEO 管理插件：meta、Open Graph、JSON-LD、canonical 与 sitem
 
 - 分类：分析、归因与转化；核心候选。
 - 范围边界：自托管需 ClickHouse/Postgres 等组件；无 Cookie 不等于自动合规，仍需按地区评估隐私与同意要求。
-- 维护状态：近 90 天有提交；30 天 93 次提交，90 天 234 次提交。
+- 维护状态：近 90 天有提交；30 天 92 次提交，90 天 234 次提交。
 - 许可：[AGPL-3.0](https://github.com/plausible/analytics/blob/c63c269450d33fb503580f3b7fd752897087ba54/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 AGPL-3.0；第三方依赖、素材、数据源与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/plausible/analytics/blob/c63c269450d33fb503580f3b7fd752897087ba54/README.md#L1)。
 
@@ -449,7 +459,7 @@ WordPress 上的开源电商插件，支持商品、订单、支付、配送与�
 
 - 分类：电商、PIM 与店面；核心候选。
 - 范围边界：依赖 WordPress 主机与插件/主题生态，扩展质量与许可参差；支付、税务与 PCI 合规由站点方负责。
-- 维护状态：近 90 天有提交；30 天 651 次提交，90 天 1884 次提交。
+- 维护状态：近 90 天有提交；30 天 644 次提交，90 天 1881 次提交。
 - 许可：[GPL-2.0](https://github.com/woocommerce/woocommerce/blob/509fbf87d4af05fbfdb734c388b3df9616e4b4b0/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 GPL-2.0；第三方依赖、素材、数据源与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/woocommerce/woocommerce/blob/509fbf87d4af05fbfdb734c388b3df9616e4b4b0/README.md#L1)。
 
@@ -459,7 +469,7 @@ WordPress 上的开源电商插件，支持商品、订单、支付、配送与�
 
 - 分类：电商、PIM 与店面；核心候选。
 - 范围边界：POCL（Pimcore Open Core License），非 OSI 开源；部分企业功能另需商业许可；自托管需 PHP/MySQL 与运维，数据迁移成本高。
-- 维护状态：近 90 天有提交；30 天 165 次提交，90 天 491 次提交。
+- 维护状态：近 90 天有提交；30 天 164 次提交，90 天 491 次提交。
 - 许可：[POCL（Pimcore Open Core License）](https://github.com/pimcore/pimcore/blob/75b55ae5034366d4fe897cc4da1dd30774778a3f/LICENSE.md)；源码可见但非 OSI 开源。LICENSE 为 POCL，属开放核心而非 OSI 开源；部分企业功能需商业许可；第三方组件与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/pimcore/pimcore/blob/75b55ae5034366d4fe897cc4da1dd30774778a3f/README.md#L29)。
 
