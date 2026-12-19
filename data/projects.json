@@ -1284,29 +1284,134 @@
     "reviewed_at": "2026-12-17",
     "readme_path": "README.md",
     "evidence": [
-      {"path": "README.md", "line": 16, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/README.md#L16", "note": "官方 README 的 24 个 GEO skill 与 7 类覆盖范围"},
-      {"path": "README.md", "line": 23, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/README.md#L23", "note": "geo-content-production 6 个内容 skill 分类"},
-      {"path": "README.md", "line": 28, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/README.md#L28", "note": "每个 skill 的 SKILL.md、manifest、brief、eval 与说明页结构"},
-      {"path": "README.md", "line": 39, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/README.md#L39", "note": "validate_repository.py 仓库结构校验"},
-      {"path": "skills/yao-geo-title-optimizer/SKILL.md", "line": 18, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-title-optimizer/SKILL.md#L18", "note": "标题优化：GEO 标题库、加权评分、合规/蚕食检测与头部元数据"},
-      {"path": "skills/yao-geo-title-optimizer/SKILL.md", "line": 35, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-title-optimizer/SKILL.md#L35", "note": "GEOLab 加权评分权重：intent_match 30% 等"},
-      {"path": "skills/yao-geo-title-optimizer/SKILL.md", "line": 47, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-title-optimizer/SKILL.md#L47", "note": "四格式报告、title-packages.json 交接与 quality-report.json 质检"},
-      {"path": "skills/yao-geo-explainer-builder/SKILL.md", "line": 20, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-explainer-builder/SKILL.md#L20", "note": "科普/教程：8 大证据块、首屏直答、Key Facts、步骤与 FAQ 控制"},
-      {"path": "skills/yao-geo-explainer-builder/SKILL.md", "line": 24, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-explainer-builder/SKILL.md#L24", "note": "渲染 Markdown/HTML/DOCX/PDF、JSON-LD @graph 与确定性体检"},
-      {"path": "skills/yao-geo-comparison-builder/SKILL.md", "line": 30, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-comparison-builder/SKILL.md#L30", "note": "对比评测：内容主体前置 + 8 大证据块与同口径对比表"},
-      {"path": "skills/yao-geo-comparison-builder/SKILL.md", "line": 40, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-comparison-builder/SKILL.md#L40", "note": "四格式渲染、JSON-LD @graph、DOCX 溢出门禁与 quality-report"},
-      {"path": "skills/yao-geo-ranking-article-builder/SKILL.md", "line": 22, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-ranking-article-builder/SKILL.md#L22", "note": "榜单评测 GEO-RANK-SC v2.0 流程、来源分层与 URL 存活审计"},
-      {"path": "skills/yao-geo-ranking-article-builder/SKILL.md", "line": 31, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-ranking-article-builder/SKILL.md#L31", "note": "榜单四格式与 Article+ItemList+FAQPage JSON-LD @graph"},
-      {"path": "skills/yao-geo-content-refiner/SKILL.md", "line": 40, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-content-refiner/SKILL.md#L40", "note": "旧文重构：4 项技术与合规改造、外链属性与图片 alt"},
-      {"path": "skills/yao-geo-content-refiner/SKILL.md", "line": 43, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-content-refiner/SKILL.md#L43", "note": "交互并排对比 HTML、DOCX/PDF/MD、publish-meta 与前后复检"},
-      {"path": "skills/yao-geo-article-friendly/SKILL.md", "line": 36, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-article-friendly/SKILL.md#L36", "note": "单文件轻量改写：保留原标题 + 对题标题/Meta/JSON-LD"},
-      {"path": "skills/yao-geo-article-friendly/SKILL.md", "line": 44, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-article-friendly/SKILL.md#L44", "note": "确定性前后指标脚本与三类来源标签"},
-      {"path": "skills/yao-geo-title-optimizer/references/systematic-reporting-framework.md", "line": 15, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-title-optimizer/references/systematic-reporting-framework.md#L15", "note": "GEOLab/GEO Citation Lab 的 602 Prompt/23,745 引用/72 特征来源口径"},
-      {"path": "skills/yao-geo-explainer-builder/scripts/check_geo_readiness.py", "line": 9, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-explainer-builder/scripts/check_geo_readiness.py#L9", "note": "确定性 GEO/SEO 内容 readiness checker 与 Before/After 比较器"},
-      {"path": "LICENSE", "line": 1, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/LICENSE#L1", "note": "仓库 LICENSE 为 MIT"}
+      {
+        "path": "README.md",
+        "line": 16,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/README.md#L16",
+        "note": "官方 README 的 24 个 GEO skill 与 7 类覆盖范围"
+      },
+      {
+        "path": "README.md",
+        "line": 23,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/README.md#L23",
+        "note": "geo-content-production 6 个内容 skill 分类"
+      },
+      {
+        "path": "README.md",
+        "line": 28,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/README.md#L28",
+        "note": "每个 skill 的 SKILL.md、manifest、brief、eval 与说明页结构"
+      },
+      {
+        "path": "README.md",
+        "line": 39,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/README.md#L39",
+        "note": "validate_repository.py 仓库结构校验"
+      },
+      {
+        "path": "skills/yao-geo-title-optimizer/SKILL.md",
+        "line": 18,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-title-optimizer/SKILL.md#L18",
+        "note": "标题优化：GEO 标题库、加权评分、合规/蚕食检测与头部元数据"
+      },
+      {
+        "path": "skills/yao-geo-title-optimizer/SKILL.md",
+        "line": 35,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-title-optimizer/SKILL.md#L35",
+        "note": "GEOLab 加权评分权重：intent_match 30% 等"
+      },
+      {
+        "path": "skills/yao-geo-title-optimizer/SKILL.md",
+        "line": 47,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-title-optimizer/SKILL.md#L47",
+        "note": "四格式报告、title-packages.json 交接与 quality-report.json 质检"
+      },
+      {
+        "path": "skills/yao-geo-explainer-builder/SKILL.md",
+        "line": 20,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-explainer-builder/SKILL.md#L20",
+        "note": "科普/教程：8 大证据块、首屏直答、Key Facts、步骤与 FAQ 控制"
+      },
+      {
+        "path": "skills/yao-geo-explainer-builder/SKILL.md",
+        "line": 24,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-explainer-builder/SKILL.md#L24",
+        "note": "渲染 Markdown/HTML/DOCX/PDF、JSON-LD @graph 与确定性体检"
+      },
+      {
+        "path": "skills/yao-geo-comparison-builder/SKILL.md",
+        "line": 30,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-comparison-builder/SKILL.md#L30",
+        "note": "对比评测：内容主体前置 + 8 大证据块与同口径对比表"
+      },
+      {
+        "path": "skills/yao-geo-comparison-builder/SKILL.md",
+        "line": 40,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-comparison-builder/SKILL.md#L40",
+        "note": "四格式渲染、JSON-LD @graph、DOCX 溢出门禁与 quality-report"
+      },
+      {
+        "path": "skills/yao-geo-ranking-article-builder/SKILL.md",
+        "line": 22,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-ranking-article-builder/SKILL.md#L22",
+        "note": "榜单评测 GEO-RANK-SC v2.0 流程、来源分层与 URL 存活审计"
+      },
+      {
+        "path": "skills/yao-geo-ranking-article-builder/SKILL.md",
+        "line": 31,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-ranking-article-builder/SKILL.md#L31",
+        "note": "榜单四格式与 Article+ItemList+FAQPage JSON-LD @graph"
+      },
+      {
+        "path": "skills/yao-geo-content-refiner/SKILL.md",
+        "line": 40,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-content-refiner/SKILL.md#L40",
+        "note": "旧文重构：4 项技术与合规改造、外链属性与图片 alt"
+      },
+      {
+        "path": "skills/yao-geo-content-refiner/SKILL.md",
+        "line": 43,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-content-refiner/SKILL.md#L43",
+        "note": "交互并排对比 HTML、DOCX/PDF/MD、publish-meta 与前后复检"
+      },
+      {
+        "path": "skills/yao-geo-article-friendly/SKILL.md",
+        "line": 36,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-article-friendly/SKILL.md#L36",
+        "note": "单文件轻量改写：保留原标题 + 对题标题/Meta/JSON-LD"
+      },
+      {
+        "path": "skills/yao-geo-article-friendly/SKILL.md",
+        "line": 44,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-article-friendly/SKILL.md#L44",
+        "note": "确定性前后指标脚本与三类来源标签"
+      },
+      {
+        "path": "skills/yao-geo-title-optimizer/references/systematic-reporting-framework.md",
+        "line": 15,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-title-optimizer/references/systematic-reporting-framework.md#L15",
+        "note": "GEOLab/GEO Citation Lab 的 602 Prompt/23,745 引用/72 特征来源口径"
+      },
+      {
+        "path": "skills/yao-geo-explainer-builder/scripts/check_geo_readiness.py",
+        "line": 9,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-explainer-builder/scripts/check_geo_readiness.py#L9",
+        "note": "确定性 GEO/SEO 内容 readiness checker 与 Before/After 比较器"
+      },
+      {
+        "path": "LICENSE",
+        "line": 1,
+        "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/LICENSE#L1",
+        "note": "仓库 LICENSE 为 MIT"
+      }
     ],
     "evidence_commit": "c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c",
-    "license_review": {"status": "verified", "label": "MIT", "source": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/LICENSE", "note": "仓库 LICENSE 为 MIT（版权 2026 Yao）；Skill 调用的平台网页/API、模型服务、第三方数据、字体/素材、示例数据与商标各自条款；公开示例为合成或脱敏内容，不构成真实经营、AI 引用或排名结论。"}
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/LICENSE",
+      "note": "仓库 LICENSE 为 MIT（版权 2026 Yao）；Skill 调用的平台网页/API、模型服务、第三方数据、字体/素材、示例数据与商标各自条款；公开示例为合成或脱敏内容，不构成真实经营、AI 引用或排名结论。"
+    }
   },
   {
     "repo": "yaojingang/GEORank",
@@ -1940,6 +2045,230 @@
       "label": "MIT",
       "source": "https://github.com/dalroot/agentic-seo/blob/076298081f5d922add5ca96eb87dd1f733072c2a/LICENSE",
       "note": "仓库 LICENSE 为 MIT；Google Search Console 数据与第三方部署平台条款另计。"
+    }
+  },
+  {
+    "repo": "reply-team/jason-ai",
+    "name": "Jason AI GTM Harness",
+    "category": "crm_email",
+    "scope": "core",
+    "description": "Reply.io 出品的开源 AI SDR，运行在你已用的 AI 代理（Claude Code、Codex 等）内，负责找线索、规划触达、写发冷邮件与 LinkedIn 并读回复。",
+    "boundary": "依赖你已有的 AI 代理订阅与邮件/LinkedIn 服务商，本身不含模型 API 账单与坐席；外发邮件受目标平台条款与反垃圾（SPF/DKIM/DMARC）约束，线索与文案质量需人工复核，非实测效果。",
+    "baseline": false,
+    "reviewed_at": "2026-12-19",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 23,
+        "url": "https://github.com/reply-team/jason-ai/blob/242d380ff3a6062b066176dd7bfeea20c3236a95/README.md#L23",
+        "note": "官方 README：开源 AI SDR，运行在你已用的 AI 代理内；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 25,
+        "url": "https://github.com/reply-team/jason-ai/blob/242d380ff3a6062b066176dd7bfeea20c3236a95/README.md#L25",
+        "note": "官方 README：经服务商写发冷邮件与 LinkedIn 并读回复；非实机测试"
+      }
+    ],
+    "evidence_commit": "242d380ff3a6062b066176dd7bfeea20c3236a95",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/reply-team/jason-ai/blob/242d380ff3a6062b066176dd7bfeea20c3236a95/LICENSE",
+      "note": "仓库 LICENSE 识别为 MIT；邮件/LinkedIn 服务商 API、模型服务、第三方数据与商标条款另计。"
+    }
+  },
+  {
+    "repo": "abhinavxd/libredesk",
+    "name": "Libredesk",
+    "category": "crm_email",
+    "scope": "core",
+    "description": "开源、自托管的客服支持台，用单个二进制分发，统一处理邮件、实时聊天与 WhatsApp 会话，并带 CSAT 与坐席分析。",
+    "boundary": "自托管需自备服务器、数据库与 SMTP/IMAP、WhatsApp 等通道凭据；WhatsApp/邮件服务商与 SSO/OIDC 供应商各自条款另计，示例数据非真实经营。",
+    "baseline": false,
+    "reviewed_at": "2026-12-19",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 17,
+        "url": "https://github.com/abhinavxd/libredesk/blob/38cd3bc962cb2169b44e6d6cf9fff43296e3f1ab/README.md#L17",
+        "note": "官方 README：开源自托管客服软件，单二进制分发；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 45,
+        "url": "https://github.com/abhinavxd/libredesk/blob/38cd3bc962cb2169b44e6d6cf9fff43296e3f1ab/README.md#L45",
+        "note": "官方 README：CSAT 与坐席/响应分析；非实机测试"
+      }
+    ],
+    "evidence_commit": "38cd3bc962cb2169b44e6d6cf9fff43296e3f1ab",
+    "license_review": {
+      "status": "verified",
+      "label": "AGPL-3.0",
+      "source": "https://github.com/abhinavxd/libredesk/blob/38cd3bc962cb2169b44e6d6cf9fff43296e3f1ab/LICENSE",
+      "note": "仓库 LICENSE 识别为 AGPL-3.0；网络服务分发需关注 AGPL 源码开放义务，第三方通道与 SSO 服务条款另计。"
+    }
+  },
+  {
+    "repo": "postmill-ai/postmill-app",
+    "name": "Postmill",
+    "category": "publishing",
+    "scope": "core",
+    "description": "开源、AI 原生的社媒管理、设计与调度平台，面向代理与多品牌团队：可视化发布日历、45+ 渠道、46 个内置媒体工具，跨 31 家模型自带密钥 AI。",
+    "boundary": "自托管可掌控基础设施，但各社媒渠道 API、平台应用密钥与模型供应商各自条款另计；托管版才默认一键 OAuth，示例为官方截图，非实测效果。",
+    "baseline": false,
+    "reviewed_at": "2026-12-19",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 26,
+        "url": "https://github.com/postmill-ai/postmill-app/blob/21505377e1fdb4560b26856d86c9ab19465953c4/README.md#L26",
+        "note": "官方 README：开源 AI 原生社媒管理/设计/调度；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 28,
+        "url": "https://github.com/postmill-ai/postmill-app/blob/21505377e1fdb4560b26856d86c9ab19465953c4/README.md#L28",
+        "note": "官方 README：自托管社媒调度器、45+ 渠道、BYO-Key AI；非实机测试"
+      }
+    ],
+    "evidence_commit": "21505377e1fdb4560b26856d86c9ab19465953c4",
+    "license_review": {
+      "status": "verified",
+      "label": "AGPL-3.0",
+      "source": "https://github.com/postmill-ai/postmill-app/blob/21505377e1fdb4560b26856d86c9ab19465953c4/LICENSE",
+      "note": "仓库 LICENSE 识别为 AGPL-3.0；网络分发需关注 AGPL 义务，社媒平台 API、素材与模型服务条款另计。"
+    }
+  },
+  {
+    "repo": "Ratimon/openquok-monorepo",
+    "name": "OpenQuok",
+    "category": "publishing",
+    "scope": "core",
+    "description": "Agent 原生的社媒调度与目录发布 Content OS：写排社媒帖、发布前人工审阅、用浏览器扩展自动填目录表单，支持仪表盘、CLI、MCP 与公共 API 并自托管。",
+    "boundary": "各社媒网络保留各自发帖规则与限额，目录提交在目标站手动或半自动完成；浏览器扩展、平台应用密钥与第三方服务条款另计，示例非真实经营。",
+    "baseline": false,
+    "reviewed_at": "2026-12-19",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 7,
+        "url": "https://github.com/Ratimon/openquok-monorepo/blob/1d0fee9b10c73a98bd3414b7f5dff35a6431d329/README.md#L7",
+        "note": "官方 README：Agent 原生社媒调度工具/工作区；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 31,
+        "url": "https://github.com/Ratimon/openquok-monorepo/blob/1d0fee9b10c73a98bd3414b7f5dff35a6431d329/README.md#L31",
+        "note": "官方 README：写排社媒帖、发布前审阅、CLI/MCP/API、自托管；非实机测试"
+      }
+    ],
+    "evidence_commit": "1d0fee9b10c73a98bd3414b7f5dff35a6431d329",
+    "license_review": {
+      "status": "verified",
+      "label": "AGPL-3.0",
+      "source": "https://github.com/Ratimon/openquok-monorepo/blob/1d0fee9b10c73a98bd3414b7f5dff35a6431d329/LICENSE",
+      "note": "仓库 LICENSE 识别为 AGPL-3.0；monorepo 内子组件、社媒平台 API、浏览器扩展与第三方服务条款另计。"
+    }
+  },
+  {
+    "repo": "matomo-org/matomo",
+    "name": "Matomo",
+    "category": "analytics",
+    "scope": "core",
+    "description": "领先的自由开源数字分析平台，定位为 Google Analytics 的自由软件替代，装在自有服务器上、数据自持，内置隐私友好且支持电商/目标/活动跟踪等能力。",
+    "boundary": "自托管需服务器与数据库运维；插件生态、GeoIP 数据库与 Matomo Cloud 各自条款另计，云版与自托管功能有差异，指标口径需自行核验，非营销效果背书。",
+    "baseline": false,
+    "reviewed_at": "2026-12-19",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 14,
+        "url": "https://github.com/matomo-org/matomo/blob/8138ece8ab003ce5bbc618fdf371ae9405bfd38f/README.md#L14",
+        "note": "官方 README：领先的自由开源分析平台；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 20,
+        "url": "https://github.com/matomo-org/matomo/blob/8138ece8ab003ce5bbc618fdf371ae9405bfd38f/README.md#L20",
+        "note": "官方 README：GA 自由替代、数据自持、内置隐私；非实机测试"
+      }
+    ],
+    "evidence_commit": "8138ece8ab003ce5bbc618fdf371ae9405bfd38f",
+    "license_review": {
+      "status": "verified",
+      "label": "GPL-3.0",
+      "source": "https://github.com/matomo-org/matomo/blob/8138ece8ab003ce5bbc618fdf371ae9405bfd38f/LICENSE",
+      "note": "仓库 LICENSE 识别为 GPL-3.0；插件、GeoIP 数据、第三方库与 Matomo Cloud 服务条款另计。"
+    }
+  },
+  {
+    "repo": "bzsasson/screaming-frog-mcp",
+    "name": "Screaming Frog SEO Spider MCP (headless)",
+    "category": "seo_geo",
+    "scope": "adjacent",
+    "description": "驱动 Screaming Frog SEO Spider 命令行与已存爬取库的无头 MCP 服务器，让 Claude 等 MCP 客户端在 GUI 关闭时运行爬取、导出并分析，适合定时审计与 CI。",
+    "boundary": "社区项目，与 Screaming Frog 无隶属关系；需同机装有授权版 Screaming Frog 且 GUI 关闭（数据库单进程），非云爬虫；v24 起官方亦内置 MCP，二者定位不同。",
+    "baseline": false,
+    "reviewed_at": "2026-12-19",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 1,
+        "url": "https://github.com/bzsasson/screaming-frog-mcp/blob/2cc5e2012dda544e3508a4692f41337c1b757aae/README.md#L1",
+        "note": "官方 README 标题：Screaming Frog SEO Spider 无头 MCP 服务器；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 5,
+        "url": "https://github.com/bzsasson/screaming-frog-mcp/blob/2cc5e2012dda544e3508a4692f41337c1b757aae/README.md#L5",
+        "note": "官方 README：社区项目，与 Screaming Frog 无隶属；非实机测试"
+      }
+    ],
+    "evidence_commit": "2cc5e2012dda544e3508a4692f41337c1b757aae",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/bzsasson/screaming-frog-mcp/blob/2cc5e2012dda544e3508a4692f41337c1b757aae/LICENSE",
+      "note": "仓库 LICENSE 识别为 MIT（MCP 服务器本身）；Screaming Frog SEO Spider 为闭源授权软件，需另购许可，其条款不在 MIT 范围内。"
+    }
+  },
+  {
+    "repo": "NabilEarly/open-gtm",
+    "name": "open-gtm",
+    "category": "skills",
+    "scope": "adjacent",
+    "description": "九个面向 B2B 的开源 GTM 技能，供 Claude Code、Codex、Cursor、Gemini CLI 等读取 AGENTS.md 的代理使用：找有问题的公司、用可验证事实佐证、写触达、在 AI 问答中被点名、保页面收录并归因渠道。",
+    "boundary": "技能是流程与提示，不代替真实投放账户、外发合规与法务审查；早期项目（星标少、迭代中），建议先按自家画像试用并人工复核外发，非实测效果。",
+    "baseline": false,
+    "reviewed_at": "2026-12-19",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 20,
+        "url": "https://github.com/NabilEarly/open-gtm/blob/164f8bce08096451bed108bfeaada93c5f1b0a34/README.md#L20",
+        "note": "官方 README：九个开源 GTM 技能，面向 B2B，读 AGENTS.md 的代理可用；非实机测试"
+      },
+      {
+        "path": "README.md",
+        "line": 18,
+        "url": "https://github.com/NabilEarly/open-gtm/blob/164f8bce08096451bed108bfeaada93c5f1b0a34/README.md#L18",
+        "note": "官方 README：找公司、事实佐证、写触达、AI 问答点名、渠道归因；非实机测试"
+      }
+    ],
+    "evidence_commit": "164f8bce08096451bed108bfeaada93c5f1b0a34",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/NabilEarly/open-gtm/blob/164f8bce08096451bed108bfeaada93c5f1b0a34/LICENSE",
+      "note": "仓库 LICENSE 识别为 MIT；调用的代理、模型服务、外发渠道与第三方数据条款另计。"
     }
   }
 ]

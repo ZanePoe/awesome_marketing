@@ -9,7 +9,7 @@ A marketing skill collection for Claude Code, Codex and other agents covering CR
 
 - Category: Marketing Skills and agent workflows; Core candidate.
 - Scope boundary: The skills supply processes and templates, not ad budget, brand strategy or legal review; example metrics and outcomes are author claims and were not independently retested. A host agent with Skills support is required.
-- Maintenance: Commits within the last 90 days; 332 commits in 30 days, 1345 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 327 commits in 30 days, 1345 commits in 90 days.
 - License: [MIT](https://github.com/coreyhaines31/marketingskills/blob/b985a4d730746020a35e0cc5b40b41ce09b296d4/LICENSE); Open license verified. Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/coreyhaines31/marketingskills/blob/b985a4d730746020a35e0cc5b40b41ce09b296d4/README.md#L1).
 
@@ -83,13 +83,23 @@ A pre-publish compliance skill that flags risky lines for Douyin, Xiaohongshu an
 - License: [MIT](https://github.com/yuwen-cool/yuwen-publish-precheck/blob/b9efdc6bc1938b40ad1c556fba65c562fc182be0/LICENSE); Open license verified. Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/yuwen-cool/yuwen-publish-precheck/blob/b9efdc6bc1938b40ad1c556fba65c562fc182be0/README.md#L1).
 
+## [open-gtm](https://github.com/NabilEarly/open-gtm)
+
+Nine open-source go-to-market skills for B2B, for agents that read AGENTS.md such as Claude Code, Codex, Cursor and Gemini CLI: finding companies with the problem today, proving it with a checkable fact, writing outreach, getting named when buyers ask AI, keeping pages indexed and attributing which channel drove signups.
+
+- Category: Marketing Skills and agent workflows; Adjacent infrastructure.
+- Scope boundary: The skills supply processes and prompts, not live ad accounts, outbound compliance or legal review; it is an early-stage project (few stars, iterating), so trial it against your own profile and human-review outbound, rather than treating it as a proven outcome.
+- Maintenance: Commits within the last 90 days; 13 commits in 30 days, 13 commits in 90 days.
+- License: [MIT](https://github.com/NabilEarly/open-gtm/blob/164f8bce08096451bed108bfeaada93c5f1b0a34/LICENSE); Open license verified. Repo LICENSE identified as MIT; the agents, model services, outbound channels and third-party data it calls have separate terms.
+- Feature verified: 2026-12-19; [Source 1](https://github.com/NabilEarly/open-gtm/blob/164f8bce08096451bed108bfeaada93c5f1b0a34/README.md#L20) · [Source 2](https://github.com/NabilEarly/open-gtm/blob/164f8bce08096451bed108bfeaada93c5f1b0a34/README.md#L18).
+
 ## [Last 30 Days](https://github.com/mvanhorn/last30days-skill)
 
 An agent skill for market and sentiment research across Reddit, X, YouTube, TikTok and more, summarising the last 30 days of discussion.
 
 - Category: Social data, monitoring and research; Core candidate.
 - Scope boundary: It depends on public data, sessions and API quotas, with scraping and redistribution limited by platform terms; summaries and trend calls are model output and need checking against source posts.
-- Maintenance: Commits within the last 90 days; 251 commits in 30 days, 552 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 257 commits in 30 days, 558 commits in 90 days.
 - License: [MIT](https://github.com/mvanhorn/last30days-skill/blob/f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7/LICENSE); Open license verified. Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/mvanhorn/last30days-skill/blob/f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7/README.md#L1).
 
@@ -99,7 +109,7 @@ A website change-detection and alerting tool for competitor pages, prices and re
 
 - Category: Social data, monitoring and research; Adjacent infrastructure.
 - Scope boundary: Crawl frequency and target-site terms must be controlled; anti-bot measures, login walls and JS rendering affect results, and notification channels are configured separately.
-- Maintenance: Commits within the last 90 days; 222 commits in 30 days, 455 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 237 commits in 30 days, 469 commits in 90 days.
 - License: [Apache-2.0](https://github.com/dgtlmoon/changedetection.io/blob/70d51430c4d360c1dedba6232c4e253dc63c2b9e/LICENSE); Open license verified. Repo LICENSE identified as Apache-2.0; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/dgtlmoon/changedetection.io/blob/70d51430c4d360c1dedba6232c4e253dc63c2b9e/README.md#L3).
 
@@ -129,7 +139,7 @@ A social-media AI agent that discovers trends, creates content, publishes across
 
 - Category: Social data, monitoring and research; Core candidate.
 - Scope boundary: Publishing depends on platform accounts and APIs, and trend/result learning is the author workflow; content compliance and account risk stay with the user.
-- Maintenance: Commits within the last 90 days; 10 commits in 30 days, 369 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 10 commits in 30 days, 356 commits in 90 days.
 - License: [Apache-2.0](https://github.com/ZJU-REAL/Easel/blob/3294244f25bfc15db4fac027a5a5474f282ad1fa/LICENSE); Open license verified. Repo LICENSE identified as Apache-2.0; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/ZJU-REAL/Easel/blob/3294244f25bfc15db4fac027a5a5474f282ad1fa/README.md#L21).
 
@@ -139,7 +149,7 @@ A Xiaohongshu link extractor and post collector for images, videos and batch exp
 
 - Category: Social data, monitoring and research; Core candidate.
 - Scope boundary: Collection is limited by Xiaohongshu terms and copyright, so only process content you have rights to; sessions, rate limits and interface changes are your responsibility.
-- Maintenance: Commits within the last 90 days; 6 commits in 30 days, 27 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 6 commits in 30 days, 26 commits in 90 days.
 - License: [GPL-3.0](https://github.com/JoeanAmier/XHS-Downloader/blob/1bfab502478f8fb771770602ab3c66521e4c0378/LICENSE); Open license verified. Repo LICENSE identified as GPL-3.0; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/JoeanAmier/XHS-Downloader/blob/1bfab502478f8fb771770602ab3c66521e4c0378/README.md#L3).
 
@@ -169,7 +179,7 @@ An open-source social scheduling and publishing platform with multi-platform acc
 
 - Category: Scheduling, publishing and distribution; Core candidate.
 - Scope boundary: Self-hosting needs a database, queue, OAuth apps and ongoing upgrades; platform API review and posting limits apply separately, and the hosted edition has paid terms.
-- Maintenance: Commits within the last 90 days; 278 commits in 30 days, 968 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 270 commits in 30 days, 968 commits in 90 days.
 - License: [AGPL-3.0](https://github.com/gitroomhq/postiz-app/blob/49b808b2309fa1d8d05d6697fa3aa433f01dc1d8/LICENSE); Open license verified. Repo LICENSE identified as AGPL-3.0; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/gitroomhq/postiz-app/blob/49b808b2309fa1d8d05d6697fa3aa433f01dc1d8/README.md#L20).
 
@@ -189,9 +199,29 @@ Open-source social media scheduler built for humans and AI agents: Claude, ChatG
 
 - Category: Scheduling, publishing and distribution; Core candidate.
 - Scope boundary: Licensed AGPL-3.0 (LICENSE.md). Publishing depends on each social platform's OAuth grants and API quotas, and platform policy changes or account risk fall on the operator; TryPost Cloud is commercial hosting and the self-hosted feature subset follows its docs. Channel coverage and agent capabilities follow README claims and are not independently verified here.
-- Maintenance: Commits within the last 90 days; 53 commits in 30 days, 130 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 56 commits in 30 days, 135 commits in 90 days.
 - License: [AGPL-3.0](https://github.com/trypostit/trypost/blob/fdfdcbc7d39fc074237267ea324695ca12b07a69/LICENSE.md); Open license verified. The license file is LICENSE.md (AGPL-3.0); social platform API terms and TryPost Cloud terms are separate.
 - Feature verified: 2026-12-12; [Source 1](https://github.com/trypostit/trypost/blob/fdfdcbc7d39fc074237267ea324695ca12b07a69/README.md#L5) · [Source 2](https://github.com/trypostit/trypost/blob/fdfdcbc7d39fc074237267ea324695ca12b07a69/README.md#L8) · [Source 3](https://github.com/trypostit/trypost/blob/fdfdcbc7d39fc074237267ea324695ca12b07a69/README.md#L36).
+
+## [Postmill](https://github.com/postmill-ai/postmill-app)
+
+An open-source, AI-native social media management, design and scheduling platform for agencies and multi-brand teams, with a visual publishing calendar, 45+ channels, 46 built-in media tools and bring-your-own-key AI across 31 providers.
+
+- Category: Scheduling, publishing and distribution; Core candidate.
+- Scope boundary: Self-hosting puts infrastructure under your control, but each social channel API, platform app keys and model vendors have separate terms; one-click OAuth is default only on the hosted service, and screenshots are official examples rather than a proven outcome.
+- Maintenance: Commits within the last 90 days; 185 commits in 30 days, 971 commits in 90 days.
+- License: [AGPL-3.0](https://github.com/postmill-ai/postmill-app/blob/21505377e1fdb4560b26856d86c9ab19465953c4/LICENSE); Open license verified. Repo LICENSE identified as AGPL-3.0; network distribution carries AGPL duties, and social platform APIs, assets and model services have separate terms.
+- Feature verified: 2026-12-19; [Source 1](https://github.com/postmill-ai/postmill-app/blob/21505377e1fdb4560b26856d86c9ab19465953c4/README.md#L26) · [Source 2](https://github.com/postmill-ai/postmill-app/blob/21505377e1fdb4560b26856d86c9ab19465953c4/README.md#L28).
+
+## [OpenQuok](https://github.com/Ratimon/openquok-monorepo)
+
+An agent-native Content OS for social scheduling and directory launch: draft and schedule posts with human sign-off before publish, autofill directory forms with the browser extension, and use the dashboard, CLI, MCP and public API while self-hosting.
+
+- Category: Scheduling, publishing and distribution; Core candidate.
+- Scope boundary: Each social network keeps its own posting rules and limits, directory submissions happen on the target site manually or semi-automatically, and the browser extension, platform app keys and third-party services have separate terms; examples are not real business activity.
+- Maintenance: Commits within the last 90 days; 115 commits in 30 days, 408 commits in 90 days.
+- License: [AGPL-3.0](https://github.com/Ratimon/openquok-monorepo/blob/1d0fee9b10c73a98bd3414b7f5dff35a6431d329/LICENSE); Open license verified. Repo LICENSE identified as AGPL-3.0; monorepo subcomponents, social platform APIs, the browser extension and third-party services have separate terms.
+- Feature verified: 2026-12-19; [Source 1](https://github.com/Ratimon/openquok-monorepo/blob/1d0fee9b10c73a98bd3414b7f5dff35a6431d329/README.md#L7) · [Source 2](https://github.com/Ratimon/openquok-monorepo/blob/1d0fee9b10c73a98bd3414b7f5dff35a6431d329/README.md#L31).
 
 ## [social-auto-upload](https://github.com/dreammis/social-auto-upload)
 
@@ -245,13 +275,13 @@ A self-hosted GEO and AI-visibility research tool: enter a domain, compare how m
 
 ## [Yao GEO Skills](https://github.com/yaojingang/yao-geo-skills)
 
-A collection of 24 GEO workflow Skill packages covering strategy diagnosis, page technique, content production, knowledge assets, measurement and attribution, research and keyword mining, and GEOFlow operations; each skill ships SKILL.md, a manifest, a brief template, eval cases and a reader page, plus repository structure validation.
+24 GEO workflow Skill packages covering strategy diagnosis, page technique, content production, knowledge assets, measurement/attribution, research/keyword mining and GEOFlow operations; six `geo-content-production` Skills were upgraded on 2026-12-16 to what the author calls the v2.0 evidence standard: title/head metadata optimization, GEO explainer/tutorial articles, brand comparison reviews, ranking articles, deep evidence-page rewrites of old articles/PR pieces and lightweight single-file AI-friendliness editing; includes deterministic Python check/render scripts, four-format delivery (MD/HTML/DOCX/PDF), JSON-LD @graph, L1/L2/L3 named-quote hallucination gates and bilingual domestic/global content adaptation.
 
 - Category: SEO and generative-engine optimization; Core candidate.
-- Scope boundary: The packages need a host agent to execute each SKILL.md; some skills depend on a real browser or platform login (Baidu, Xiaohongshu, Douyin, DeepSeek/Doubao/ChatGPT sampling) or external models/APIs, with platform terms, rate limits and account risk borne by the user. Public examples are synthetic or redacted and do not represent real business outcomes; MIT covers the repository only, while platform data, model services and trademarks are separate.
+- Scope boundary: The packages need a host agent to execute each SKILL.md; some skills depend on a real browser or platform login (Baidu, Xiaohongshu, Douyin, DeepSeek/Doubao/ChatGPT sampling) or external models/APIs, with platform terms, rate limits and account risk borne by the user. The six v2.0 content Skills' r=0.432, +61.6%/+57.3%/+55.3%/+41.2%, FAQ≤25%/-5.7% and '83 detection rules' come from the author's cited GEOLab/GEO Citation Lab evidence (602 prompts, 23,745 citations, 72 features) and are encoded in deterministic Python checks; correlation is not causation, and the scripts verify structure/thresholds/format rather than factual truth or guaranteed AI citations, rankings, traffic or conversion. Despite zero-fabrication number rules, three-level quote gates, source ledgers and URL liveness audits, generated content still needs human verification of facts, data, competitor claims, compliance and quotation rights; do not use it to invent data, promise rankings or disparage competitors. README still says 24 skills and manifests are versioned 0.2.0–0.5.0, which does not match the post's v2.0 naming; registry last_updated is 2026-12-16. Public examples are synthetic or redacted and do not represent real business outcomes; MIT covers the repository only, while platform data, model services, fonts/assets and trademarks are separate. Not installed or run.
 - Maintenance: Commits within the last 90 days; 4 commits in 30 days, 12 commits in 90 days.
-- License: [MIT](https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/LICENSE); Open license verified. Repo LICENSE is MIT (Copyright 2026 Yao); the platform pages/APIs, model services, sample data and trademarks used by the skills keep their own terms; public examples are synthetic or redacted and are not evidence of real business or ranking results.
-- Feature verified: 2026-12-08; [Source 1](https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L3) · [Source 2](https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L16) · [Source 3](https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L28) · [Source 4](https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L44) · [Source 5](https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L64) · [Source 6](https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L605) · [Source 7](https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L621).
+- License: [MIT](https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/LICENSE); Open license verified. Repo LICENSE is MIT (Copyright 2026 Yao); the platform pages/APIs, model services, third-party data, fonts/assets, sample data and trademarks used by the skills keep their own terms; public examples are synthetic or redacted and are not evidence of real business, AI citation or ranking results.
+- Feature verified: 2026-12-17; [Source 1](https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/README.md#L16) · [Source 2](https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/README.md#L23) · [Source 3](https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/README.md#L28) · [Source 4](https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/README.md#L39) · [Source 5](https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-title-optimizer/SKILL.md#L18) · [Source 6](https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-title-optimizer/SKILL.md#L35) · [Source 7](https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-title-optimizer/SKILL.md#L47) · [Source 8](https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-explainer-builder/SKILL.md#L20) · [Source 9](https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-explainer-builder/SKILL.md#L24) · [Source 10](https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-comparison-builder/SKILL.md#L30) · [Source 11](https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-comparison-builder/SKILL.md#L40) · [Source 12](https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-ranking-article-builder/SKILL.md#L22) · [Source 13](https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-ranking-article-builder/SKILL.md#L31) · [Source 14](https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-content-refiner/SKILL.md#L40) · [Source 15](https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-content-refiner/SKILL.md#L43) · [Source 16](https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-article-friendly/SKILL.md#L36) · [Source 17](https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-article-friendly/SKILL.md#L44) · [Source 18](https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-title-optimizer/references/systematic-reporting-framework.md#L15) · [Source 19](https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-explainer-builder/scripts/check_geo_readiness.py#L9) · [Source 20](https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/LICENSE#L1).
 
 ## [Hermes SEO](https://github.com/yuzushi-dev/hermes-seo)
 
@@ -272,6 +302,16 @@ An MCP server that unifies Google Search Console, Bing Webmaster Tools, GA4 and 
 - Maintenance: Commits within the last 90 days; 2 commits in 30 days, 8 commits in 90 days.
 - License: [MIT](https://github.com/saurabhsharma2u/search-console-mcp/blob/4eed1e2908a04bf3bcce64239193b51c27366ae9/LICENSE); Open license verified. Repo LICENSE is MIT; Google/Bing official API data and service terms are separate.
 - Feature verified: 2026-12-12; [Source 1](https://github.com/saurabhsharma2u/search-console-mcp/blob/4eed1e2908a04bf3bcce64239193b51c27366ae9/README.md#L5) · [Source 2](https://github.com/saurabhsharma2u/search-console-mcp/blob/4eed1e2908a04bf3bcce64239193b51c27366ae9/README.md#L7) · [Source 3](https://github.com/saurabhsharma2u/search-console-mcp/blob/4eed1e2908a04bf3bcce64239193b51c27366ae9/README.md#L25).
+
+## [Screaming Frog SEO Spider MCP (headless)](https://github.com/bzsasson/screaming-frog-mcp)
+
+A headless MCP server that drives the Screaming Frog SEO Spider command line and saved crawl database so Claude and other MCP clients can run crawls, exports and analysis with the GUI closed, suited to scheduled audits and CI.
+
+- Category: SEO and generative-engine optimization; Adjacent infrastructure.
+- Scope boundary: A community project not affiliated with Screaming Frog; it needs a licensed Screaming Frog install on the same machine with the GUI closed (single-process database) and is not a cloud crawler; since v24 Screaming Frog also ships its own official MCP with a different focus.
+- Maintenance: Commits within the last 90 days; 4 commits in 30 days, 13 commits in 90 days.
+- License: [MIT](https://github.com/bzsasson/screaming-frog-mcp/blob/2cc5e2012dda544e3508a4692f41337c1b757aae/LICENSE); Open license verified. Repo LICENSE identified as MIT (the MCP server itself); Screaming Frog SEO Spider is proprietary licensed software requiring a separate purchase whose terms are outside MIT.
+- Feature verified: 2026-12-19; [Source 1](https://github.com/bzsasson/screaming-frog-mcp/blob/2cc5e2012dda544e3508a4692f41337c1b757aae/README.md#L1) · [Source 2](https://github.com/bzsasson/screaming-frog-mcp/blob/2cc5e2012dda544e3508a4692f41337c1b757aae/README.md#L5).
 
 ## [BeatGEO](https://github.com/BeatAPI/BeatGEO)
 
@@ -359,7 +399,7 @@ An open-source CRM positioned as a Salesforce alternative, built for AI-assisted
 
 - Category: CRM, lifecycle and email; Core candidate.
 - Scope boundary: AGPL-3.0 plus commercial terms for files marked @license Enterprise and MIT for some packages; self-hosting needs Postgres/Redis operations, and email, calendar and AI features depend on external services.
-- Maintenance: Commits within the last 90 days; 2359 commits in 30 days, 5351 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 2344 commits in 30 days, 5403 commits in 90 days.
 - License: [AGPL-3.0 + commercial terms for Enterprise files + MIT packages](https://github.com/twentyhq/twenty/blob/991f0e5c8aa7e62e7bbc4b7e99f9c80493333e4b/LICENSE); Composite/conditional license. Licensed under AGPL-3.0, with commercial terms for files marked @license Enterprise and MIT for some packages; self-hosting and third-party services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/twentyhq/twenty/blob/991f0e5c8aa7e62e7bbc4b7e99f9c80493333e4b/README.md#L7).
 
@@ -379,7 +419,7 @@ An open-source marketing automation platform for contacts, segments, email, land
 
 - Category: CRM, lifecycle and email; Core candidate.
 - Scope boundary: Self-hosting needs a LAMP stack, database and cron, with upgrade and plugin compatibility work; email compliance and CRM data governance stay with the deployer.
-- Maintenance: Commits within the last 90 days; 1812 commits in 30 days, 4885 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 1479 commits in 30 days, 4885 commits in 90 days.
 - License: [GPL-3.0-or-later](https://github.com/mautic/mautic/blob/6f990688d4fc852f8994666ea3ecf76c4cc6bf07/LICENSE.txt); Open license verified. LICENSE is GPL-3.0-or-later; plugins, themes and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/mautic/mautic/blob/6f990688d4fc852f8994666ea3ecf76c4cc6bf07/README.md#L4).
 
@@ -393,15 +433,35 @@ Open-source outreach platform that lives inside your agent and runs on your exis
 - License: [AGPL-3.0](https://github.com/ethanplusai/sellbird/blob/b9787e43dd06f75fb000b42aab8cd611fd93abb4/LICENSE); Open license verified. Repo LICENSE is AGPL-3.0; third-party platform terms (Claude/ChatGPT, email providers) are separate; badges and Trendshift mentions are author self-promotion.
 - Feature verified: 2026-12-12; [Source 1](https://github.com/ethanplusai/sellbird/blob/b9787e43dd06f75fb000b42aab8cd611fd93abb4/README.md#L10) · [Source 2](https://github.com/ethanplusai/sellbird/blob/b9787e43dd06f75fb000b42aab8cd611fd93abb4/README.md#L13) · [Source 3](https://github.com/ethanplusai/sellbird/blob/b9787e43dd06f75fb000b42aab8cd611fd93abb4/README.md#L14) · [Source 4](https://github.com/ethanplusai/sellbird/blob/b9787e43dd06f75fb000b42aab8cd611fd93abb4/README.md#L21).
 
+## [Libredesk](https://github.com/abhinavxd/libredesk)
+
+An open-source, self-hosted customer support desk distributed as a single binary that unifies email, live chat and WhatsApp conversations with CSAT and agent analytics.
+
+- Category: CRM, lifecycle and email; Core candidate.
+- Scope boundary: Self-hosting needs your own server, database and channel credentials such as SMTP/IMAP and WhatsApp; WhatsApp/email providers and SSO/OIDC vendors have separate terms, and sample data is not real business activity.
+- Maintenance: Commits within the last 90 days; 159 commits in 30 days, 654 commits in 90 days.
+- License: [AGPL-3.0](https://github.com/abhinavxd/libredesk/blob/38cd3bc962cb2169b44e6d6cf9fff43296e3f1ab/LICENSE); Open license verified. Repo LICENSE identified as AGPL-3.0; serving it as a networked service carries AGPL source-disclosure duties, and third-party channels and SSO services have separate terms.
+- Feature verified: 2026-12-19; [Source 1](https://github.com/abhinavxd/libredesk/blob/38cd3bc962cb2169b44e6d6cf9fff43296e3f1ab/README.md#L17) · [Source 2](https://github.com/abhinavxd/libredesk/blob/38cd3bc962cb2169b44e6d6cf9fff43296e3f1ab/README.md#L45).
+
 ## [Warmbly](https://github.com/warmbly/warmbly)
 
 Open-source agentic cold email and warmup platform: a self-hosted B2B cold outreach service covering multi-mailbox management, AI-generated email sequences, automated warmup and reply tracking; the README bills it as the largest open-source B2B cold outreach and warmup service.
 
 - Category: CRM, lifecycle and email; Core candidate.
 - Scope boundary: Automated sending and warmup must respect Gmail/Outlook-style anti-spam and rate policies, and aggressive warmup can get a domain throttled; self-hosting means running your own database and queue workers; you own sending-domain reputation, SPF/DKIM/DMARC and recipient opt-out duties. “Largest open source” is the author's claim and features are not independently tested here.
-- Maintenance: Commits within the last 90 days; 363 commits in 30 days, 2550 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 377 commits in 30 days, 2522 commits in 90 days.
 - License: [Apache-2.0](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/LICENSE); Open license verified. Repo LICENSE is Apache-2.0; mailbox provider APIs and third-party model services keep their own terms.
 - Feature verified: 2026-12-12; [Source 1](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L8) · [Source 2](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L36) · [Source 3](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L49).
+
+## [Jason AI GTM Harness](https://github.com/reply-team/jason-ai)
+
+An open-source AI SDR by Reply.io that runs inside the AI agent you already use (Claude Code, Codex and more), finding prospects, planning outreach, writing and sending cold email and LinkedIn messages, and reading replies.
+
+- Category: CRM, lifecycle and email; Core candidate.
+- Scope boundary: It relies on your existing AI-agent subscription plus an email/LinkedIn provider and bills no separate model API or seats; outbound email is bound by platform terms and anti-spam (SPF/DKIM/DMARC), and lead and copy quality need human review rather than a proven outcome.
+- Maintenance: Commits within the last 90 days; 30 commits in 30 days, 328 commits in 90 days.
+- License: [MIT](https://github.com/reply-team/jason-ai/blob/242d380ff3a6062b066176dd7bfeea20c3236a95/LICENSE); Open license verified. Repo LICENSE identified as MIT; email/LinkedIn provider APIs, model services, third-party data and trademarks have separate terms.
+- Feature verified: 2026-12-19; [Source 1](https://github.com/reply-team/jason-ai/blob/242d380ff3a6062b066176dd7bfeea20c3236a95/README.md#L23) · [Source 2](https://github.com/reply-team/jason-ai/blob/242d380ff3a6062b066176dd7bfeea20c3236a95/README.md#L25).
 
 ## [BillionMail](https://github.com/Billionmail/BillionMail)
 
@@ -413,13 +473,23 @@ A self-hosted all-in-one mail server, newsletter and email-marketing platform.
 - License: [AGPL-3.0](https://github.com/Billionmail/BillionMail/blob/fc36c76c050c3775c5e899faf7403cf0262d2744/LICENSE); Open license verified. Repo LICENSE identified as AGPL-3.0; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/Billionmail/BillionMail/blob/fc36c76c050c3775c5e899faf7403cf0262d2744/README.md#L6).
 
+## [Matomo](https://github.com/matomo-org/matomo)
+
+The leading free/libre open digital analytics platform, positioned as a free-software alternative to Google Analytics, installed on your own server so you keep your data, privacy built-in, with e-commerce, goal and campaign tracking and more.
+
+- Category: Analytics, attribution and conversion; Core candidate.
+- Scope boundary: Self-hosting needs server and database operations; the plugin ecosystem, GeoIP database and Matomo Cloud have separate terms, cloud and self-hosted features differ, and metric definitions need your own validation rather than a marketing-effect endorsement.
+- Maintenance: Commits within the last 90 days; 157 commits in 30 days, 397 commits in 90 days.
+- License: [GPL-3.0](https://github.com/matomo-org/matomo/blob/8138ece8ab003ce5bbc618fdf371ae9405bfd38f/LICENSE); Open license verified. Repo LICENSE identified as GPL-3.0; plugins, the GeoIP database, third-party libraries and Matomo Cloud services have separate terms.
+- Feature verified: 2026-12-19; [Source 1](https://github.com/matomo-org/matomo/blob/8138ece8ab003ce5bbc618fdf371ae9405bfd38f/README.md#L14) · [Source 2](https://github.com/matomo-org/matomo/blob/8138ece8ab003ce5bbc618fdf371ae9405bfd38f/README.md#L20).
+
 ## [Plausible Analytics](https://github.com/plausible/analytics)
 
 Open-source, privacy-first, cookie-free lightweight web analytics, self-hosted or as a paid cloud service.
 
 - Category: Analytics, attribution and conversion; Core candidate.
 - Scope boundary: Self-hosting needs components such as ClickHouse/Postgres; being cookie-free does not automatically make a deployment compliant, so privacy and consent rules still need regional review.
-- Maintenance: Commits within the last 90 days; 102 commits in 30 days, 242 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 97 commits in 30 days, 243 commits in 90 days.
 - License: [AGPL-3.0](https://github.com/plausible/analytics/blob/c63c269450d33fb503580f3b7fd752897087ba54/LICENSE); Open license verified. Repo LICENSE identified as AGPL-3.0; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/plausible/analytics/blob/c63c269450d33fb503580f3b7fd752897087ba54/README.md#L1).
 
@@ -429,7 +499,7 @@ An open-source short-link and conversion-attribution platform with link manageme
 
 - Category: Analytics, attribution and conversion; Core candidate.
 - Scope boundary: AGPL-3.0 with separate commercial terms for the (ee) directories under apps/web; self-hosting needs a database, Redis and domains/SSL; attribution is affected by cookies, cross-domain rules and ad blockers.
-- Maintenance: Commits within the last 90 days; 1 commits in 30 days, 1327 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 1 commits in 30 days, 1326 commits in 90 days.
 - License: [AGPL-3.0 + commercial terms for ee directories](https://github.com/dubinc/dub.link/blob/d491d094ff6d0285916338ce9df27a21690df4e8/LICENSE.md); Composite/conditional license. Mostly AGPL-3.0 with separate commercial terms for the (ee) directories under apps/web; branding, domains and hosted services have their own terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/dubinc/dub.link/blob/d491d094ff6d0285916338ce9df27a21690df4e8/README.md#L8).
 
@@ -439,7 +509,7 @@ A privacy-first web and product analytics platform for traffic, campaigns, behav
 
 - Category: Analytics, attribution and conversion; Core candidate.
 - Scope boundary: Self-hosting needs a database and upgrade operations; cookie/privacy compliance and retention policy stay with the deployer, and the cloud edition is paid.
-- Maintenance: Commits within the last 90 days; 55 commits in 30 days, 345 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 51 commits in 30 days, 345 commits in 90 days.
 - License: [MIT](https://github.com/umami-software/umami/blob/71b7be542490e6b7b342e4cf6873af592fbc1833/LICENSE); Open license verified. Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/umami-software/umami/blob/71b7be542490e6b7b342e4cf6873af592fbc1833/README.md#L5).
 
@@ -449,7 +519,7 @@ An open-source e-commerce plugin for WordPress covering products, orders, paymen
 
 - Category: Commerce, PIM and storefronts; Core candidate.
 - Scope boundary: It depends on WordPress hosting and the plugin/theme ecosystem, whose quality and licenses vary; payments, tax and PCI compliance stay with the site owner.
-- Maintenance: Commits within the last 90 days; 684 commits in 30 days, 1897 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 688 commits in 30 days, 1921 commits in 90 days.
 - License: [GPL-2.0](https://github.com/woocommerce/woocommerce/blob/509fbf87d4af05fbfdb734c388b3df9616e4b4b0/LICENSE); Open license verified. Repo LICENSE identified as GPL-2.0; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/woocommerce/woocommerce/blob/509fbf87d4af05fbfdb734c388b3df9616e4b4b0/README.md#L1).
 
@@ -459,7 +529,7 @@ An open-core PIM/MDM/CDP/DAM/DXP platform for product data and multi-channel exp
 
 - Category: Commerce, PIM and storefronts; Core candidate.
 - Scope boundary: POCL (Pimcore Open Core License) is not OSI open source; some enterprise features need a commercial license; self-hosting needs PHP/MySQL operations and data migration is costly.
-- Maintenance: Commits within the last 90 days; 186 commits in 30 days, 516 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 179 commits in 30 days, 516 commits in 90 days.
 - License: [POCL (Pimcore Open Core License)](https://github.com/pimcore/pimcore/blob/75b55ae5034366d4fe897cc4da1dd30774778a3f/LICENSE.md); Source-available, not OSI open source. LICENSE is POCL, an open-core rather than OSI open-source license; some enterprise features need a commercial license; third-party components and hosted services have their own terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/pimcore/pimcore/blob/75b55ae5034366d4fe897cc4da1dd30774778a3f/README.md#L29).
 
@@ -469,7 +539,7 @@ A high-performance, composable headless commerce API (Saleor Core).
 
 - Category: Commerce, PIM and storefronts; Core candidate.
 - Scope boundary: It is a backend API only, so front end, payments, shipping and search must be built or integrated; transaction compliance and payment terms apply separately, and the cloud edition is managed.
-- Maintenance: Commits within the last 90 days; 19 commits in 30 days, 81 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 25 commits in 30 days, 87 commits in 90 days.
 - License: [BSD-3-Clause](https://github.com/saleor/saleor/blob/f2f4d44476e0237916c37ff3cffcda2e8b87af8e/LICENSE); Open license verified. Repo LICENSE identified as BSD-3-Clause; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/saleor/saleor/blob/f2f4d44476e0237916c37ff3cffcda2e8b87af8e/README.md#L16).
 
@@ -499,7 +569,7 @@ An open-source workbench that turns a reference video into editable motion graph
 
 - Category: Content production and marketing automation; Adjacent infrastructure.
 - Scope boundary: It needs Node 22.18+ and a local rendering environment; templates, fonts, music and brand assets are licensed separately, and output quality needs human review.
-- Maintenance: Commits within the last 90 days; 435 commits in 30 days, 947 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 389 commits in 30 days, 948 commits in 90 days.
 - License: [Apache-2.0](https://github.com/nexu-io/openmotion/blob/0333fdb5a8189107ff57de5d1abddf0cf82c5770/LICENSE); Open license verified. Repo LICENSE identified as Apache-2.0; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/nexu-io/openmotion/blob/0333fdb5a8189107ff57de5d1abddf0cf82c5770/README.md#L40).
 
@@ -509,7 +579,7 @@ A desktop tool for one-click product-marketing and general short videos with AI 
 
 - Category: Content production and marketing automation; Core candidate.
 - Scope boundary: It depends on local compute/models and licensed assets; batch output quality, platform rules and music rights still need human review.
-- Maintenance: Commits within the last 90 days; 30 commits in 30 days, 63 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 29 commits in 30 days, 63 commits in 90 days.
 - License: [AGPL-3.0](https://github.com/YILS-LIN/short-video-factory/blob/e9a2afcae46220f4c088607c48b56030de773e17/LICENSE); Open license verified. Repo LICENSE identified as AGPL-3.0; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/YILS-LIN/short-video-factory/blob/e9a2afcae46220f4c088607c48b56030de773e17/README.md#L24).
 
@@ -519,7 +589,7 @@ A DeepSeek Harness self-media workbench plugin: an inspiration wall turns one li
 
 - Category: Content production and marketing automation; Core candidate.
 - Scope boundary: A community plugin, not an official DeepSeek product; it needs DeepSeek Harness 0.2.x (0.2.1-rc.5+, tested on the 0.2.2-rc.1 desktop and web builds). Text generation uses the model you already configured; covers, illustrations and storyboards need your own OpenAI-compatible or Alibaba Cloud Bailian image key, or a DSH subscription image tool, otherwise only a text-only cover is produced. Importing your own account goes through the third-party Monid and is billed per call (about $0.02 per Xiaohongshu account, under $0.01 elsewhere), reads public content only, and cannot read play counts on Xiaohongshu or Douyin; WeChat Official Accounts, Channels and YouTube cannot be imported yet. It cannot publish directly, so you copy or export a folder; data stays locally in ~/.dsh/media-desk/. The sample data and output quality are the author's demonstration, not independently verified; platform terms, model costs and generated-content compliance are yours to check.
-- Maintenance: Commits within the last 90 days; 36 commits in 30 days, 92 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 35 commits in 30 days, 92 commits in 90 days.
 - License: [MIT](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/LICENSE); Open license verified. Repo LICENSE is MIT (Copyright 2026 woniuniuniu); the DeepSeek Harness name and marks belong to their owner, and Monid, image-model APIs, platform content and sample assets keep their own terms.
 - Feature verified: 2026-12-08; [Source 1](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L10) · [Source 2](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L49) · [Source 3](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L53) · [Source 4](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L169) · [Source 5](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L207) · [Source 6](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L213) · [Source 7](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L259) · [Source 8](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L267).
 

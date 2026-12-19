@@ -383,5 +383,54 @@
     "boundary": "A young project (around 30 stars) with limited community maturity; parts of GEO/AEO detection are heuristic; “100% deterministic” and “optimize everything in one command” are the author's claims; full functionality needs your own GSC grant and optional third-party API credentials; MIT; not run live here.",
     "license_label": "MIT",
     "license_note": "Repo LICENSE is MIT; Google Search Console data and third-party deployment platforms keep their own terms."
+  },
+  "reply-team/jason-ai": {
+    "name": "Jason AI GTM Harness",
+    "description": "An open-source AI SDR by Reply.io that runs inside the AI agent you already use (Claude Code, Codex and more), finding prospects, planning outreach, writing and sending cold email and LinkedIn messages, and reading replies.",
+    "boundary": "It relies on your existing AI-agent subscription plus an email/LinkedIn provider and bills no separate model API or seats; outbound email is bound by platform terms and anti-spam (SPF/DKIM/DMARC), and lead and copy quality need human review rather than a proven outcome.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT; email/LinkedIn provider APIs, model services, third-party data and trademarks have separate terms."
+  },
+  "abhinavxd/libredesk": {
+    "name": "Libredesk",
+    "description": "An open-source, self-hosted customer support desk distributed as a single binary that unifies email, live chat and WhatsApp conversations with CSAT and agent analytics.",
+    "boundary": "Self-hosting needs your own server, database and channel credentials such as SMTP/IMAP and WhatsApp; WhatsApp/email providers and SSO/OIDC vendors have separate terms, and sample data is not real business activity.",
+    "license_label": "AGPL-3.0",
+    "license_note": "Repo LICENSE identified as AGPL-3.0; serving it as a networked service carries AGPL source-disclosure duties, and third-party channels and SSO services have separate terms."
+  },
+  "postmill-ai/postmill-app": {
+    "name": "Postmill",
+    "description": "An open-source, AI-native social media management, design and scheduling platform for agencies and multi-brand teams, with a visual publishing calendar, 45+ channels, 46 built-in media tools and bring-your-own-key AI across 31 providers.",
+    "boundary": "Self-hosting puts infrastructure under your control, but each social channel API, platform app keys and model vendors have separate terms; one-click OAuth is default only on the hosted service, and screenshots are official examples rather than a proven outcome.",
+    "license_label": "AGPL-3.0",
+    "license_note": "Repo LICENSE identified as AGPL-3.0; network distribution carries AGPL duties, and social platform APIs, assets and model services have separate terms."
+  },
+  "Ratimon/openquok-monorepo": {
+    "name": "OpenQuok",
+    "description": "An agent-native Content OS for social scheduling and directory launch: draft and schedule posts with human sign-off before publish, autofill directory forms with the browser extension, and use the dashboard, CLI, MCP and public API while self-hosting.",
+    "boundary": "Each social network keeps its own posting rules and limits, directory submissions happen on the target site manually or semi-automatically, and the browser extension, platform app keys and third-party services have separate terms; examples are not real business activity.",
+    "license_label": "AGPL-3.0",
+    "license_note": "Repo LICENSE identified as AGPL-3.0; monorepo subcomponents, social platform APIs, the browser extension and third-party services have separate terms."
+  },
+  "matomo-org/matomo": {
+    "name": "Matomo",
+    "description": "The leading free/libre open digital analytics platform, positioned as a free-software alternative to Google Analytics, installed on your own server so you keep your data, privacy built-in, with e-commerce, goal and campaign tracking and more.",
+    "boundary": "Self-hosting needs server and database operations; the plugin ecosystem, GeoIP database and Matomo Cloud have separate terms, cloud and self-hosted features differ, and metric definitions need your own validation rather than a marketing-effect endorsement.",
+    "license_label": "GPL-3.0",
+    "license_note": "Repo LICENSE identified as GPL-3.0; plugins, the GeoIP database, third-party libraries and Matomo Cloud services have separate terms."
+  },
+  "bzsasson/screaming-frog-mcp": {
+    "name": "Screaming Frog SEO Spider MCP (headless)",
+    "description": "A headless MCP server that drives the Screaming Frog SEO Spider command line and saved crawl database so Claude and other MCP clients can run crawls, exports and analysis with the GUI closed, suited to scheduled audits and CI.",
+    "boundary": "A community project not affiliated with Screaming Frog; it needs a licensed Screaming Frog install on the same machine with the GUI closed (single-process database) and is not a cloud crawler; since v24 Screaming Frog also ships its own official MCP with a different focus.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT (the MCP server itself); Screaming Frog SEO Spider is proprietary licensed software requiring a separate purchase whose terms are outside MIT."
+  },
+  "NabilEarly/open-gtm": {
+    "name": "open-gtm",
+    "description": "Nine open-source go-to-market skills for B2B, for agents that read AGENTS.md such as Claude Code, Codex, Cursor and Gemini CLI: finding companies with the problem today, proving it with a checkable fact, writing outreach, getting named when buyers ask AI, keeping pages indexed and attributing which channel drove signups.",
+    "boundary": "The skills supply processes and prompts, not live ad accounts, outbound compliance or legal review; it is an early-stage project (few stars, iterating), so trial it against your own profile and human-review outbound, rather than treating it as a proven outcome.",
+    "license_label": "MIT",
+    "license_note": "Repo LICENSE identified as MIT; the agents, model services, outbound channels and third-party data it calls have separate terms."
   }
 }
