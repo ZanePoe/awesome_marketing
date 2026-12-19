@@ -1278,62 +1278,35 @@
     "name": "Yao GEO Skills",
     "category": "seo_geo",
     "scope": "core",
-    "description": "24 个 GEO 工作流 Skill 包，覆盖战略诊断、页面技术、内容生产、知识资产、监测归因、研究拓词与 GEOFlow 运营；每个 skill 含 SKILL.md、manifest、brief 模板、eval 用例与说明页，并提供仓库结构校验。",
-    "boundary": "Skill 包需要宿主 agent 按 SKILL.md 执行；部分 skill 依赖真实浏览器/平台登录（百度、小红书、抖音、DeepSeek/豆包/ChatGPT 采样）或外部模型/API，平台条款、频率与账号风险由使用者承担。公开示例为合成或脱敏案例，不代表真实经营结论；MIT 只覆盖仓库内容，第三方平台数据、模型服务与商标另计。",
+    "description": "24 个 GEO 工作流 Skill 包，覆盖战略诊断、页面技术、内容生产、知识资产、监测归因、研究拓词与 GEOFlow 运营；2026-12-16 起其中 6 个 `geo-content-production` Skill 升级为作者所称 v2.0 实证标准版：标题与头部元数据优化、GEO 科普/教程长文生成、品牌对比评测、榜单评测、旧文/公关稿深度证据页重构与单文件轻量 AI 友好化；含确定性 Python 体检/渲染脚本、四格式交付（MD/HTML/DOCX/PDF）、JSON-LD @graph、L1/L2/L3 具名引语安全阀与中英双平台内容适配。",
+    "boundary": "Skill 包需要宿主 Agent 按 SKILL.md 执行；部分 skill 依赖真实浏览器/平台登录（百度、小红书、抖音、DeepSeek/豆包/ChatGPT 采样）或外部模型/API，平台条款、频率与账号风险由使用者承担。6 个 v2.0 内容 Skill 的 r=0.432、+61.6%/+57.3%/+55.3%/+41.2%、FAQ≤25%/-5.7% 与“83 项检测规则”来自作者引用 GEOLab/GEO Citation Lab（602 Prompt / 23,745 引用 / 72 特征）的实证口径，并写入确定性 Python 体检脚本；相关性不等于因果，脚本只检查结构/阈值/格式，不验证事实真伪，也不保证 AI 引用、排名、流量或转化。虽内置零虚构数字、三级具名引语安全阀、来源台账与 URL 审计，生成内容仍需人工核验事实、数据、竞品对比、合规与引用授权；不得用于编造数据、排名承诺或贬损竞品。README 仍显示 24 个 skill，各 manifest 版本号为 0.2.0–0.5.0，与帖子 v2.0 命名不一致；registry 更新日期为 2026-12-16。公开示例为合成或脱敏案例，不代表真实经营结论；MIT 只覆盖仓库内容，第三方平台数据、模型服务、字体/素材与商标另计。未安装、未实跑。",
     "baseline": false,
-    "reviewed_at": "2026-12-08",
+    "reviewed_at": "2026-12-17",
     "readme_path": "README.md",
     "evidence": [
-      {
-        "path": "README.md",
-        "line": 3,
-        "url": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L3",
-        "note": "官方 README 的 GEO 工作流开源 Skill 仓库定位；非实机测试"
-      },
-      {
-        "path": "README.md",
-        "line": 16,
-        "url": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L16",
-        "note": "官方 README 的 24 个 skill 与 7 类覆盖范围"
-      },
-      {
-        "path": "README.md",
-        "line": 28,
-        "url": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L28",
-        "note": "官方 README 的 SKILL.md、manifest、brief、eval 与说明页结构"
-      },
-      {
-        "path": "README.md",
-        "line": 44,
-        "url": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L44",
-        "note": "官方 README 的完整执行资产与 interface.yaml 定位"
-      },
-      {
-        "path": "README.md",
-        "line": 64,
-        "url": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L64",
-        "note": "官方 README 的可复用、可验证、边界与开源安全原则"
-      },
-      {
-        "path": "README.md",
-        "line": 605,
-        "url": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L605",
-        "note": "官方 README 的设计原则：一个 skill 一件事、公开可验证、eval 默认"
-      },
-      {
-        "path": "README.md",
-        "line": 621,
-        "url": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/README.md#L621",
-        "note": "官方 README 的 validate_repository.py 仓库校验"
-      }
+      {"path": "README.md", "line": 16, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/README.md#L16", "note": "官方 README 的 24 个 GEO skill 与 7 类覆盖范围"},
+      {"path": "README.md", "line": 23, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/README.md#L23", "note": "geo-content-production 6 个内容 skill 分类"},
+      {"path": "README.md", "line": 28, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/README.md#L28", "note": "每个 skill 的 SKILL.md、manifest、brief、eval 与说明页结构"},
+      {"path": "README.md", "line": 39, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/README.md#L39", "note": "validate_repository.py 仓库结构校验"},
+      {"path": "skills/yao-geo-title-optimizer/SKILL.md", "line": 18, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-title-optimizer/SKILL.md#L18", "note": "标题优化：GEO 标题库、加权评分、合规/蚕食检测与头部元数据"},
+      {"path": "skills/yao-geo-title-optimizer/SKILL.md", "line": 35, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-title-optimizer/SKILL.md#L35", "note": "GEOLab 加权评分权重：intent_match 30% 等"},
+      {"path": "skills/yao-geo-title-optimizer/SKILL.md", "line": 47, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-title-optimizer/SKILL.md#L47", "note": "四格式报告、title-packages.json 交接与 quality-report.json 质检"},
+      {"path": "skills/yao-geo-explainer-builder/SKILL.md", "line": 20, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-explainer-builder/SKILL.md#L20", "note": "科普/教程：8 大证据块、首屏直答、Key Facts、步骤与 FAQ 控制"},
+      {"path": "skills/yao-geo-explainer-builder/SKILL.md", "line": 24, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-explainer-builder/SKILL.md#L24", "note": "渲染 Markdown/HTML/DOCX/PDF、JSON-LD @graph 与确定性体检"},
+      {"path": "skills/yao-geo-comparison-builder/SKILL.md", "line": 30, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-comparison-builder/SKILL.md#L30", "note": "对比评测：内容主体前置 + 8 大证据块与同口径对比表"},
+      {"path": "skills/yao-geo-comparison-builder/SKILL.md", "line": 40, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-comparison-builder/SKILL.md#L40", "note": "四格式渲染、JSON-LD @graph、DOCX 溢出门禁与 quality-report"},
+      {"path": "skills/yao-geo-ranking-article-builder/SKILL.md", "line": 22, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-ranking-article-builder/SKILL.md#L22", "note": "榜单评测 GEO-RANK-SC v2.0 流程、来源分层与 URL 存活审计"},
+      {"path": "skills/yao-geo-ranking-article-builder/SKILL.md", "line": 31, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-ranking-article-builder/SKILL.md#L31", "note": "榜单四格式与 Article+ItemList+FAQPage JSON-LD @graph"},
+      {"path": "skills/yao-geo-content-refiner/SKILL.md", "line": 40, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-content-refiner/SKILL.md#L40", "note": "旧文重构：4 项技术与合规改造、外链属性与图片 alt"},
+      {"path": "skills/yao-geo-content-refiner/SKILL.md", "line": 43, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-content-refiner/SKILL.md#L43", "note": "交互并排对比 HTML、DOCX/PDF/MD、publish-meta 与前后复检"},
+      {"path": "skills/yao-geo-article-friendly/SKILL.md", "line": 36, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-article-friendly/SKILL.md#L36", "note": "单文件轻量改写：保留原标题 + 对题标题/Meta/JSON-LD"},
+      {"path": "skills/yao-geo-article-friendly/SKILL.md", "line": 44, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-article-friendly/SKILL.md#L44", "note": "确定性前后指标脚本与三类来源标签"},
+      {"path": "skills/yao-geo-title-optimizer/references/systematic-reporting-framework.md", "line": 15, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-title-optimizer/references/systematic-reporting-framework.md#L15", "note": "GEOLab/GEO Citation Lab 的 602 Prompt/23,745 引用/72 特征来源口径"},
+      {"path": "skills/yao-geo-explainer-builder/scripts/check_geo_readiness.py", "line": 9, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/skills/yao-geo-explainer-builder/scripts/check_geo_readiness.py#L9", "note": "确定性 GEO/SEO 内容 readiness checker 与 Before/After 比较器"},
+      {"path": "LICENSE", "line": 1, "url": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/LICENSE#L1", "note": "仓库 LICENSE 为 MIT"}
     ],
-    "evidence_commit": "d21bfc1a7729a4b1baee896bdc51aab1caaf602a",
-    "license_review": {
-      "status": "verified",
-      "label": "MIT",
-      "source": "https://github.com/yaojingang/yao-geo-skills/blob/d21bfc1a7729a4b1baee896bdc51aab1caaf602a/LICENSE",
-      "note": "仓库 LICENSE 为 MIT（版权 2026 Yao）；Skill 调用的平台网页/API、模型服务、示例数据与商标各自条款；公开示例为合成或脱敏内容，不构成真实经营或排名结论。"
-    }
+    "evidence_commit": "c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c",
+    "license_review": {"status": "verified", "label": "MIT", "source": "https://github.com/yaojingang/yao-geo-skills/blob/c90ecd774f3d03c5e63f105ec3255cac0ae2ce6c/LICENSE", "note": "仓库 LICENSE 为 MIT（版权 2026 Yao）；Skill 调用的平台网页/API、模型服务、第三方数据、字体/素材、示例数据与商标各自条款；公开示例为合成或脱敏内容，不构成真实经营、AI 引用或排名结论。"}
   },
   {
     "repo": "yaojingang/GEORank",
