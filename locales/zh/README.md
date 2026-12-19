@@ -34,7 +34,7 @@ flowchart LR
 
 ## 当前收录
 
-**首版收录 62 个项目。** 功能核验：2026-12-19；指标快照：`2026-12-19T07:20:37+00:00`（UTC）。
+**首版收录 62 个项目。** 功能核验：2026-12-19；指标快照：`2026-12-19T08:37:55+00:00`（UTC）。
 
 每个分类内先按维护状态分层，再按 Star（40%）、90 天默认分支提交（35%）与最后提交时间（25%）综合排序。维护分不代表营销效果、增长影响或生产可用性。
 
@@ -44,18 +44,18 @@ flowchart LR
 
 | 项目 | 定位 | Stars | 90 天提交 | 最后提交（UTC） | 维护分 |
 | --- | --- | --- | --- | --- | --- |
-| [Last 30 Days](https://github.com/mvanhorn/last30days-skill) | 跨 Reddit、X、YouTube、TikTok 等平台的市场与舆情调研 agent skill，按最近 30 天窗口汇总讨论与信号。 | 85,737 | 558 | 2026-12-19 | 99.5 |
-| [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | Claude Code、Codex 等 agent 的营销技能集合，覆盖 CRO、文案、SEO、分析与增长工程。 | 67,126 | 1,345 | 2026-12-17 | 98.2 |
-| [Postiz](https://github.com/gitroomhq/postiz-app) | 开源社媒排期与发布平台，支持多平台账号、团队协作与 agent/MCP 接入。 | 44,129 | 968 | 2026-12-18 | 96.9 |
-| [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | 面向 Claude Code 的通用 SEO Skill：29 个子技能与 20 个子 agent，覆盖技术 SEO、E-E-A-T、schema、GEO/AEO 与 llms.txt。 | 36,246 | 479 | 2026-12-16 | 95.3 |
+| [Last 30 Days](https://github.com/mvanhorn/last30days-skill) | 跨 Reddit、X、YouTube、TikTok 等平台的市场与舆情调研 agent skill，按最近 30 天窗口汇总讨论与信号。 | 85,746 | 558 | 2026-12-19 | 99.4 |
+| [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | Claude Code、Codex 等 agent 的营销技能集合，覆盖 CRO、文案、SEO、分析与增长工程。 | 67,130 | 1,345 | 2026-12-17 | 98.2 |
+| [Postiz](https://github.com/gitroomhq/postiz-app) | 开源社媒排期与发布平台，支持多平台账号、团队协作与 agent/MCP 接入。 | 44,133 | 968 | 2026-12-18 | 96.9 |
+| [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | 面向 Claude Code 的通用 SEO Skill：29 个子技能与 20 个子 agent，覆盖技术 SEO、E-E-A-T、schema、GEO/AEO 与 llms.txt。 | 36,251 | 479 | 2026-12-16 | 95.3 |
 | [Matomo](https://github.com/matomo-org/matomo) | 领先的自由开源数字分析平台，定位为 Google Analytics 的自由软件替代，装在自有服务器上、数据自持，内置隐私友好且支持电商/目标/活动跟踪等能力。 | 22,101 | 397 | 2026-12-18 | 93.3 |
 | [listmonk](https://github.com/knadh/listmonk) | 高性能自托管 Newsletter 与邮件列表管理器，单二进制部署。 | 24,753 | 371 | 2026-12-18 | 93.2 |
 | [WooCommerce](https://github.com/woocommerce/woocommerce) | WordPress 上的开源电商插件，支持商品、订单、支付、配送与扩展生态。 | 10,641 | 1,921 | 2026-12-18 | 92.1 |
 | [Mautic](https://github.com/mautic/mautic) | 开源营销自动化平台：联系人、分群、邮件、落地页、campaign 与归因。 | 11,252 | 4,885 | 2026-12-17 | 92.0 |
-| [Agent Reach](https://github.com/Panniantong/Agent-Reach) | 让 agent 读取与搜索 X、Reddit、YouTube、GitHub、B 站、小红书等站点的 CLI/MCP。 | 122,016 | 165 | 2026-12-12 | 91.9 |
-| [Plausible Analytics](https://github.com/plausible/analytics) | 开源、隐私优先、无 Cookie 的轻量 Web 分析，可自托管或使用云版。 | 30,153 | 243 | 2026-12-18 | 91.6 |
-| [Umami](https://github.com/umami-software/umami) | 隐私优先的 Web/产品分析平台：流量、campaign、行为、转化与留存。 | 40,883 | 345 | 2026-12-03 | 90.7 |
-| [Sellbird（原 Harvey）](https://github.com/ethanplusai/sellbird) | 开源冷邮件触达平台，运行在你已有的 Agent 与 Claude/ChatGPT 会员计划内：自动查找符合你产品需求的公司与决策人、验证邮箱地址、逐封撰写个性化冷邮件，默认在你确认后才发出，并持续处理回信；数据与执行都留在本机。 | 11,848 | 541 | 2026-12-11 | 90.5 |
+| [Agent Reach](https://github.com/Panniantong/Agent-Reach) | 让 agent 读取与搜索 X、Reddit、YouTube、GitHub、B 站、小红书等站点的 CLI/MCP。 | 122,030 | 165 | 2026-12-12 | 91.9 |
+| [Plausible Analytics](https://github.com/plausible/analytics) | 开源、隐私优先、无 Cookie 的轻量 Web 分析，可自托管或使用云版。 | 30,154 | 243 | 2026-12-18 | 91.6 |
+| [Umami](https://github.com/umami-software/umami) | 隐私优先的 Web/产品分析平台：流量、campaign、行为、转化与留存。 | 40,884 | 345 | 2026-12-03 | 90.7 |
+| [Sellbird（原 Harvey）](https://github.com/ethanplusai/sellbird) | 开源冷邮件触达平台，运行在你已有的 Agent 与 Claude/ChatGPT 会员计划内：自动查找符合你产品需求的公司与决策人、验证邮箱地址、逐封撰写个性化冷邮件，默认在你确认后才发出，并持续处理回信；数据与执行都留在本机。 | 11,852 | 541 | 2026-12-11 | 90.5 |
 
 ## 分类索引
 
@@ -77,13 +77,13 @@ flowchart LR
 
 | 项目 | 定位 | Stars | 90 天提交 | 最后提交（UTC） | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | Claude Code、Codex 等 agent 的营销技能集合，覆盖 CRO、文案、SEO、分析与增长工程。 | 67,126 | 1,345 | 2026-12-17 | 98.2 | MIT |
+| [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | Claude Code、Codex 等 agent 的营销技能集合，覆盖 CRO、文案、SEO、分析与增长工程。 | 67,130 | 1,345 | 2026-12-17 | 98.2 | MIT |
 | [Digital Marketing Pro](https://github.com/indranilbanerjee/digital-marketing-pro) | 开源数字营销操作系统 Skill：策略、SEO、AEO/GEO、付费媒体、内容、CRM 与分析。 | 1,038 | 112 | 2026-12-02 | 71.6 | AGPL-3.0 |
-| [Self-media Content Workflow](https://github.com/yanhua1010/self-media-content-workflow) | 模块化、工具无关的自媒体内容 Skill：选题、趋势调研、平台原生文案、发布与分析。 | 787 | 29 | 2026-12-13 | 65.7 | MIT |
-| [E-commerce Visual Copywriting](https://github.com/feichanggege/ecommerce-visual-copywriting-skill) | 电商主图、PDP/A+ 页面视觉与文案 SOP 的 agent skill，面向商品图与详情页产出。 | 1,806 | 13 | 2026-12-16 | 65.1 | MIT |
-| [Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills) | 社媒调研 agent skills：异常爆款、评论挖掘、竞品拆解与广告库检索。 | 9,754 | 2 | 2026-12-11 | 61.1 | MIT |
+| [Self-media Content Workflow](https://github.com/yanhua1010/self-media-content-workflow) | 模块化、工具无关的自媒体内容 Skill：选题、趋势调研、平台原生文案、发布与分析。 | 789 | 29 | 2026-12-13 | 65.7 | MIT |
+| [E-commerce Visual Copywriting](https://github.com/feichanggege/ecommerce-visual-copywriting-skill) | 电商主图、PDP/A+ 页面视觉与文案 SOP 的 agent skill，面向商品图与详情页产出。 | 1,806 | 13 | 2026-12-16 | 65.0 | MIT |
+| [Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills) | 社媒调研 agent skills：异常爆款、评论挖掘、竞品拆解与广告库检索。 | 9,757 | 2 | 2026-12-11 | 61.1 | MIT |
 | [Oil Tone](https://github.com/oil-oil/oil-tone) | 让中英文成稿与产品文案保持特定作者语气（真实、清楚、自然）的写作 Skill。 | 300 | 8 | 2026-12-17 | 56.8 | MIT |
-| [AI Cross-Border Ecommerce Agent Toolkit](https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit) | 把跨境电商运营 SOP 拆成 7 个可复用 Agent 工作流：市场分析、产品策略、Listing 内容、主图、短视频、广告优化、评论分析；每个模块含 SKILL.md、Prompt、输入/输出模板、示例与确定性脚本，可单独调用或按闭环顺序跑，覆盖 Shopee、Mercado Livre 等平台。 | 1,647 | 18 | 2026-10-18 | 54.9 | MIT |
+| [AI Cross-Border Ecommerce Agent Toolkit](https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit) | 把跨境电商运营 SOP 拆成 7 个可复用 Agent 工作流：市场分析、产品策略、Listing 内容、主图、短视频、广告优化、评论分析；每个模块含 SKILL.md、Prompt、输入/输出模板、示例与确定性脚本，可单独调用或按闭环顺序跑，覆盖 Shopee、Mercado Livre 等平台。 | 1,648 | 18 | 2026-10-18 | 54.9 | MIT |
 | [Publish Precheck](https://github.com/yuwen-cool/yuwen-publish-precheck) | 发布前合规审查 Skill：在抖音、小红书、视频号发布前标出踩线句、引用官方规则并给改法。 | 833 | 2 | 2026-10-08 | 40.8 | MIT |
 | [open-gtm](https://github.com/NabilEarly/open-gtm) | 九个面向 B2B 的开源 GTM 技能，供 Claude Code、Codex、Cursor、Gemini CLI 等读取 AGENTS.md 的代理使用：找有问题的公司、用可验证事实佐证、写触达、在 AI 问答中被点名、保页面收录并归因渠道。 | 1 | 13 | 2026-12-08 | 39.4 | MIT |
 
@@ -91,12 +91,12 @@ flowchart LR
 
 | 项目 | 定位 | Stars | 90 天提交 | 最后提交（UTC） | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Last 30 Days](https://github.com/mvanhorn/last30days-skill) | 跨 Reddit、X、YouTube、TikTok 等平台的市场与舆情调研 agent skill，按最近 30 天窗口汇总讨论与信号。 | 85,737 | 558 | 2026-12-19 | 99.5 | MIT |
-| [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | 网页变更检测与提醒工具，可监控竞品页面、价格与补货，内置 MCP。 | 36,530 | 469 | 2026-12-18 | 96.1 | Apache-2.0 |
-| [Agent Reach](https://github.com/Panniantong/Agent-Reach) | 让 agent 读取与搜索 X、Reddit、YouTube、GitHub、B 站、小红书等站点的 CLI/MCP。 | 122,016 | 165 | 2026-12-12 | 91.9 | MIT |
+| [Last 30 Days](https://github.com/mvanhorn/last30days-skill) | 跨 Reddit、X、YouTube、TikTok 等平台的市场与舆情调研 agent skill，按最近 30 天窗口汇总讨论与信号。 | 85,746 | 558 | 2026-12-19 | 99.4 | MIT |
+| [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | 网页变更检测与提醒工具，可监控竞品页面、价格与补货，内置 MCP。 | 36,532 | 469 | 2026-12-18 | 96.0 | Apache-2.0 |
+| [Agent Reach](https://github.com/Panniantong/Agent-Reach) | 让 agent 读取与搜索 X、Reddit、YouTube、GitHub、B 站、小红书等站点的 CLI/MCP。 | 122,030 | 165 | 2026-12-12 | 91.9 | MIT |
 | [Douyin/TikTok Download API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) | 自托管抖音/TikTok 数据采集与无水印视频下载 API，支持 MCP 与离线语音转文字。 | 21,978 | 323 | 2026-12-06 | 88.9 | Apache-2.0 |
-| [Easel](https://github.com/ZJU-REAL/Easel) | 社媒 AI agent：发现趋势、生成内容、跨平台发布并根据效果学习。 | 5,464 | 356 | 2026-12-07 | 84.8 | Apache-2.0 |
-| [XHS-Downloader](https://github.com/JoeanAmier/XHS-Downloader) | 小红书链接提取与作品采集工具，支持图文/视频与批量导出。 | 13,690 | 26 | 2026-12-12 | 74.8 | GPL-3.0 |
+| [Easel](https://github.com/ZJU-REAL/Easel) | 社媒 AI agent：发现趋势、生成内容、跨平台发布并根据效果学习。 | 5,465 | 356 | 2026-12-07 | 84.8 | Apache-2.0 |
+| [XHS-Downloader](https://github.com/JoeanAmier/XHS-Downloader) | 小红书链接提取与作品采集工具，支持图文/视频与批量导出。 | 13,691 | 26 | 2026-12-12 | 74.8 | GPL-3.0 |
 | [Reverse Engineer Marketing](https://github.com/dansugc/reverse-engineer-marketing) | 贴一个链接，反向拆解目标公司的整套营销：Meta/Google/LinkedIn/Apple 广告库、自然社媒、SEO 与 AI 爬虫、Reddit、创始人、像素与技术栈、漏斗与 Wayback 定位历史；每条结论带 E1…En 证据，未知项单独列出。提供 CLI、MCP server、本地 Web app，并可用 Claude Code/Codex 订阅写报告。 | 1,635 | 34 | 2026-12-11 | 68.5 | MIT |
 | [trendFinder](https://github.com/ericciarla/trendFinder) | 用 AI 跟踪社交媒体与 Web 热点话题的工具。 | 4,137 | 0 | 2025-02-17 | 28.9 | MIT |
 
@@ -104,19 +104,19 @@ flowchart LR
 
 | 项目 | 定位 | Stars | 90 天提交 | 最后提交（UTC） | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Postiz](https://github.com/gitroomhq/postiz-app) | 开源社媒排期与发布平台，支持多平台账号、团队协作与 agent/MCP 接入。 | 44,129 | 968 | 2026-12-18 | 96.9 | AGPL-3.0 |
-| [AiToEarn](https://github.com/yikart/AiToEarn) | 面向抖音、快手、视频号、小红书的 AI 内容发布与矩阵运营工具，提供 MCP。 | 30,379 | 76 | 2026-12-18 | 85.0 | MIT |
+| [Postiz](https://github.com/gitroomhq/postiz-app) | 开源社媒排期与发布平台，支持多平台账号、团队协作与 agent/MCP 接入。 | 44,133 | 968 | 2026-12-18 | 96.9 | AGPL-3.0 |
+| [AiToEarn](https://github.com/yikart/AiToEarn) | 面向抖音、快手、视频号、小红书的 AI 内容发布与矩阵运营工具，提供 MCP。 | 30,394 | 76 | 2026-12-18 | 85.0 | MIT |
 | [TryPost](https://github.com/trypostit/trypost) | 面向人与 AI Agent 的开源社媒调度器：通过 MCP 或 REST API 让 Claude、ChatGPT、Cursor 等 Agent 用自然语言创作、排期并把帖子发布到各社交平台，同时为团队保留编辑器、日历与发布前审批流；README 称多数帖子已由 Agent 与脚本产生。 | 1,705 | 135 | 2026-12-18 | 78.4 | AGPL-3.0 |
 | [Postmill](https://github.com/postmill-ai/postmill-app) | 开源、AI 原生的社媒管理、设计与调度平台，面向代理与多品牌团队：可视化发布日历、45+ 渠道、46 个内置媒体工具，跨 31 家模型自带密钥 AI。 | 378 | 971 | 2026-12-08 | 77.7 | AGPL-3.0 |
-| [OpenQuok](https://github.com/Ratimon/openquok-monorepo) | Agent 原生的社媒调度与目录发布 Content OS：写排社媒帖、发布前人工审阅、用浏览器扩展自动填目录表单，支持仪表盘、CLI、MCP 与公共 API 并自托管。 | 122 | 408 | 2026-12-12 | 73.8 | AGPL-3.0 |
-| [social-auto-upload](https://github.com/dreammis/social-auto-upload) | 自动上传视频到抖音、小红书、视频号、TikTok、YouTube 与 B 站的工具，支持多账号与定时发布。 | 17,621 | 21 | 2026-11-27 | 70.9 | MIT |
+| [OpenQuok](https://github.com/Ratimon/openquok-monorepo) | Agent 原生的社媒调度与目录发布 Content OS：写排社媒帖、发布前人工审阅、用浏览器扩展自动填目录表单，支持仪表盘、CLI、MCP 与公共 API 并自托管。 | 122 | 407 | 2026-12-12 | 73.8 | AGPL-3.0 |
+| [social-auto-upload](https://github.com/dreammis/social-auto-upload) | 自动上传视频到抖音、小红书、视频号、TikTok、YouTube 与 B 站的工具，支持多账号与定时发布。 | 17,622 | 21 | 2026-11-27 | 70.9 | MIT |
 | [MultiPost Extension](https://github.com/leaperone/MultiPost-Extension) | 浏览器扩展，一键把内容发布到多个社媒平台。 | 3,999 | 6 | 2026-10-24 | 53.2 | Apache-2.0 |
 
 ### SEO 与生成式引擎优化
 
 | 项目 | 定位 | Stars | 90 天提交 | 最后提交（UTC） | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | 面向 Claude Code 的通用 SEO Skill：29 个子技能与 20 个子 agent，覆盖技术 SEO、E-E-A-T、schema、GEO/AEO 与 llms.txt。 | 36,246 | 479 | 2026-12-16 | 95.3 | MIT |
+| [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | 面向 Claude Code 的通用 SEO Skill：29 个子技能与 20 个子 agent，覆盖技术 SEO、E-E-A-T、schema、GEO/AEO 与 llms.txt。 | 36,251 | 479 | 2026-12-16 | 95.3 | MIT |
 | [GEOInflow](https://github.com/yaojingang/GEOInflow) | 自托管的 Web 与 AI 爬虫分析，用于 GEO：跟踪访客、AI 搜索引用与内容表现。 | 904 | 526 | 2026-12-14 | 82.3 | MIT |
 | [NiubiGEO](https://github.com/Albert-Weasker/niubigeo) | 自托管的 GEO/AI 可见性研究工具：输入域名，比较多模型对品牌的描述、竞品、关键词与引用证据，可复测、按小时/日/周监控并用 Diff View 对比变化；自带 20 个真实案例，Apache-2.0。 | 11,162 | 36 | 2026-11-20 | 70.9 | Apache-2.0 |
 | [Yao GEO Skills](https://github.com/yaojingang/yao-geo-skills) | 24 个 GEO 工作流 Skill 包，覆盖战略诊断、页面技术、内容生产、知识资产、监测归因、研究拓词与 GEOFlow 运营；2026-12-16 起其中 6 个 `geo-content-production` Skill 升级为作者所称 v2.0 实证标准版：标题与头部元数据优化、GEO 科普/教程长文生成、品牌对比评测、榜单评测、旧文/公关稿深度证据页重构与单文件轻量 AI 友好化；含确定性 Python 体检/渲染脚本、四格式交付（MD/HTML/DOCX/PDF）、JSON-LD @graph、L1/L2/L3 具名引语安全阀与中英双平台内容适配。 | 959 | 12 | 2026-12-16 | 62.5 | MIT |
@@ -136,23 +136,23 @@ flowchart LR
 
 | 项目 | 定位 | Stars | 90 天提交 | 最后提交（UTC） | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Twenty](https://github.com/twentyhq/twenty) · 许可需注意 | 开源 CRM（Salesforce 替代），面向 AI 与销售管道管理。 | 62,425 | 5,403 | 2026-12-18 | 98.3 | AGPL-3.0 + 企业文件商业许可 + 部分 MIT |
+| [Twenty](https://github.com/twentyhq/twenty) · 许可需注意 | 开源 CRM（Salesforce 替代），面向 AI 与销售管道管理。 | 62,427 | 5,404 | 2026-12-19 | 98.4 | AGPL-3.0 + 企业文件商业许可 + 部分 MIT |
 | [listmonk](https://github.com/knadh/listmonk) | 高性能自托管 Newsletter 与邮件列表管理器，单二进制部署。 | 24,753 | 371 | 2026-12-18 | 93.2 | AGPL-3.0 |
 | [Mautic](https://github.com/mautic/mautic) | 开源营销自动化平台：联系人、分群、邮件、落地页、campaign 与归因。 | 11,252 | 4,885 | 2026-12-17 | 92.0 | GPL-3.0-or-later |
-| [Sellbird（原 Harvey）](https://github.com/ethanplusai/sellbird) | 开源冷邮件触达平台，运行在你已有的 Agent 与 Claude/ChatGPT 会员计划内：自动查找符合你产品需求的公司与决策人、验证邮箱地址、逐封撰写个性化冷邮件，默认在你确认后才发出，并持续处理回信；数据与执行都留在本机。 | 11,848 | 541 | 2026-12-11 | 90.5 | AGPL-3.0 |
-| [Libredesk](https://github.com/abhinavxd/libredesk) | 开源、自托管的客服支持台，用单个二进制分发，统一处理邮件、实时聊天与 WhatsApp 会话，并带 CSAT 与坐席分析。 | 5,451 | 654 | 2026-12-18 | 89.7 | AGPL-3.0 |
-| [Warmbly](https://github.com/warmbly/warmbly) | 开源 agentic 冷邮件与邮箱预热（warmup）平台：自托管的 B2B 冷触达服务，覆盖多邮箱管理、AI 生成邮件序列、自动化预热与回复跟踪，README 自称是目前最大的开源 B2B 冷邮件外联与预热服务。 | 1,265 | 2,522 | 2026-12-19 | 84.8 | Apache-2.0 |
-| [Jason AI GTM Harness](https://github.com/reply-team/jason-ai) | Reply.io 出品的开源 AI SDR，运行在你已用的 AI 代理（Claude Code、Codex 等）内，负责找线索、规划触达、写发冷邮件与 LinkedIn 并读回复。 | 204 | 328 | 2026-12-17 | 75.6 | MIT |
-| [BillionMail](https://github.com/Billionmail/BillionMail) | 自托管邮件服务器 + Newsletter + 邮件营销一体化平台。 | 16,559 | 0 | 2026-06-11 | 36.8 | AGPL-3.0 |
+| [Sellbird（原 Harvey）](https://github.com/ethanplusai/sellbird) | 开源冷邮件触达平台，运行在你已有的 Agent 与 Claude/ChatGPT 会员计划内：自动查找符合你产品需求的公司与决策人、验证邮箱地址、逐封撰写个性化冷邮件，默认在你确认后才发出，并持续处理回信；数据与执行都留在本机。 | 11,852 | 541 | 2026-12-11 | 90.5 | AGPL-3.0 |
+| [Libredesk](https://github.com/abhinavxd/libredesk) | 开源、自托管的客服支持台，用单个二进制分发，统一处理邮件、实时聊天与 WhatsApp 会话，并带 CSAT 与坐席分析。 | 5,455 | 667 | 2026-12-19 | 89.9 | AGPL-3.0 |
+| [Warmbly](https://github.com/warmbly/warmbly) | 开源 agentic 冷邮件与邮箱预热（warmup）平台：自托管的 B2B 冷触达服务，覆盖多邮箱管理、AI 生成邮件序列、自动化预热与回复跟踪，README 自称是目前最大的开源 B2B 冷邮件外联与预热服务。 | 1,265 | 2,519 | 2026-12-19 | 84.8 | Apache-2.0 |
+| [Jason AI GTM Harness](https://github.com/reply-team/jason-ai) | Reply.io 出品的开源 AI SDR，运行在你已用的 AI 代理（Claude Code、Codex 等）内，负责找线索、规划触达、写发冷邮件与 LinkedIn 并读回复。 | 204 | 328 | 2026-12-17 | 75.5 | MIT |
+| [BillionMail](https://github.com/Billionmail/BillionMail) | 自托管邮件服务器 + Newsletter + 邮件营销一体化平台。 | 16,559 | 0 | 2026-06-11 | 36.7 | AGPL-3.0 |
 
 ### 分析、归因与转化
 
 | 项目 | 定位 | Stars | 90 天提交 | 最后提交（UTC） | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Matomo](https://github.com/matomo-org/matomo) | 领先的自由开源数字分析平台，定位为 Google Analytics 的自由软件替代，装在自有服务器上、数据自持，内置隐私友好且支持电商/目标/活动跟踪等能力。 | 22,101 | 397 | 2026-12-18 | 93.3 | GPL-3.0 |
-| [Plausible Analytics](https://github.com/plausible/analytics) | 开源、隐私优先、无 Cookie 的轻量 Web 分析，可自托管或使用云版。 | 30,153 | 243 | 2026-12-18 | 91.6 | AGPL-3.0 |
+| [Plausible Analytics](https://github.com/plausible/analytics) | 开源、隐私优先、无 Cookie 的轻量 Web 分析，可自托管或使用云版。 | 30,154 | 243 | 2026-12-18 | 91.6 | AGPL-3.0 |
 | [Dub Links](https://github.com/dubinc/dub.link) · 许可需注意 | 开源短链与转化归因平台，支持链接管理、点击分析与联盟/转化追踪。 | 25,325 | 1,326 | 2026-12-03 | 91.3 | AGPL-3.0 + ee 目录商业许可 |
-| [Umami](https://github.com/umami-software/umami) | 隐私优先的 Web/产品分析平台：流量、campaign、行为、转化与留存。 | 40,883 | 345 | 2026-12-03 | 90.7 | MIT |
+| [Umami](https://github.com/umami-software/umami) | 隐私优先的 Web/产品分析平台：流量、campaign、行为、转化与留存。 | 40,884 | 345 | 2026-12-03 | 90.7 | MIT |
 
 ### 电商、PIM 与店面
 
@@ -168,9 +168,9 @@ flowchart LR
 
 | 项目 | 定位 | Stars | 90 天提交 | 最后提交（UTC） | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [OpenMotion](https://github.com/nexu-io/openmotion) | 把参考视频转成可编辑动态图形的开源工作台，面向品牌套件与 agent 工作流。 | 20,318 | 948 | 2026-12-19 | 94.4 | Apache-2.0 |
-| [Short Video Factory](https://github.com/YILS-LIN/short-video-factory) | 一键生成产品营销与泛内容短视频的桌面工具，支持 AI 批量剪辑与多平台适配。 | 6,506 | 63 | 2026-12-18 | 78.7 | AGPL-3.0 |
-| [DSH Media Desk](https://github.com/woniuniuniu/dsh-media-desk) | DeepSeek Harness 自媒体工作台插件：灵感墙 → 一句话生成标题、口播脚本、封面、配图与六格分镜，对话修改，拖拽排期，复盘数据提炼写作规则；覆盖灵感、内容、排期、复盘、风格五页，支持小红书、抖音、B 站、公众号与 TikTok、Instagram、YouTube、X。 | 1,962 | 92 | 2026-12-14 | 75.6 | MIT |
+| [OpenMotion](https://github.com/nexu-io/openmotion) | 把参考视频转成可编辑动态图形的开源工作台，面向品牌套件与 agent 工作流。 | 20,319 | 948 | 2026-12-19 | 94.4 | Apache-2.0 |
+| [Short Video Factory](https://github.com/YILS-LIN/short-video-factory) | 一键生成产品营销与泛内容短视频的桌面工具，支持 AI 批量剪辑与多平台适配。 | 6,506 | 62 | 2026-12-18 | 78.6 | AGPL-3.0 |
+| [DSH Media Desk](https://github.com/woniuniuniu/dsh-media-desk) | DeepSeek Harness 自媒体工作台插件：灵感墙 → 一句话生成标题、口播脚本、封面、配图与六格分镜，对话修改，拖拽排期，复盘数据提炼写作规则；覆盖灵感、内容、排期、复盘、风格五页，支持小红书、抖音、B 站、公众号与 TikTok、Instagram、YouTube、X。 | 1,964 | 92 | 2026-12-14 | 75.6 | MIT |
 | [ALwrity](https://github.com/ALwrity/ALwrity) · 许可需注意 | AI 数字营销平台：内容策略、SEO、多模态内容生成与分析。 | 1,242 | 21 | 2026-11-30 | 62.4 | MIT（仅 README 徽章，无 LICENSE 文件） |
 | [Social Media Agent](https://github.com/langchain-ai/social-media-agent) · 已归档/历史 | LangChain 的社媒 agent：采集素材、策划内容、人工审核后排期发布。 | 3,097 | 61 | 2026-12-09 | 73.6 | MIT |
 

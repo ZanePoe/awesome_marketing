@@ -99,7 +99,7 @@ Claude Code、Codex 等 agent 的营销技能集合，覆盖 CRO、文案、SEO�
 
 - 分类：社媒数据、监控与调研；核心候选。
 - 范围边界：依赖平台公开数据与登录态/接口配额，抓取与再分发受平台条款限制；摘要与趋势判断为模型输出，需人工核对原始帖。
-- 维护状态：近 90 天有提交；30 天 257 次提交，90 天 558 次提交。
+- 维护状态：近 90 天有提交；30 天 256 次提交，90 天 558 次提交。
 - 许可：[MIT](https://github.com/mvanhorn/last30days-skill/blob/f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 MIT；第三方依赖、素材、数据源与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/mvanhorn/last30days-skill/blob/f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7/README.md#L1)。
 
@@ -219,7 +219,7 @@ Agent 原生的社媒调度与目录发布 Content OS：写排社媒帖、发布
 
 - 分类：排期、发布与分发；核心候选。
 - 范围边界：各社媒网络保留各自发帖规则与限额，目录提交在目标站手动或半自动完成；浏览器扩展、平台应用密钥与第三方服务条款另计，示例非真实经营。
-- 维护状态：近 90 天有提交；30 天 115 次提交，90 天 408 次提交。
+- 维护状态：近 90 天有提交；30 天 114 次提交，90 天 407 次提交。
 - 许可：[AGPL-3.0](https://github.com/Ratimon/openquok-monorepo/blob/1d0fee9b10c73a98bd3414b7f5dff35a6431d329/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 AGPL-3.0；monorepo 内子组件、社媒平台 API、浏览器扩展与第三方服务条款另计。
 - 功能核验：2026-12-19；[来源 1](https://github.com/Ratimon/openquok-monorepo/blob/1d0fee9b10c73a98bd3414b7f5dff35a6431d329/README.md#L7) · [来源 2](https://github.com/Ratimon/openquok-monorepo/blob/1d0fee9b10c73a98bd3414b7f5dff35a6431d329/README.md#L31)。
 
@@ -399,7 +399,7 @@ Next.js 的 SEO 管理插件：meta、Open Graph、JSON-LD、canonical 与 sitem
 
 - 分类：CRM、生命周期与邮件；核心候选。
 - 范围边界：AGPL-3.0 + 标记 @license Enterprise 的文件为商业许可 + 部分包 MIT；自托管需 Postgres/Redis 等运维；邮件、日历与 AI 功能依赖外部服务。
-- 维护状态：近 90 天有提交；30 天 2344 次提交，90 天 5403 次提交。
+- 维护状态：近 90 天有提交；30 天 2341 次提交，90 天 5404 次提交。
 - 许可：[AGPL-3.0 + 企业文件商业许可 + 部分 MIT](https://github.com/twentyhq/twenty/blob/991f0e5c8aa7e62e7bbc4b7e99f9c80493333e4b/LICENSE)；复合/条件许可。许可为 AGPL-3.0，标记 @license Enterprise 的文件与部分包分别采用商业许可和 MIT；自托管与第三方服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/twentyhq/twenty/blob/991f0e5c8aa7e62e7bbc4b7e99f9c80493333e4b/README.md#L7)。
 
@@ -419,7 +419,7 @@ Next.js 的 SEO 管理插件：meta、Open Graph、JSON-LD、canonical 与 sitem
 
 - 分类：CRM、生命周期与邮件；核心候选。
 - 范围边界：自托管需 LAMP/数据库与 cron，升级与插件兼容需维护；邮件发送合规与 CRM 数据治理由部署方负责。
-- 维护状态：近 90 天有提交；30 天 1479 次提交，90 天 4885 次提交。
+- 维护状态：近 90 天有提交；30 天 1474 次提交，90 天 4885 次提交。
 - 许可：[GPL-3.0-or-later](https://github.com/mautic/mautic/blob/6f990688d4fc852f8994666ea3ecf76c4cc6bf07/LICENSE.txt)；开放许可证已核验。LICENSE 为 GPL-3.0-or-later 正文；插件、主题与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/mautic/mautic/blob/6f990688d4fc852f8994666ea3ecf76c4cc6bf07/README.md#L4)。
 
@@ -439,7 +439,7 @@ Next.js 的 SEO 管理插件：meta、Open Graph、JSON-LD、canonical 与 sitem
 
 - 分类：CRM、生命周期与邮件；核心候选。
 - 范围边界：自托管需自备服务器、数据库与 SMTP/IMAP、WhatsApp 等通道凭据；WhatsApp/邮件服务商与 SSO/OIDC 供应商各自条款另计，示例数据非真实经营。
-- 维护状态：近 90 天有提交；30 天 159 次提交，90 天 654 次提交。
+- 维护状态：近 90 天有提交；30 天 172 次提交，90 天 667 次提交。
 - 许可：[AGPL-3.0](https://github.com/abhinavxd/libredesk/blob/38cd3bc962cb2169b44e6d6cf9fff43296e3f1ab/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 AGPL-3.0；网络服务分发需关注 AGPL 源码开放义务，第三方通道与 SSO 服务条款另计。
 - 功能核验：2026-12-19；[来源 1](https://github.com/abhinavxd/libredesk/blob/38cd3bc962cb2169b44e6d6cf9fff43296e3f1ab/README.md#L17) · [来源 2](https://github.com/abhinavxd/libredesk/blob/38cd3bc962cb2169b44e6d6cf9fff43296e3f1ab/README.md#L45)。
 
@@ -449,7 +449,7 @@ Next.js 的 SEO 管理插件：meta、Open Graph、JSON-LD、canonical 与 sitem
 
 - 分类：CRM、生命周期与邮件；核心候选。
 - 范围边界：自动发送与预热行为受 Gmail/Outlook 等服务商反垃圾与频控政策约束，激进预热易导致域名被限流；自托管需自建数据库与队列 worker；发送域声誉、SPF/DKIM/DMARC 与收件人退订义务由运营者承担；“最大开源”为作者宣称，功能完整度未经本文实测。
-- 维护状态：近 90 天有提交；30 天 377 次提交，90 天 2522 次提交。
+- 维护状态：近 90 天有提交；30 天 377 次提交，90 天 2519 次提交。
 - 许可：[Apache-2.0](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/LICENSE)；开放许可证已核验。仓库 LICENSE 为 Apache-2.0；邮箱服务商 API 与第三方模型服务条款另计。
 - 功能核验：2026-12-12；[来源 1](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L8) · [来源 2](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L36) · [来源 3](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L49)。
 
@@ -459,7 +459,7 @@ Reply.io 出品的开源 AI SDR，运行在你已用的 AI 代理（Claude Code�
 
 - 分类：CRM、生命周期与邮件；核心候选。
 - 范围边界：依赖你已有的 AI 代理订阅与邮件/LinkedIn 服务商，本身不含模型 API 账单与坐席；外发邮件受目标平台条款与反垃圾（SPF/DKIM/DMARC）约束，线索与文案质量需人工复核，非实测效果。
-- 维护状态：近 90 天有提交；30 天 30 次提交，90 天 328 次提交。
+- 维护状态：近 90 天有提交；30 天 28 次提交，90 天 328 次提交。
 - 许可：[MIT](https://github.com/reply-team/jason-ai/blob/242d380ff3a6062b066176dd7bfeea20c3236a95/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 MIT；邮件/LinkedIn 服务商 API、模型服务、第三方数据与商标条款另计。
 - 功能核验：2026-12-19；[来源 1](https://github.com/reply-team/jason-ai/blob/242d380ff3a6062b066176dd7bfeea20c3236a95/README.md#L23) · [来源 2](https://github.com/reply-team/jason-ai/blob/242d380ff3a6062b066176dd7bfeea20c3236a95/README.md#L25)。
 
@@ -519,7 +519,7 @@ WordPress 上的开源电商插件，支持商品、订单、支付、配送与�
 
 - 分类：电商、PIM 与店面；核心候选。
 - 范围边界：依赖 WordPress 主机与插件/主题生态，扩展质量与许可参差；支付、税务与 PCI 合规由站点方负责。
-- 维护状态：近 90 天有提交；30 天 688 次提交，90 天 1921 次提交。
+- 维护状态：近 90 天有提交；30 天 687 次提交，90 天 1921 次提交。
 - 许可：[GPL-2.0](https://github.com/woocommerce/woocommerce/blob/509fbf87d4af05fbfdb734c388b3df9616e4b4b0/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 GPL-2.0；第三方依赖、素材、数据源与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/woocommerce/woocommerce/blob/509fbf87d4af05fbfdb734c388b3df9616e4b4b0/README.md#L1)。
 
@@ -569,7 +569,7 @@ Laravel 跨境电商平台，含多语言/多币种、插件与 AI agent/MCP 集
 
 - 分类：内容生产与营销自动化；相邻基础设施。
 - 范围边界：需 Node 22.18+ 与本地渲染环境；模板、字体、音乐与品牌素材授权另计，成片质量需人工复核。
-- 维护状态：近 90 天有提交；30 天 389 次提交，90 天 948 次提交。
+- 维护状态：近 90 天有提交；30 天 374 次提交，90 天 948 次提交。
 - 许可：[Apache-2.0](https://github.com/nexu-io/openmotion/blob/0333fdb5a8189107ff57de5d1abddf0cf82c5770/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 Apache-2.0；第三方依赖、素材、数据源与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/nexu-io/openmotion/blob/0333fdb5a8189107ff57de5d1abddf0cf82c5770/README.md#L40)。
 
@@ -579,7 +579,7 @@ Laravel 跨境电商平台，含多语言/多币种、插件与 AI agent/MCP 集
 
 - 分类：内容生产与营销自动化；核心候选。
 - 范围边界：依赖本地算力/模型与素材授权；批量生成的画质、平台规范与音乐版权需人工复核。
-- 维护状态：近 90 天有提交；30 天 29 次提交，90 天 63 次提交。
+- 维护状态：近 90 天有提交；30 天 29 次提交，90 天 62 次提交。
 - 许可：[AGPL-3.0](https://github.com/YILS-LIN/short-video-factory/blob/e9a2afcae46220f4c088607c48b56030de773e17/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 AGPL-3.0；第三方依赖、素材、数据源与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/YILS-LIN/short-video-factory/blob/e9a2afcae46220f4c088607c48b56030de773e17/README.md#L24)。
 

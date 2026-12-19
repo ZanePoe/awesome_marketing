@@ -34,7 +34,7 @@ License verdicts are per repository and are not legal advice. Several entries ha
 
 ## Current coverage
 
-**62 projects in the first release.** Feature verification: 2026-12-19; metrics snapshot: `2026-12-19T07:20:37+00:00` (UTC).
+**62 projects in the first release.** Feature verification: 2026-12-19; metrics snapshot: `2026-12-19T08:37:55+00:00` (UTC).
 
 Within each category, projects are first tiered by maintenance status, then ranked by a blend of stars (40%), 90-day default-branch commits (35%) and recency of the last commit (25%). The maintenance score does not represent marketing performance, growth impact or production readiness.
 
@@ -44,18 +44,18 @@ Shows only core candidates with a verified open license and commits in the last 
 
 | Project | Positioning | Stars | 90-day commits | Last commit (UTC) | Maintenance score |
 | --- | --- | --- | --- | --- | --- |
-| [Last 30 Days](https://github.com/mvanhorn/last30days-skill) | An agent skill for market and sentiment research across Reddit, X, YouTube, TikTok and more, summarising the last 30 days of discussion. | 85,737 | 558 | 2026-12-19 | 99.5 |
-| [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | A marketing skill collection for Claude Code, Codex and other agents covering CRO, copywriting, SEO, analytics and growth engineering. | 67,126 | 1,345 | 2026-12-17 | 98.2 |
-| [Postiz](https://github.com/gitroomhq/postiz-app) | An open-source social scheduling and publishing platform with multi-platform accounts, team collaboration and agent/MCP access. | 44,129 | 968 | 2026-12-18 | 96.9 |
-| [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | A universal SEO skill for Claude Code: 29 sub-skills and 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO and llms.txt. | 36,246 | 479 | 2026-12-16 | 95.3 |
+| [Last 30 Days](https://github.com/mvanhorn/last30days-skill) | An agent skill for market and sentiment research across Reddit, X, YouTube, TikTok and more, summarising the last 30 days of discussion. | 85,746 | 558 | 2026-12-19 | 99.4 |
+| [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | A marketing skill collection for Claude Code, Codex and other agents covering CRO, copywriting, SEO, analytics and growth engineering. | 67,130 | 1,345 | 2026-12-17 | 98.2 |
+| [Postiz](https://github.com/gitroomhq/postiz-app) | An open-source social scheduling and publishing platform with multi-platform accounts, team collaboration and agent/MCP access. | 44,133 | 968 | 2026-12-18 | 96.9 |
+| [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | A universal SEO skill for Claude Code: 29 sub-skills and 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO and llms.txt. | 36,251 | 479 | 2026-12-16 | 95.3 |
 | [Matomo](https://github.com/matomo-org/matomo) | The leading free/libre open digital analytics platform, positioned as a free-software alternative to Google Analytics, installed on your own server so you keep your data, privacy built-in, with e-commerce, goal and campaign tracking and more. | 22,101 | 397 | 2026-12-18 | 93.3 |
 | [listmonk](https://github.com/knadh/listmonk) | A high-performance self-hosted newsletter and mailing-list manager shipped as a single binary. | 24,753 | 371 | 2026-12-18 | 93.2 |
 | [WooCommerce](https://github.com/woocommerce/woocommerce) | An open-source e-commerce plugin for WordPress covering products, orders, payments, shipping and an extension ecosystem. | 10,641 | 1,921 | 2026-12-18 | 92.1 |
 | [Mautic](https://github.com/mautic/mautic) | An open-source marketing automation platform for contacts, segments, email, landing pages, campaigns and attribution. | 11,252 | 4,885 | 2026-12-17 | 92.0 |
-| [Agent Reach](https://github.com/Panniantong/Agent-Reach) | A CLI/MCP that lets agents read and search X, Reddit, YouTube, GitHub, Bilibili, Xiaohongshu and more. | 122,016 | 165 | 2026-12-12 | 91.9 |
-| [Plausible Analytics](https://github.com/plausible/analytics) | Open-source, privacy-first, cookie-free lightweight web analytics, self-hosted or as a paid cloud service. | 30,153 | 243 | 2026-12-18 | 91.6 |
-| [Umami](https://github.com/umami-software/umami) | A privacy-first web and product analytics platform for traffic, campaigns, behaviour, conversions and retention. | 40,883 | 345 | 2026-12-03 | 90.7 |
-| [Sellbird (formerly Harvey)](https://github.com/ethanplusai/sellbird) | Open-source outreach platform that lives inside your agent and runs on your existing Claude or ChatGPT plan: it finds companies that need what you sell and the people who decide, checks their email addresses, writes each recipient a personal cold email, sends nothing until you approve by default, and keeps handling the replies on your own machine. | 11,848 | 541 | 2026-12-11 | 90.5 |
+| [Agent Reach](https://github.com/Panniantong/Agent-Reach) | A CLI/MCP that lets agents read and search X, Reddit, YouTube, GitHub, Bilibili, Xiaohongshu and more. | 122,030 | 165 | 2026-12-12 | 91.9 |
+| [Plausible Analytics](https://github.com/plausible/analytics) | Open-source, privacy-first, cookie-free lightweight web analytics, self-hosted or as a paid cloud service. | 30,154 | 243 | 2026-12-18 | 91.6 |
+| [Umami](https://github.com/umami-software/umami) | A privacy-first web and product analytics platform for traffic, campaigns, behaviour, conversions and retention. | 40,884 | 345 | 2026-12-03 | 90.7 |
+| [Sellbird (formerly Harvey)](https://github.com/ethanplusai/sellbird) | Open-source outreach platform that lives inside your agent and runs on your existing Claude or ChatGPT plan: it finds companies that need what you sell and the people who decide, checks their email addresses, writes each recipient a personal cold email, sends nothing until you approve by default, and keeps handling the replies on your own machine. | 11,852 | 541 | 2026-12-11 | 90.5 |
 
 ## Category index
 
@@ -77,13 +77,13 @@ Each repository appears in one primary category only; the project details record
 
 | Project | Positioning | Stars | 90-day commits | Last commit (UTC) | Maintenance score | License |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | A marketing skill collection for Claude Code, Codex and other agents covering CRO, copywriting, SEO, analytics and growth engineering. | 67,126 | 1,345 | 2026-12-17 | 98.2 | MIT |
+| [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | A marketing skill collection for Claude Code, Codex and other agents covering CRO, copywriting, SEO, analytics and growth engineering. | 67,130 | 1,345 | 2026-12-17 | 98.2 | MIT |
 | [Digital Marketing Pro](https://github.com/indranilbanerjee/digital-marketing-pro) | An open-source digital marketing operating-system skill covering strategy, SEO, AEO/GEO, paid media, content, CRM and analytics. | 1,038 | 112 | 2026-12-02 | 71.6 | AGPL-3.0 |
-| [Self-media Content Workflow](https://github.com/yanhua1010/self-media-content-workflow) | A modular, tool-agnostic social content skill covering topic selection, trend research, platform-native copy, publishing and analysis. | 787 | 29 | 2026-12-13 | 65.7 | MIT |
-| [E-commerce Visual Copywriting](https://github.com/feichanggege/ecommerce-visual-copywriting-skill) | An e-commerce visual and copy SOP skill for product images, PDP and A+ pages. | 1,806 | 13 | 2026-12-16 | 65.1 | MIT |
-| [Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills) | Agent skills for social research: outlier posts, comment mining, competitor teardowns and ad-library lookup. | 9,754 | 2 | 2026-12-11 | 61.1 | MIT |
+| [Self-media Content Workflow](https://github.com/yanhua1010/self-media-content-workflow) | A modular, tool-agnostic social content skill covering topic selection, trend research, platform-native copy, publishing and analysis. | 789 | 29 | 2026-12-13 | 65.7 | MIT |
+| [E-commerce Visual Copywriting](https://github.com/feichanggege/ecommerce-visual-copywriting-skill) | An e-commerce visual and copy SOP skill for product images, PDP and A+ pages. | 1,806 | 13 | 2026-12-16 | 65.0 | MIT |
+| [Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills) | Agent skills for social research: outlier posts, comment mining, competitor teardowns and ad-library lookup. | 9,757 | 2 | 2026-12-11 | 61.1 | MIT |
 | [Oil Tone](https://github.com/oil-oil/oil-tone) | A writing skill that keeps Chinese and English drafts and product copy in a specific author voice: truthful, clear and natural. | 300 | 8 | 2026-12-17 | 56.8 | MIT |
-| [AI Cross-Border Ecommerce Agent Toolkit](https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit) | Turns a cross-border ecommerce SOP into seven reusable agent workflows: market research, product strategy, listing copy, product images, short video, advertising optimisation and review analysis; each module has a SKILL.md, prompts, input/output templates, examples and deterministic scripts, usable alone or as a closed loop, with Shopee and Mercado Livre as first-class platforms. | 1,647 | 18 | 2026-10-18 | 54.9 | MIT |
+| [AI Cross-Border Ecommerce Agent Toolkit](https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit) | Turns a cross-border ecommerce SOP into seven reusable agent workflows: market research, product strategy, listing copy, product images, short video, advertising optimisation and review analysis; each module has a SKILL.md, prompts, input/output templates, examples and deterministic scripts, usable alone or as a closed loop, with Shopee and Mercado Livre as first-class platforms. | 1,648 | 18 | 2026-10-18 | 54.9 | MIT |
 | [Publish Precheck](https://github.com/yuwen-cool/yuwen-publish-precheck) | A pre-publish compliance skill that flags risky lines for Douyin, Xiaohongshu and WeChat Channels, cites official rules and suggests fixes. | 833 | 2 | 2026-10-08 | 40.8 | MIT |
 | [open-gtm](https://github.com/NabilEarly/open-gtm) | Nine open-source go-to-market skills for B2B, for agents that read AGENTS.md such as Claude Code, Codex, Cursor and Gemini CLI: finding companies with the problem today, proving it with a checkable fact, writing outreach, getting named when buyers ask AI, keeping pages indexed and attributing which channel drove signups. | 1 | 13 | 2026-12-08 | 39.4 | MIT |
 
@@ -91,12 +91,12 @@ Each repository appears in one primary category only; the project details record
 
 | Project | Positioning | Stars | 90-day commits | Last commit (UTC) | Maintenance score | License |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Last 30 Days](https://github.com/mvanhorn/last30days-skill) | An agent skill for market and sentiment research across Reddit, X, YouTube, TikTok and more, summarising the last 30 days of discussion. | 85,737 | 558 | 2026-12-19 | 99.5 | MIT |
-| [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | A website change-detection and alerting tool for competitor pages, prices and restocks, with built-in MCP. | 36,530 | 469 | 2026-12-18 | 96.1 | Apache-2.0 |
-| [Agent Reach](https://github.com/Panniantong/Agent-Reach) | A CLI/MCP that lets agents read and search X, Reddit, YouTube, GitHub, Bilibili, Xiaohongshu and more. | 122,016 | 165 | 2026-12-12 | 91.9 | MIT |
+| [Last 30 Days](https://github.com/mvanhorn/last30days-skill) | An agent skill for market and sentiment research across Reddit, X, YouTube, TikTok and more, summarising the last 30 days of discussion. | 85,746 | 558 | 2026-12-19 | 99.4 | MIT |
+| [changedetection.io](https://github.com/dgtlmoon/changedetection.io) | A website change-detection and alerting tool for competitor pages, prices and restocks, with built-in MCP. | 36,532 | 469 | 2026-12-18 | 96.0 | Apache-2.0 |
+| [Agent Reach](https://github.com/Panniantong/Agent-Reach) | A CLI/MCP that lets agents read and search X, Reddit, YouTube, GitHub, Bilibili, Xiaohongshu and more. | 122,030 | 165 | 2026-12-12 | 91.9 | MIT |
 | [Douyin/TikTok Download API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) | A self-hosted Douyin/TikTok data-collection and watermark-free download API with MCP and offline speech-to-text. | 21,978 | 323 | 2026-12-06 | 88.9 | Apache-2.0 |
-| [Easel](https://github.com/ZJU-REAL/Easel) | A social-media AI agent that discovers trends, creates content, publishes across platforms and learns from results. | 5,464 | 356 | 2026-12-07 | 84.8 | Apache-2.0 |
-| [XHS-Downloader](https://github.com/JoeanAmier/XHS-Downloader) | A Xiaohongshu link extractor and post collector for images, videos and batch export. | 13,690 | 26 | 2026-12-12 | 74.8 | GPL-3.0 |
+| [Easel](https://github.com/ZJU-REAL/Easel) | A social-media AI agent that discovers trends, creates content, publishes across platforms and learns from results. | 5,465 | 356 | 2026-12-07 | 84.8 | Apache-2.0 |
+| [XHS-Downloader](https://github.com/JoeanAmier/XHS-Downloader) | A Xiaohongshu link extractor and post collector for images, videos and batch export. | 13,691 | 26 | 2026-12-12 | 74.8 | GPL-3.0 |
 | [Reverse Engineer Marketing](https://github.com/dansugc/reverse-engineer-marketing) | Paste a link and reverse-engineer a company's full marketing machine: Meta/Google/LinkedIn/Apple ad libraries, organic social, SEO and AI crawlers, Reddit, founders, pixels and stack, funnel and Wayback positioning history; every claim carries E1…En evidence and unknowns are listed separately. Ships a CLI, an MCP server, a local web app and report writing through a Claude Code/Codex subscription. | 1,635 | 34 | 2026-12-11 | 68.5 | MIT |
 | [trendFinder](https://github.com/ericciarla/trendFinder) | A tool for tracking trending topics on social media and the web with AI. | 4,137 | 0 | 2025-02-17 | 28.9 | MIT |
 
@@ -104,19 +104,19 @@ Each repository appears in one primary category only; the project details record
 
 | Project | Positioning | Stars | 90-day commits | Last commit (UTC) | Maintenance score | License |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Postiz](https://github.com/gitroomhq/postiz-app) | An open-source social scheduling and publishing platform with multi-platform accounts, team collaboration and agent/MCP access. | 44,129 | 968 | 2026-12-18 | 96.9 | AGPL-3.0 |
-| [AiToEarn](https://github.com/yikart/AiToEarn) | An AI content-publishing and account-matrix tool for Douyin, Kuaishou, WeChat Channels and Xiaohongshu, with MCP. | 30,379 | 76 | 2026-12-18 | 85.0 | MIT |
+| [Postiz](https://github.com/gitroomhq/postiz-app) | An open-source social scheduling and publishing platform with multi-platform accounts, team collaboration and agent/MCP access. | 44,133 | 968 | 2026-12-18 | 96.9 | AGPL-3.0 |
+| [AiToEarn](https://github.com/yikart/AiToEarn) | An AI content-publishing and account-matrix tool for Douyin, Kuaishou, WeChat Channels and Xiaohongshu, with MCP. | 30,394 | 76 | 2026-12-18 | 85.0 | MIT |
 | [TryPost](https://github.com/trypostit/trypost) | Open-source social media scheduler built for humans and AI agents: Claude, ChatGPT, Cursor or any MCP client can create, schedule and publish posts to every network through MCP or the REST API, while teams keep a composer, calendar and pre-publish approval flow; most posts, per the README, already come from agents and scripts. | 1,705 | 135 | 2026-12-18 | 78.4 | AGPL-3.0 |
 | [Postmill](https://github.com/postmill-ai/postmill-app) | An open-source, AI-native social media management, design and scheduling platform for agencies and multi-brand teams, with a visual publishing calendar, 45+ channels, 46 built-in media tools and bring-your-own-key AI across 31 providers. | 378 | 971 | 2026-12-08 | 77.7 | AGPL-3.0 |
-| [OpenQuok](https://github.com/Ratimon/openquok-monorepo) | An agent-native Content OS for social scheduling and directory launch: draft and schedule posts with human sign-off before publish, autofill directory forms with the browser extension, and use the dashboard, CLI, MCP and public API while self-hosting. | 122 | 408 | 2026-12-12 | 73.8 | AGPL-3.0 |
-| [social-auto-upload](https://github.com/dreammis/social-auto-upload) | A tool for automatically uploading videos to Douyin, Xiaohongshu, WeChat Channels, TikTok, YouTube and Bilibili, with multi-account and scheduled publishing. | 17,621 | 21 | 2026-11-27 | 70.9 | MIT |
+| [OpenQuok](https://github.com/Ratimon/openquok-monorepo) | An agent-native Content OS for social scheduling and directory launch: draft and schedule posts with human sign-off before publish, autofill directory forms with the browser extension, and use the dashboard, CLI, MCP and public API while self-hosting. | 122 | 407 | 2026-12-12 | 73.8 | AGPL-3.0 |
+| [social-auto-upload](https://github.com/dreammis/social-auto-upload) | A tool for automatically uploading videos to Douyin, Xiaohongshu, WeChat Channels, TikTok, YouTube and Bilibili, with multi-account and scheduled publishing. | 17,622 | 21 | 2026-11-27 | 70.9 | MIT |
 | [MultiPost Extension](https://github.com/leaperone/MultiPost-Extension) | A browser extension that publishes content to multiple social platforms in one click. | 3,999 | 6 | 2026-10-24 | 53.2 | Apache-2.0 |
 
 ### SEO and generative-engine optimization
 
 | Project | Positioning | Stars | 90-day commits | Last commit (UTC) | Maintenance score | License |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | A universal SEO skill for Claude Code: 29 sub-skills and 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO and llms.txt. | 36,246 | 479 | 2026-12-16 | 95.3 | MIT |
+| [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | A universal SEO skill for Claude Code: 29 sub-skills and 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO and llms.txt. | 36,251 | 479 | 2026-12-16 | 95.3 | MIT |
 | [GEOInflow](https://github.com/yaojingang/GEOInflow) | Self-hosted web and AI-crawler analytics for GEO: track visitors, AI-search citations and content performance. | 904 | 526 | 2026-12-14 | 82.3 | MIT |
 | [NiubiGEO](https://github.com/Albert-Weasker/niubigeo) | A self-hosted GEO and AI-visibility research tool: enter a domain, compare how multiple models describe the brand, name competitors and cite sources, then retest, schedule hourly/daily/weekly monitoring and compare changes in Diff View; ships 20 real cases with the evidence behind them, under Apache-2.0. | 11,162 | 36 | 2026-11-20 | 70.9 | Apache-2.0 |
 | [Yao GEO Skills](https://github.com/yaojingang/yao-geo-skills) | 24 GEO workflow Skill packages covering strategy diagnosis, page technique, content production, knowledge assets, measurement/attribution, research/keyword mining and GEOFlow operations; six `geo-content-production` Skills were upgraded on 2026-12-16 to what the author calls the v2.0 evidence standard: title/head metadata optimization, GEO explainer/tutorial articles, brand comparison reviews, ranking articles, deep evidence-page rewrites of old articles/PR pieces and lightweight single-file AI-friendliness editing; includes deterministic Python check/render scripts, four-format delivery (MD/HTML/DOCX/PDF), JSON-LD @graph, L1/L2/L3 named-quote hallucination gates and bilingual domestic/global content adaptation. | 959 | 12 | 2026-12-16 | 62.5 | MIT |
@@ -136,23 +136,23 @@ Each repository appears in one primary category only; the project details record
 
 | Project | Positioning | Stars | 90-day commits | Last commit (UTC) | Maintenance score | License |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Twenty](https://github.com/twentyhq/twenty) · License caution | An open-source CRM positioned as a Salesforce alternative, built for AI-assisted sales pipeline management. | 62,425 | 5,403 | 2026-12-18 | 98.3 | AGPL-3.0 + commercial terms for Enterprise files + MIT packages |
+| [Twenty](https://github.com/twentyhq/twenty) · License caution | An open-source CRM positioned as a Salesforce alternative, built for AI-assisted sales pipeline management. | 62,427 | 5,404 | 2026-12-19 | 98.4 | AGPL-3.0 + commercial terms for Enterprise files + MIT packages |
 | [listmonk](https://github.com/knadh/listmonk) | A high-performance self-hosted newsletter and mailing-list manager shipped as a single binary. | 24,753 | 371 | 2026-12-18 | 93.2 | AGPL-3.0 |
 | [Mautic](https://github.com/mautic/mautic) | An open-source marketing automation platform for contacts, segments, email, landing pages, campaigns and attribution. | 11,252 | 4,885 | 2026-12-17 | 92.0 | GPL-3.0-or-later |
-| [Sellbird (formerly Harvey)](https://github.com/ethanplusai/sellbird) | Open-source outreach platform that lives inside your agent and runs on your existing Claude or ChatGPT plan: it finds companies that need what you sell and the people who decide, checks their email addresses, writes each recipient a personal cold email, sends nothing until you approve by default, and keeps handling the replies on your own machine. | 11,848 | 541 | 2026-12-11 | 90.5 | AGPL-3.0 |
-| [Libredesk](https://github.com/abhinavxd/libredesk) | An open-source, self-hosted customer support desk distributed as a single binary that unifies email, live chat and WhatsApp conversations with CSAT and agent analytics. | 5,451 | 654 | 2026-12-18 | 89.7 | AGPL-3.0 |
-| [Warmbly](https://github.com/warmbly/warmbly) | Open-source agentic cold email and warmup platform: a self-hosted B2B cold outreach service covering multi-mailbox management, AI-generated email sequences, automated warmup and reply tracking; the README bills it as the largest open-source B2B cold outreach and warmup service. | 1,265 | 2,522 | 2026-12-19 | 84.8 | Apache-2.0 |
-| [Jason AI GTM Harness](https://github.com/reply-team/jason-ai) | An open-source AI SDR by Reply.io that runs inside the AI agent you already use (Claude Code, Codex and more), finding prospects, planning outreach, writing and sending cold email and LinkedIn messages, and reading replies. | 204 | 328 | 2026-12-17 | 75.6 | MIT |
-| [BillionMail](https://github.com/Billionmail/BillionMail) | A self-hosted all-in-one mail server, newsletter and email-marketing platform. | 16,559 | 0 | 2026-06-11 | 36.8 | AGPL-3.0 |
+| [Sellbird (formerly Harvey)](https://github.com/ethanplusai/sellbird) | Open-source outreach platform that lives inside your agent and runs on your existing Claude or ChatGPT plan: it finds companies that need what you sell and the people who decide, checks their email addresses, writes each recipient a personal cold email, sends nothing until you approve by default, and keeps handling the replies on your own machine. | 11,852 | 541 | 2026-12-11 | 90.5 | AGPL-3.0 |
+| [Libredesk](https://github.com/abhinavxd/libredesk) | An open-source, self-hosted customer support desk distributed as a single binary that unifies email, live chat and WhatsApp conversations with CSAT and agent analytics. | 5,455 | 667 | 2026-12-19 | 89.9 | AGPL-3.0 |
+| [Warmbly](https://github.com/warmbly/warmbly) | Open-source agentic cold email and warmup platform: a self-hosted B2B cold outreach service covering multi-mailbox management, AI-generated email sequences, automated warmup and reply tracking; the README bills it as the largest open-source B2B cold outreach and warmup service. | 1,265 | 2,519 | 2026-12-19 | 84.8 | Apache-2.0 |
+| [Jason AI GTM Harness](https://github.com/reply-team/jason-ai) | An open-source AI SDR by Reply.io that runs inside the AI agent you already use (Claude Code, Codex and more), finding prospects, planning outreach, writing and sending cold email and LinkedIn messages, and reading replies. | 204 | 328 | 2026-12-17 | 75.5 | MIT |
+| [BillionMail](https://github.com/Billionmail/BillionMail) | A self-hosted all-in-one mail server, newsletter and email-marketing platform. | 16,559 | 0 | 2026-06-11 | 36.7 | AGPL-3.0 |
 
 ### Analytics, attribution and conversion
 
 | Project | Positioning | Stars | 90-day commits | Last commit (UTC) | Maintenance score | License |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Matomo](https://github.com/matomo-org/matomo) | The leading free/libre open digital analytics platform, positioned as a free-software alternative to Google Analytics, installed on your own server so you keep your data, privacy built-in, with e-commerce, goal and campaign tracking and more. | 22,101 | 397 | 2026-12-18 | 93.3 | GPL-3.0 |
-| [Plausible Analytics](https://github.com/plausible/analytics) | Open-source, privacy-first, cookie-free lightweight web analytics, self-hosted or as a paid cloud service. | 30,153 | 243 | 2026-12-18 | 91.6 | AGPL-3.0 |
+| [Plausible Analytics](https://github.com/plausible/analytics) | Open-source, privacy-first, cookie-free lightweight web analytics, self-hosted or as a paid cloud service. | 30,154 | 243 | 2026-12-18 | 91.6 | AGPL-3.0 |
 | [Dub Links](https://github.com/dubinc/dub.link) · License caution | An open-source short-link and conversion-attribution platform with link management, click analytics and affiliate/conversion tracking. | 25,325 | 1,326 | 2026-12-03 | 91.3 | AGPL-3.0 + commercial terms for ee directories |
-| [Umami](https://github.com/umami-software/umami) | A privacy-first web and product analytics platform for traffic, campaigns, behaviour, conversions and retention. | 40,883 | 345 | 2026-12-03 | 90.7 | MIT |
+| [Umami](https://github.com/umami-software/umami) | A privacy-first web and product analytics platform for traffic, campaigns, behaviour, conversions and retention. | 40,884 | 345 | 2026-12-03 | 90.7 | MIT |
 
 ### Commerce, PIM and storefronts
 
@@ -168,9 +168,9 @@ Each repository appears in one primary category only; the project details record
 
 | Project | Positioning | Stars | 90-day commits | Last commit (UTC) | Maintenance score | License |
 | --- | --- | --- | --- | --- | --- | --- |
-| [OpenMotion](https://github.com/nexu-io/openmotion) | An open-source workbench that turns a reference video into editable motion graphics for brand kits and agent workflows. | 20,318 | 948 | 2026-12-19 | 94.4 | Apache-2.0 |
-| [Short Video Factory](https://github.com/YILS-LIN/short-video-factory) | A desktop tool for one-click product-marketing and general short videos with AI batch editing and multi-platform formats. | 6,506 | 63 | 2026-12-18 | 78.7 | AGPL-3.0 |
-| [DSH Media Desk](https://github.com/woniuniuniu/dsh-media-desk) | A DeepSeek Harness self-media workbench plugin: an inspiration wall turns one line into titles, a spoken script, cover, illustrations and a six-panel storyboard, with chat-based edits, drag-and-drop scheduling and analytics that become writing rules; five pages cover inspiration, content, schedule, review and style, for Xiaohongshu, Douyin, Bilibili, WeChat Official Accounts plus TikTok, Instagram, YouTube and X. | 1,962 | 92 | 2026-12-14 | 75.6 | MIT |
+| [OpenMotion](https://github.com/nexu-io/openmotion) | An open-source workbench that turns a reference video into editable motion graphics for brand kits and agent workflows. | 20,319 | 948 | 2026-12-19 | 94.4 | Apache-2.0 |
+| [Short Video Factory](https://github.com/YILS-LIN/short-video-factory) | A desktop tool for one-click product-marketing and general short videos with AI batch editing and multi-platform formats. | 6,506 | 62 | 2026-12-18 | 78.6 | AGPL-3.0 |
+| [DSH Media Desk](https://github.com/woniuniuniu/dsh-media-desk) | A DeepSeek Harness self-media workbench plugin: an inspiration wall turns one line into titles, a spoken script, cover, illustrations and a six-panel storyboard, with chat-based edits, drag-and-drop scheduling and analytics that become writing rules; five pages cover inspiration, content, schedule, review and style, for Xiaohongshu, Douyin, Bilibili, WeChat Official Accounts plus TikTok, Instagram, YouTube and X. | 1,964 | 92 | 2026-12-14 | 75.6 | MIT |
 | [ALwrity](https://github.com/ALwrity/ALwrity) · License caution | An AI digital-marketing platform for content strategy, SEO, multimodal content generation and analytics. | 1,242 | 21 | 2026-11-30 | 62.4 | MIT (README badge only; no LICENSE file) |
 | [Social Media Agent](https://github.com/langchain-ai/social-media-agent) · Archived/historical | A LangChain social-media agent that sources material, curates content and schedules posts with human-in-the-loop approval. | 3,097 | 61 | 2026-12-09 | 73.6 | MIT |
 

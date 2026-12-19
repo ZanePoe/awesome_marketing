@@ -99,7 +99,7 @@ An agent skill for market and sentiment research across Reddit, X, YouTube, TikT
 
 - Category: Social data, monitoring and research; Core candidate.
 - Scope boundary: It depends on public data, sessions and API quotas, with scraping and redistribution limited by platform terms; summaries and trend calls are model output and need checking against source posts.
-- Maintenance: Commits within the last 90 days; 257 commits in 30 days, 558 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 256 commits in 30 days, 558 commits in 90 days.
 - License: [MIT](https://github.com/mvanhorn/last30days-skill/blob/f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7/LICENSE); Open license verified. Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/mvanhorn/last30days-skill/blob/f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7/README.md#L1).
 
@@ -219,7 +219,7 @@ An agent-native Content OS for social scheduling and directory launch: draft and
 
 - Category: Scheduling, publishing and distribution; Core candidate.
 - Scope boundary: Each social network keeps its own posting rules and limits, directory submissions happen on the target site manually or semi-automatically, and the browser extension, platform app keys and third-party services have separate terms; examples are not real business activity.
-- Maintenance: Commits within the last 90 days; 115 commits in 30 days, 408 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 114 commits in 30 days, 407 commits in 90 days.
 - License: [AGPL-3.0](https://github.com/Ratimon/openquok-monorepo/blob/1d0fee9b10c73a98bd3414b7f5dff35a6431d329/LICENSE); Open license verified. Repo LICENSE identified as AGPL-3.0; monorepo subcomponents, social platform APIs, the browser extension and third-party services have separate terms.
 - Feature verified: 2026-12-19; [Source 1](https://github.com/Ratimon/openquok-monorepo/blob/1d0fee9b10c73a98bd3414b7f5dff35a6431d329/README.md#L7) · [Source 2](https://github.com/Ratimon/openquok-monorepo/blob/1d0fee9b10c73a98bd3414b7f5dff35a6431d329/README.md#L31).
 
@@ -399,7 +399,7 @@ An open-source CRM positioned as a Salesforce alternative, built for AI-assisted
 
 - Category: CRM, lifecycle and email; Core candidate.
 - Scope boundary: AGPL-3.0 plus commercial terms for files marked @license Enterprise and MIT for some packages; self-hosting needs Postgres/Redis operations, and email, calendar and AI features depend on external services.
-- Maintenance: Commits within the last 90 days; 2344 commits in 30 days, 5403 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 2341 commits in 30 days, 5404 commits in 90 days.
 - License: [AGPL-3.0 + commercial terms for Enterprise files + MIT packages](https://github.com/twentyhq/twenty/blob/991f0e5c8aa7e62e7bbc4b7e99f9c80493333e4b/LICENSE); Composite/conditional license. Licensed under AGPL-3.0, with commercial terms for files marked @license Enterprise and MIT for some packages; self-hosting and third-party services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/twentyhq/twenty/blob/991f0e5c8aa7e62e7bbc4b7e99f9c80493333e4b/README.md#L7).
 
@@ -419,7 +419,7 @@ An open-source marketing automation platform for contacts, segments, email, land
 
 - Category: CRM, lifecycle and email; Core candidate.
 - Scope boundary: Self-hosting needs a LAMP stack, database and cron, with upgrade and plugin compatibility work; email compliance and CRM data governance stay with the deployer.
-- Maintenance: Commits within the last 90 days; 1479 commits in 30 days, 4885 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 1474 commits in 30 days, 4885 commits in 90 days.
 - License: [GPL-3.0-or-later](https://github.com/mautic/mautic/blob/6f990688d4fc852f8994666ea3ecf76c4cc6bf07/LICENSE.txt); Open license verified. LICENSE is GPL-3.0-or-later; plugins, themes and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/mautic/mautic/blob/6f990688d4fc852f8994666ea3ecf76c4cc6bf07/README.md#L4).
 
@@ -439,7 +439,7 @@ An open-source, self-hosted customer support desk distributed as a single binary
 
 - Category: CRM, lifecycle and email; Core candidate.
 - Scope boundary: Self-hosting needs your own server, database and channel credentials such as SMTP/IMAP and WhatsApp; WhatsApp/email providers and SSO/OIDC vendors have separate terms, and sample data is not real business activity.
-- Maintenance: Commits within the last 90 days; 159 commits in 30 days, 654 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 172 commits in 30 days, 667 commits in 90 days.
 - License: [AGPL-3.0](https://github.com/abhinavxd/libredesk/blob/38cd3bc962cb2169b44e6d6cf9fff43296e3f1ab/LICENSE); Open license verified. Repo LICENSE identified as AGPL-3.0; serving it as a networked service carries AGPL source-disclosure duties, and third-party channels and SSO services have separate terms.
 - Feature verified: 2026-12-19; [Source 1](https://github.com/abhinavxd/libredesk/blob/38cd3bc962cb2169b44e6d6cf9fff43296e3f1ab/README.md#L17) · [Source 2](https://github.com/abhinavxd/libredesk/blob/38cd3bc962cb2169b44e6d6cf9fff43296e3f1ab/README.md#L45).
 
@@ -449,7 +449,7 @@ Open-source agentic cold email and warmup platform: a self-hosted B2B cold outre
 
 - Category: CRM, lifecycle and email; Core candidate.
 - Scope boundary: Automated sending and warmup must respect Gmail/Outlook-style anti-spam and rate policies, and aggressive warmup can get a domain throttled; self-hosting means running your own database and queue workers; you own sending-domain reputation, SPF/DKIM/DMARC and recipient opt-out duties. “Largest open source” is the author's claim and features are not independently tested here.
-- Maintenance: Commits within the last 90 days; 377 commits in 30 days, 2522 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 377 commits in 30 days, 2519 commits in 90 days.
 - License: [Apache-2.0](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/LICENSE); Open license verified. Repo LICENSE is Apache-2.0; mailbox provider APIs and third-party model services keep their own terms.
 - Feature verified: 2026-12-12; [Source 1](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L8) · [Source 2](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L36) · [Source 3](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L49).
 
@@ -459,7 +459,7 @@ An open-source AI SDR by Reply.io that runs inside the AI agent you already use 
 
 - Category: CRM, lifecycle and email; Core candidate.
 - Scope boundary: It relies on your existing AI-agent subscription plus an email/LinkedIn provider and bills no separate model API or seats; outbound email is bound by platform terms and anti-spam (SPF/DKIM/DMARC), and lead and copy quality need human review rather than a proven outcome.
-- Maintenance: Commits within the last 90 days; 30 commits in 30 days, 328 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 28 commits in 30 days, 328 commits in 90 days.
 - License: [MIT](https://github.com/reply-team/jason-ai/blob/242d380ff3a6062b066176dd7bfeea20c3236a95/LICENSE); Open license verified. Repo LICENSE identified as MIT; email/LinkedIn provider APIs, model services, third-party data and trademarks have separate terms.
 - Feature verified: 2026-12-19; [Source 1](https://github.com/reply-team/jason-ai/blob/242d380ff3a6062b066176dd7bfeea20c3236a95/README.md#L23) · [Source 2](https://github.com/reply-team/jason-ai/blob/242d380ff3a6062b066176dd7bfeea20c3236a95/README.md#L25).
 
@@ -519,7 +519,7 @@ An open-source e-commerce plugin for WordPress covering products, orders, paymen
 
 - Category: Commerce, PIM and storefronts; Core candidate.
 - Scope boundary: It depends on WordPress hosting and the plugin/theme ecosystem, whose quality and licenses vary; payments, tax and PCI compliance stay with the site owner.
-- Maintenance: Commits within the last 90 days; 688 commits in 30 days, 1921 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 687 commits in 30 days, 1921 commits in 90 days.
 - License: [GPL-2.0](https://github.com/woocommerce/woocommerce/blob/509fbf87d4af05fbfdb734c388b3df9616e4b4b0/LICENSE); Open license verified. Repo LICENSE identified as GPL-2.0; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/woocommerce/woocommerce/blob/509fbf87d4af05fbfdb734c388b3df9616e4b4b0/README.md#L1).
 
@@ -569,7 +569,7 @@ An open-source workbench that turns a reference video into editable motion graph
 
 - Category: Content production and marketing automation; Adjacent infrastructure.
 - Scope boundary: It needs Node 22.18+ and a local rendering environment; templates, fonts, music and brand assets are licensed separately, and output quality needs human review.
-- Maintenance: Commits within the last 90 days; 389 commits in 30 days, 948 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 374 commits in 30 days, 948 commits in 90 days.
 - License: [Apache-2.0](https://github.com/nexu-io/openmotion/blob/0333fdb5a8189107ff57de5d1abddf0cf82c5770/LICENSE); Open license verified. Repo LICENSE identified as Apache-2.0; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/nexu-io/openmotion/blob/0333fdb5a8189107ff57de5d1abddf0cf82c5770/README.md#L40).
 
@@ -579,7 +579,7 @@ A desktop tool for one-click product-marketing and general short videos with AI 
 
 - Category: Content production and marketing automation; Core candidate.
 - Scope boundary: It depends on local compute/models and licensed assets; batch output quality, platform rules and music rights still need human review.
-- Maintenance: Commits within the last 90 days; 29 commits in 30 days, 63 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 29 commits in 30 days, 62 commits in 90 days.
 - License: [AGPL-3.0](https://github.com/YILS-LIN/short-video-factory/blob/e9a2afcae46220f4c088607c48b56030de773e17/LICENSE); Open license verified. Repo LICENSE identified as AGPL-3.0; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/YILS-LIN/short-video-factory/blob/e9a2afcae46220f4c088607c48b56030de773e17/README.md#L24).
 
