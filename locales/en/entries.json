@@ -453,5 +453,12 @@
     "boundary": "Local audit results depend on crawl depth, logs, and search-engine data. AEO and GEO scores do not prove actual AI citations. Not run.",
     "license_label": "MIT",
     "license_note": "The repository LICENSE is MIT."
+  },
+  "tokportal/tokportal-mcp": {
+    "name": "TokPortal",
+    "description": "Official TokPortal MCP server. Schedule posts and track results on TikTok and Instagram accounts operated by human managers.",
+    "boundary": "Connect with OAuth or a workspace API key. Request a country-specific quote before ordering a paid managed account. Check account permissions, content rights, privacy and platform rules before publishing.",
+    "license_label": "MIT",
+    "license_note": "The MIT license covers the MCP code in the repository. Hosted services have separate terms."
   }
 }
