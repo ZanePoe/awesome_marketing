@@ -2456,5 +2456,113 @@
       "source": "https://github.com/NabilEarly/open-gtm/blob/164f8bce08096451bed108bfeaada93c5f1b0a34/LICENSE",
       "note": "仓库 LICENSE 识别为 MIT；调用的代理、模型服务、外发渠道与第三方数据条款另计。"
     }
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "name": "Agentic Awesome Skills",
+    "category": "skills",
+    "scope": "adjacent",
+    "description": "可安装技能库，含 3,967+ 技能；包含 Marketing、SEO 与 Growth 技能包（17 个）。仓库 README 声明原代码 MIT、原写作 CC BY 4.0、第三方技能受各自条款约束。未实际安装或运行该库中的技能。",
+    "boundary": "通用技能库而非营销专用产品；原代码 MIT、原写作 CC BY 4.0、第三方技能受各自条款约束。安装或运行前需按具体技能、平台与 Agent 运行时规则复核；本条目未安装、未运行。",
+    "baseline": false,
+    "reviewed_at": "2026-12-26",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 9,
+        "url": "https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/README.md#L9",
+        "note": "官方 README 的可安装技能库定位与 3,967+ 技能数量"
+      },
+      {
+        "path": "README.md",
+        "line": 59,
+        "url": "https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/README.md#L59",
+        "note": "官方 README 的许可证说明：原代码 MIT、原写作 CC BY 4.0、第三方条款"
+      },
+      {
+        "path": "README.md",
+        "line": 243,
+        "url": "https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/README.md#L243",
+        "note": "官方 README 的 Marketing、SEO 与 Growth 技能包条目（17 个）"
+      }
+    ],
+    "evidence_commit": "52ba43324506791ece6c93a3dbe6d335635eecb6",
+    "license_review": {
+      "status": "custom",
+      "label": "MIT (code); CC BY 4.0 (original writing); third-party terms",
+      "source": "https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/LICENSE",
+      "note": "仓库 LICENSE 为 MIT；README 另说明原写作 CC BY 4.0 与第三方技能各自条款，组合许可需按具体技能复核。"
+    }
+  },
+  {
+    "repo": "kulwantnagi/emailkit",
+    "name": "EmailKit",
+    "category": "crm_email",
+    "scope": "adjacent",
+    "description": "自托管邮件营销自动化：Cloudflare Workers + Next.js + Prisma，支持 Amazon SES、Resend、Brevo，含多租户与分析；README 声明发信前 DMARC、域名、退订与双因素检查。未实际部署或发送邮件。",
+    "boundary": "需 Cloudflare Workers、Next.js、Prisma 与第三方邮件服务（SES/Resend/Brevo）；发信受 SPF、DKIM、DMARC、退订、同意与平台条款约束。未部署、未发送邮件。",
+    "baseline": false,
+    "reviewed_at": "2026-12-26",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 5,
+        "url": "https://github.com/kulwantnagi/emailkit/blob/ab47666fea1408d3cc7381b675cd4dcea7ea078f/README.md#L5",
+        "note": "官方 README 的自托管邮件营销自动化定位与 Cloudflare Workers + Next.js + Prisma 架构"
+      },
+      {
+        "path": "README.md",
+        "line": 17,
+        "url": "https://github.com/kulwantnagi/emailkit/blob/ab47666fea1408d3cc7381b675cd4dcea7ea078f/README.md#L17",
+        "note": "官方 README 的发信前检查：DMARC、域名、退订与双因素"
+      }
+    ],
+    "evidence_commit": "ab47666fea1408d3cc7381b675cd4dcea7ea078f",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/kulwantnagi/emailkit/blob/ab47666fea1408d3cc7381b675cd4dcea7ea078f/LICENSE",
+      "note": "仓库 LICENSE 为 MIT；第三方邮件服务与 Cloudflare/Next.js/Prisma 依赖另计。"
+    }
+  },
+  {
+    "repo": "sajaddp/sonjoo-seo-audit",
+    "name": "Sonjoo SEO Audit",
+    "category": "seo_geo",
+    "scope": "adjacent",
+    "description": "Rust 本地 SEO 爬虫与日志分析工具，含 CLI、HTTP API 与 MCP server；README 声明无需账号与爬虫封禁，并包含 AEO/GEO/E-E-A-T 检查。本地审计不等于实际 AI 引用，须人工复核。",
+    "boundary": "本地审计结果受爬取深度、日志与搜索引擎数据限制；AEO/GEO 分数不等于实际 AI 引用。未运行该工具。",
+    "baseline": false,
+    "reviewed_at": "2026-12-26",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 9,
+        "url": "https://github.com/sajaddp/sonjoo-seo-audit/blob/758bc0fcee06036f88bee02e8724e458ac1d96e8/README.md#L9",
+        "note": "官方 README 的开源 SEO 爬虫与日志分析定位"
+      },
+      {
+        "path": "README.md",
+        "line": 46,
+        "url": "https://github.com/sajaddp/sonjoo-seo-audit/blob/758bc0fcee06036f88bee02e8724e458ac1d96e8/README.md#L46",
+        "note": "官方 README 的 AEO/GEO/E-E-A-T 检查与本地 CLI、API、MCP server"
+      },
+      {
+        "path": "README.md",
+        "line": 195,
+        "url": "https://github.com/sajaddp/sonjoo-seo-audit/blob/758bc0fcee06036f88bee02e8724e458ac1d96e8/README.md#L195",
+        "note": "官方 README 明确说明该工具不衡量实际 AI 引用"
+      }
+    ],
+    "evidence_commit": "758bc0fcee06036f88bee02e8724e458ac1d96e8",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/sajaddp/sonjoo-seo-audit/blob/758bc0fcee06036f88bee02e8724e458ac1d96e8/LICENSE",
+      "note": "仓库 LICENSE 为 MIT。"
+    }
   }
 ]

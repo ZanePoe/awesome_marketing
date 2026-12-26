@@ -432,5 +432,26 @@
     "boundary": "The skills supply processes and prompts, not live ad accounts, outbound compliance or legal review; it is an early-stage project (few stars, iterating), so trial it against your own profile and human-review outbound, rather than treating it as a proven outcome.",
     "license_label": "MIT",
     "license_note": "Repo LICENSE identified as MIT; the agents, model services, outbound channels and third-party data it calls have separate terms."
+  },
+  "sickn33/agentic-awesome-skills": {
+    "name": "Agentic Awesome Skills",
+    "description": "Installable skill library with 3,967+ skills, including a 17-skill Marketing, SEO, and Growth pack. Original code is MIT, original writing is CC BY 4.0, and third-party skills remain under their own terms. Not installed or run.",
+    "boundary": "A general skill library rather than a marketing-only product. Original code is MIT, original writing is CC BY 4.0, and third-party skills remain under their own terms. Review each skill, platform, and agent runtime before installation or use.",
+    "license_label": "MIT (code); CC BY 4.0 (original writing); third-party terms",
+    "license_note": "The repository LICENSE is MIT. The README also states CC BY 4.0 for original writing and separate third-party terms, so check the specific skill before use."
+  },
+  "kulwantnagi/emailkit": {
+    "name": "EmailKit",
+    "description": "Self-hosted email marketing automation on Cloudflare Workers, Next.js, and Prisma, supporting Amazon SES, Resend, and Brevo, with multi-tenancy and analytics. The README states pre-send DMARC, domain, unsubscribe, and double opt-in checks. Not deployed or used to send email.",
+    "boundary": "Requires Cloudflare Workers, Next.js, Prisma, and a third-party email provider. Sending is subject to SPF, DKIM, DMARC, unsubscribe, consent, and platform terms. Not deployed or used to send email.",
+    "license_label": "MIT",
+    "license_note": "The repository LICENSE is MIT. Third-party email providers and Cloudflare, Next.js, and Prisma dependencies have separate terms."
+  },
+  "sajaddp/sonjoo-seo-audit": {
+    "name": "Sonjoo SEO Audit",
+    "description": "Rust-based local SEO crawler and log analyzer with a CLI, HTTP API, and MCP server. The README states no account or crawler ban and includes AEO, GEO, and E-E-A-T checks. Local audit results do not prove actual AI citations and require human review.",
+    "boundary": "Local audit results depend on crawl depth, logs, and search-engine data. AEO and GEO scores do not prove actual AI citations. Not run.",
+    "license_label": "MIT",
+    "license_note": "The repository LICENSE is MIT."
   }
 }
