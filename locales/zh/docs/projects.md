@@ -9,7 +9,7 @@
 
 - 分类：营销 Skills 与 agent 工作流；相邻基础设施。
 - 范围边界：通用技能库而非营销专用产品；原代码 MIT、原写作 CC BY 4.0、第三方技能受各自条款约束。安装或运行前需按具体技能、平台与 Agent 运行时规则复核；本条目未安装、未运行。
-- 维护状态：近 90 天有提交；30 天 396 次提交，90 天 1089 次提交。
+- 维护状态：近 90 天有提交；30 天 396 次提交，90 天 1081 次提交。
 - 许可：[MIT (code); CC BY 4.0 (original writing); third-party terms](https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/LICENSE)；复合/条件许可。仓库 LICENSE 为 MIT；README 另说明原写作 CC BY 4.0 与第三方技能各自条款，组合许可需按具体技能复核。
 - 功能核验：2026-12-26；[来源 1](https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/README.md#L9) · [来源 2](https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/README.md#L59) · [来源 3](https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/README.md#L243)。
 
@@ -19,7 +19,7 @@ Claude Code、Codex 等 agent 的营销技能集合，覆盖 CRO、文案、SEO�
 
 - 分类：营销 Skills 与 agent 工作流；核心候选。
 - 范围边界：技能提供流程与模板，不替代投放预算、品牌策略与法务审查；示例指标与效果为作者自述，未独立复测。需宿主 agent 支持 Skills。
-- 维护状态：近 90 天有提交；30 天 193 次提交，90 天 1341 次提交。
+- 维护状态：近 90 天有提交；30 天 192 次提交，90 天 1341 次提交。
 - 许可：[MIT](https://github.com/coreyhaines31/marketingskills/blob/b985a4d730746020a35e0cc5b40b41ce09b296d4/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 MIT；第三方依赖、素材、数据源与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/coreyhaines31/marketingskills/blob/b985a4d730746020a35e0cc5b40b41ce09b296d4/README.md#L1)。
 
@@ -279,7 +279,7 @@ Agent 原生的社媒调度与目录发布 Content OS：写排社媒帖、发布
 
 - 分类：SEO 与生成式引擎优化；核心候选。
 - 范围边界：Apache-2.0 只覆盖代码；模型与搜索 API、托管成本另计，需自备 OpenRouter 或兼容端点密钥；self-host 不等于零数据暴露，查询仍会发给模型服务商。工具观察的是 Provider API 响应，不含 ChatGPT 等消费端聊天界面；离线与联网结果需分开解读，也不含传统搜索引擎排名。v0.3 没有独立竞品仪表盘，定时监控需运行 worker；短时间重复测试不构成长期增长。官方付费服务（人工 AI 测试、GEO 优化与内容发布）与开源版分开，UI 内视频顾问链接到外部服务。
-- 维护状态：近 90 天有提交；30 天 13 次提交，90 天 43 次提交。
+- 维护状态：近 90 天有提交；30 天 15 次提交，90 天 45 次提交。
 - 许可：[Apache-2.0](https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/LICENSE)；开放许可证已核验。仓库 LICENSE 为 Apache-2.0；模型/搜索 API、托管与基础设施成本另计；assets/brand 为 NiubiGEO 品牌资产、assets/providers 为第三方平台标识（可能受商标约束），另有 LICENSE；官方付费服务不在开源许可内。
 - 功能核验：2026-12-08；[来源 1](https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L23) · [来源 2](https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L29) · [来源 3](https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L31) · [来源 4](https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L65) · [来源 5](https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L72) · [来源 6](https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L134) · [来源 7](https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L202) · [来源 8](https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L208) · [来源 9](https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L331) · [来源 10](https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L361)。
 
@@ -419,7 +419,7 @@ Next.js 的 SEO 管理插件：meta、Open Graph、JSON-LD、canonical 与 sitem
 
 - 分类：CRM、生命周期与邮件；核心候选。
 - 范围边界：AGPL-3.0 + 标记 @license Enterprise 的文件为商业许可 + 部分包 MIT；自托管需 Postgres/Redis 等运维；邮件、日历与 AI 功能依赖外部服务。
-- 维护状态：近 90 天有提交；30 天 2141 次提交，90 天 5455 次提交。
+- 维护状态：近 90 天有提交；30 天 2139 次提交，90 天 5456 次提交。
 - 许可：[AGPL-3.0 + 企业文件商业许可 + 部分 MIT](https://github.com/twentyhq/twenty/blob/991f0e5c8aa7e62e7bbc4b7e99f9c80493333e4b/LICENSE)；复合/条件许可。许可为 AGPL-3.0，标记 @license Enterprise 的文件与部分包分别采用商业许可和 MIT；自托管与第三方服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/twentyhq/twenty/blob/991f0e5c8aa7e62e7bbc4b7e99f9c80493333e4b/README.md#L7)。
 
@@ -439,7 +439,7 @@ Next.js 的 SEO 管理插件：meta、Open Graph、JSON-LD、canonical 与 sitem
 
 - 分类：CRM、生命周期与邮件；核心候选。
 - 范围边界：自托管需 LAMP/数据库与 cron，升级与插件兼容需维护；邮件发送合规与 CRM 数据治理由部署方负责。
-- 维护状态：近 90 天有提交；30 天 1251 次提交，90 天 4846 次提交。
+- 维护状态：近 90 天有提交；30 天 1240 次提交，90 天 4846 次提交。
 - 许可：[GPL-3.0-or-later](https://github.com/mautic/mautic/blob/6f990688d4fc852f8994666ea3ecf76c4cc6bf07/LICENSE.txt)；开放许可证已核验。LICENSE 为 GPL-3.0-or-later 正文；插件、主题与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/mautic/mautic/blob/6f990688d4fc852f8994666ea3ecf76c4cc6bf07/README.md#L4)。
 
@@ -469,7 +469,7 @@ Next.js 的 SEO 管理插件：meta、Open Graph、JSON-LD、canonical 与 sitem
 
 - 分类：CRM、生命周期与邮件；核心候选。
 - 范围边界：自动发送与预热行为受 Gmail/Outlook 等服务商反垃圾与频控政策约束，激进预热易导致域名被限流；自托管需自建数据库与队列 worker；发送域声誉、SPF/DKIM/DMARC 与收件人退订义务由运营者承担；“最大开源”为作者宣称，功能完整度未经本文实测。
-- 维护状态：近 90 天有提交；30 天 646 次提交，90 天 2654 次提交。
+- 维护状态：近 90 天有提交；30 天 646 次提交，90 天 2652 次提交。
 - 许可：[Apache-2.0](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/LICENSE)；开放许可证已核验。仓库 LICENSE 为 Apache-2.0；邮箱服务商 API 与第三方模型服务条款另计。
 - 功能核验：2026-12-12；[来源 1](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L8) · [来源 2](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L36) · [来源 3](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L49)。
 
@@ -519,7 +519,7 @@ Reply.io 出品的开源 AI SDR，运行在你已用的 AI 代理（Claude Code�
 
 - 分类：分析、归因与转化；核心候选。
 - 范围边界：自托管需服务器与数据库运维；插件生态、GeoIP 数据库与 Matomo Cloud 各自条款另计，云版与自托管功能有差异，指标口径需自行核验，非营销效果背书。
-- 维护状态：近 90 天有提交；30 天 148 次提交，90 天 392 次提交。
+- 维护状态：近 90 天有提交；30 天 147 次提交，90 天 392 次提交。
 - 许可：[GPL-3.0](https://github.com/matomo-org/matomo/blob/8138ece8ab003ce5bbc618fdf371ae9405bfd38f/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 GPL-3.0；插件、GeoIP 数据、第三方库与 Matomo Cloud 服务条款另计。
 - 功能核验：2026-12-19；[来源 1](https://github.com/matomo-org/matomo/blob/8138ece8ab003ce5bbc618fdf371ae9405bfd38f/README.md#L14) · [来源 2](https://github.com/matomo-org/matomo/blob/8138ece8ab003ce5bbc618fdf371ae9405bfd38f/README.md#L20)。
 
@@ -549,7 +549,7 @@ WordPress 上的开源电商插件，支持商品、订单、支付、配送与�
 
 - 分类：电商、PIM 与店面；核心候选。
 - 范围边界：依赖 WordPress 主机与插件/主题生态，扩展质量与许可参差；支付、税务与 PCI 合规由站点方负责。
-- 维护状态：近 90 天有提交；30 天 570 次提交，90 天 1887 次提交。
+- 维护状态：近 90 天有提交；30 天 569 次提交，90 天 1887 次提交。
 - 许可：[GPL-2.0](https://github.com/woocommerce/woocommerce/blob/509fbf87d4af05fbfdb734c388b3df9616e4b4b0/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 GPL-2.0；第三方依赖、素材、数据源与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/woocommerce/woocommerce/blob/509fbf87d4af05fbfdb734c388b3df9616e4b4b0/README.md#L1)。
 
@@ -599,7 +599,7 @@ Laravel 跨境电商平台，含多语言/多币种、插件与 AI agent/MCP 集
 
 - 分类：内容生产与营销自动化；相邻基础设施。
 - 范围边界：需 Node 22.18+ 与本地渲染环境；模板、字体、音乐与品牌素材授权另计，成片质量需人工复核。
-- 维护状态：近 90 天有提交；30 天 124 次提交，90 天 950 次提交。
+- 维护状态：近 90 天有提交；30 天 123 次提交，90 天 950 次提交。
 - 许可：[Apache-2.0](https://github.com/nexu-io/openmotion/blob/0333fdb5a8189107ff57de5d1abddf0cf82c5770/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 Apache-2.0；第三方依赖、素材、数据源与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/nexu-io/openmotion/blob/0333fdb5a8189107ff57de5d1abddf0cf82c5770/README.md#L40)。
 
@@ -619,7 +619,7 @@ DeepSeek Harness 自媒体工作台插件：灵感墙 → 一句话生成标题�
 
 - 分类：内容生产与营销自动化；核心候选。
 - 范围边界：社区插件，非 DeepSeek 官方；要求 DeepSeek Harness 0.2.x（0.2.1-rc.5+，已在 0.2.2-rc.1 桌面版与网页版测试）。文字生成走你已配置的模型；封面、配图与分镜需自备 OpenAI 兼容或阿里云百炼生图 Key、或 DSH 订阅生图工具，否则只出纯文字封面。导入自己的账号走第三方 Monid，按次计费（小红书约 0.02 美元/账号，其他平台不到 1 美分），只读公开内容，小红书与抖音读不到播放量；公众号、视频号、YouTube 暂不支持导入。不能直接发布，需自行复制或导出文件夹；数据只存本机 ~/.dsh/media-desk/。示例数据与成稿质量为作者演示，未独立验证；平台条款、模型费用与生成内容合规需自行核对。
-- 维护状态：近 90 天有提交；30 天 34 次提交，90 天 92 次提交。
+- 维护状态：近 90 天有提交；30 天 33 次提交，90 天 92 次提交。
 - 许可：[MIT](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/LICENSE)；开放许可证已核验。仓库 LICENSE 为 MIT（Copyright 2026 woniuniuniu / 蜗牛的科技笔记）；DeepSeek Harness 名称与标识归其所有者，Monid、生图模型 API、平台内容与示例素材各自条款。
 - 功能核验：2026-12-08；[来源 1](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L10) · [来源 2](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L49) · [来源 3](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L53) · [来源 4](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L169) · [来源 5](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L207) · [来源 6](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L213) · [来源 7](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L259) · [来源 8](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L267)。
 

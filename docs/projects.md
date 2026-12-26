@@ -9,7 +9,7 @@ Installable skill library with 3,967+ skills, including a 17-skill Marketing, SE
 
 - Category: Marketing Skills and agent workflows; Adjacent infrastructure.
 - Scope boundary: A general skill library rather than a marketing-only product. Original code is MIT, original writing is CC BY 4.0, and third-party skills remain under their own terms. Review each skill, platform, and agent runtime before installation or use.
-- Maintenance: Commits within the last 90 days; 396 commits in 30 days, 1089 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 396 commits in 30 days, 1081 commits in 90 days.
 - License: [MIT (code); CC BY 4.0 (original writing); third-party terms](https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/LICENSE); Composite/conditional license. The repository LICENSE is MIT. The README also states CC BY 4.0 for original writing and separate third-party terms, so check the specific skill before use.
 - Feature verified: 2026-12-26; [Source 1](https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/README.md#L9) · [Source 2](https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/README.md#L59) · [Source 3](https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/README.md#L243).
 
@@ -19,7 +19,7 @@ A marketing skill collection for Claude Code, Codex and other agents covering CR
 
 - Category: Marketing Skills and agent workflows; Core candidate.
 - Scope boundary: The skills supply processes and templates, not ad budget, brand strategy or legal review; example metrics and outcomes are author claims and were not independently retested. A host agent with Skills support is required.
-- Maintenance: Commits within the last 90 days; 193 commits in 30 days, 1341 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 192 commits in 30 days, 1341 commits in 90 days.
 - License: [MIT](https://github.com/coreyhaines31/marketingskills/blob/b985a4d730746020a35e0cc5b40b41ce09b296d4/LICENSE); Open license verified. Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/coreyhaines31/marketingskills/blob/b985a4d730746020a35e0cc5b40b41ce09b296d4/README.md#L1).
 
@@ -279,7 +279,7 @@ A self-hosted GEO and AI-visibility research tool: enter a domain, compare how m
 
 - Category: SEO and generative-engine optimization; Core candidate.
 - Scope boundary: Apache-2.0 covers the code only; model and search APIs plus hosting cost extra and need your own OpenRouter or compatible endpoint key; self-hosting does not mean zero data exposure because queries still go to model providers. It observes Provider API responses, not consumer chat interfaces such as ChatGPT; offline and web-enabled results must be read separately and traditional search-engine ranking is not included. v0.3 has no separate competitor dashboard, scheduled monitoring needs a running worker, and a few repeated tests do not establish long-term growth. Optional official paid services (human AI testing, GEO optimisation and content publishing) are separate from the open-source edition, and the in-UI video advisor links to an external service.
-- Maintenance: Commits within the last 90 days; 13 commits in 30 days, 43 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 15 commits in 30 days, 45 commits in 90 days.
 - License: [Apache-2.0](https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/LICENSE); Open license verified. Repo LICENSE is Apache-2.0; model/search APIs, hosting and infrastructure cost extra; assets/brand are NiubiGEO brand assets and assets/providers are third-party platform marks, which may be trademark-constrained and carry their own LICENSE; official paid services are outside the open-source grant.
 - Feature verified: 2026-12-08; [Source 1](https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L23) · [Source 2](https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L29) · [Source 3](https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L31) · [Source 4](https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L65) · [Source 5](https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L72) · [Source 6](https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L134) · [Source 7](https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L202) · [Source 8](https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L208) · [Source 9](https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L331) · [Source 10](https://github.com/Albert-Weasker/niubigeo/blob/d1beb8bb2c5827e96640968c1b984f439995133c/README.md#L361).
 
@@ -419,7 +419,7 @@ An open-source CRM positioned as a Salesforce alternative, built for AI-assisted
 
 - Category: CRM, lifecycle and email; Core candidate.
 - Scope boundary: AGPL-3.0 plus commercial terms for files marked @license Enterprise and MIT for some packages; self-hosting needs Postgres/Redis operations, and email, calendar and AI features depend on external services.
-- Maintenance: Commits within the last 90 days; 2141 commits in 30 days, 5455 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 2139 commits in 30 days, 5456 commits in 90 days.
 - License: [AGPL-3.0 + commercial terms for Enterprise files + MIT packages](https://github.com/twentyhq/twenty/blob/991f0e5c8aa7e62e7bbc4b7e99f9c80493333e4b/LICENSE); Composite/conditional license. Licensed under AGPL-3.0, with commercial terms for files marked @license Enterprise and MIT for some packages; self-hosting and third-party services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/twentyhq/twenty/blob/991f0e5c8aa7e62e7bbc4b7e99f9c80493333e4b/README.md#L7).
 
@@ -439,7 +439,7 @@ An open-source marketing automation platform for contacts, segments, email, land
 
 - Category: CRM, lifecycle and email; Core candidate.
 - Scope boundary: Self-hosting needs a LAMP stack, database and cron, with upgrade and plugin compatibility work; email compliance and CRM data governance stay with the deployer.
-- Maintenance: Commits within the last 90 days; 1251 commits in 30 days, 4846 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 1240 commits in 30 days, 4846 commits in 90 days.
 - License: [GPL-3.0-or-later](https://github.com/mautic/mautic/blob/6f990688d4fc852f8994666ea3ecf76c4cc6bf07/LICENSE.txt); Open license verified. LICENSE is GPL-3.0-or-later; plugins, themes and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/mautic/mautic/blob/6f990688d4fc852f8994666ea3ecf76c4cc6bf07/README.md#L4).
 
@@ -469,7 +469,7 @@ Open-source agentic cold email and warmup platform: a self-hosted B2B cold outre
 
 - Category: CRM, lifecycle and email; Core candidate.
 - Scope boundary: Automated sending and warmup must respect Gmail/Outlook-style anti-spam and rate policies, and aggressive warmup can get a domain throttled; self-hosting means running your own database and queue workers; you own sending-domain reputation, SPF/DKIM/DMARC and recipient opt-out duties. “Largest open source” is the author's claim and features are not independently tested here.
-- Maintenance: Commits within the last 90 days; 646 commits in 30 days, 2654 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 646 commits in 30 days, 2652 commits in 90 days.
 - License: [Apache-2.0](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/LICENSE); Open license verified. Repo LICENSE is Apache-2.0; mailbox provider APIs and third-party model services keep their own terms.
 - Feature verified: 2026-12-12; [Source 1](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L8) · [Source 2](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L36) · [Source 3](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L49).
 
@@ -519,7 +519,7 @@ The leading free/libre open digital analytics platform, positioned as a free-sof
 
 - Category: Analytics, attribution and conversion; Core candidate.
 - Scope boundary: Self-hosting needs server and database operations; the plugin ecosystem, GeoIP database and Matomo Cloud have separate terms, cloud and self-hosted features differ, and metric definitions need your own validation rather than a marketing-effect endorsement.
-- Maintenance: Commits within the last 90 days; 148 commits in 30 days, 392 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 147 commits in 30 days, 392 commits in 90 days.
 - License: [GPL-3.0](https://github.com/matomo-org/matomo/blob/8138ece8ab003ce5bbc618fdf371ae9405bfd38f/LICENSE); Open license verified. Repo LICENSE identified as GPL-3.0; plugins, the GeoIP database, third-party libraries and Matomo Cloud services have separate terms.
 - Feature verified: 2026-12-19; [Source 1](https://github.com/matomo-org/matomo/blob/8138ece8ab003ce5bbc618fdf371ae9405bfd38f/README.md#L14) · [Source 2](https://github.com/matomo-org/matomo/blob/8138ece8ab003ce5bbc618fdf371ae9405bfd38f/README.md#L20).
 
@@ -549,7 +549,7 @@ An open-source e-commerce plugin for WordPress covering products, orders, paymen
 
 - Category: Commerce, PIM and storefronts; Core candidate.
 - Scope boundary: It depends on WordPress hosting and the plugin/theme ecosystem, whose quality and licenses vary; payments, tax and PCI compliance stay with the site owner.
-- Maintenance: Commits within the last 90 days; 570 commits in 30 days, 1887 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 569 commits in 30 days, 1887 commits in 90 days.
 - License: [GPL-2.0](https://github.com/woocommerce/woocommerce/blob/509fbf87d4af05fbfdb734c388b3df9616e4b4b0/LICENSE); Open license verified. Repo LICENSE identified as GPL-2.0; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/woocommerce/woocommerce/blob/509fbf87d4af05fbfdb734c388b3df9616e4b4b0/README.md#L1).
 
@@ -599,7 +599,7 @@ An open-source workbench that turns a reference video into editable motion graph
 
 - Category: Content production and marketing automation; Adjacent infrastructure.
 - Scope boundary: It needs Node 22.18+ and a local rendering environment; templates, fonts, music and brand assets are licensed separately, and output quality needs human review.
-- Maintenance: Commits within the last 90 days; 124 commits in 30 days, 950 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 123 commits in 30 days, 950 commits in 90 days.
 - License: [Apache-2.0](https://github.com/nexu-io/openmotion/blob/0333fdb5a8189107ff57de5d1abddf0cf82c5770/LICENSE); Open license verified. Repo LICENSE identified as Apache-2.0; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/nexu-io/openmotion/blob/0333fdb5a8189107ff57de5d1abddf0cf82c5770/README.md#L40).
 
@@ -619,7 +619,7 @@ A DeepSeek Harness self-media workbench plugin: an inspiration wall turns one li
 
 - Category: Content production and marketing automation; Core candidate.
 - Scope boundary: A community plugin, not an official DeepSeek product; it needs DeepSeek Harness 0.2.x (0.2.1-rc.5+, tested on the 0.2.2-rc.1 desktop and web builds). Text generation uses the model you already configured; covers, illustrations and storyboards need your own OpenAI-compatible or Alibaba Cloud Bailian image key, or a DSH subscription image tool, otherwise only a text-only cover is produced. Importing your own account goes through the third-party Monid and is billed per call (about $0.02 per Xiaohongshu account, under $0.01 elsewhere), reads public content only, and cannot read play counts on Xiaohongshu or Douyin; WeChat Official Accounts, Channels and YouTube cannot be imported yet. It cannot publish directly, so you copy or export a folder; data stays locally in ~/.dsh/media-desk/. The sample data and output quality are the author's demonstration, not independently verified; platform terms, model costs and generated-content compliance are yours to check.
-- Maintenance: Commits within the last 90 days; 34 commits in 30 days, 92 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 33 commits in 30 days, 92 commits in 90 days.
 - License: [MIT](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/LICENSE); Open license verified. Repo LICENSE is MIT (Copyright 2026 woniuniuniu); the DeepSeek Harness name and marks belong to their owner, and Monid, image-model APIs, platform content and sample assets keep their own terms.
 - Feature verified: 2026-12-08; [Source 1](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L10) · [Source 2](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L49) · [Source 3](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L53) · [Source 4](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L169) · [Source 5](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L207) · [Source 6](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L213) · [Source 7](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L259) · [Source 8](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L267).
 
