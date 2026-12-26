@@ -1776,79 +1776,265 @@
     "name": "Self-driving SEO",
     "category": "seo_geo",
     "scope": "core",
-    "description": "开源 SEO 闭环 Agent Skill + Python 脚本 + Automation 模板：Find→Draft→You publish→Watch 四步循环；从 GSC 拉查询/页面、过滤品牌词、找 position 4–15 且 impressions 上升的页面，合并为每日一个滚动 draft，人工点一次 Publish，发布后 14 天做 HTTP/标签与流量回归监控；含四轨周报与 Keyword Desk schema。",
-    "boundary": "需 Google Search Console 导出或连接，以及域名与品牌正则；README 的 8x 非品牌点击是作者在 kylon.io 的 4 周自测，不是独立复现。脚本只覆盖 synthetic fixture 的单元测试；Skill 与 automations 是从生产环境参数化出的模板,未从这个新仓库实跑。不会自动发布:人工审核合并 diff 后点一次 Publish,且禁止改 robots.txt、删除在线 URL 或未验证 tracking。GSC 有 2–3 天延迟,缺失/不完整窗口会返回 waiting_for_data,但真实排名与流量仍受站点、内容、竞争与算法更新影响,不能保证增长。MIT 只覆盖代码；GSC 数据、Kylon/Claude/Codex 平台、第三方内容与商标另计。未安装、未连接 GSC、未实跑。",
+    "description": "开源 SEO 闭环系统，含 Agent Skill、标准库 Python 脚本、Automation 模板与 Kylon 自定义 App 源码：Find（GSC 查查询/页面、过滤品牌词、找 position 4–15 且曝光上升页并记入 Keyword Desk）→ Draft（把标题/meta、canonical、FAQ/Breadcrumb JSON-LD、内链合并为每日一个滚动草稿）→ You publish（人工审合并 diff 后点一次 Publish；不改 robots.txt、不删在线 URL、不上未验证 tracking）→ Watch（发布后 14 天检查 HTTP 200 与标签，并以 GSC 点击/曝光做回归告警）；含四轨周报。2026-12 新增 Google Search Console `scope=generativeAi` 的 AI Overviews / AI Mode 点击、曝光、CTR、占站点曝光比、Top AI 页面、AI 分轨、趋势与 14 天 Watch，并显式处理品牌词不可分、无 query/position、缺周、部分窗口、API 拒绝与失败源；另有 V3 live SEO & AI visibility 审计入口（SEO health 与 AI readiness 分开、探测 5 类爬虫、12 个搜索增强 ChatGPT/Gemini 买家问答，区分 cited-with-link 与 named-without-link）及 `install-seo` / `seo-template-source`：安装自驱动 SEO Kylon App，从免费审计导入、用一张预填卡确认目标/品牌/竞品/发布方式，Start 后启用 Monday check、Monday plan、daily drive、Monday report 四个 Automations。",
+    "boundary": "需 GSC 导出/连接/API、域名、品牌正则（含常见误拼）与 Track 1/2 路径规则；脚本需 Python 3.10+ 且仅标准库。README 的 8x 非品牌点击是作者在 kylon.io 的 4 周自测（2026-11-09 至 12-06，线性刻度，带来点击的非品牌查询从 9 增至 51），未独立复现，也受站点、内容、竞争、季节与算法更新影响，不保证增长。脚本在 synthetic `example.com` fixture 上有单元测试，README 另称在真实 GSC 域名属性上跑过 `scope=generativeAi` 端到端验证；这些均为作者口径，未独立复现。Skill、Automations 是从生产环境参数化出的模板，未从该全新仓库实跑；新增 App 源码与 `install-seo` 也未被 README 测试表列为已验证，本条目未安装、未连接 GSC、未运行 App。V3 审计与 Kylon App 是 kylon.io 托管服务/代码之外的入口，不在本仓库内；5 类爬虫 HTTP 探针、12 个 search-grounded AI 答案与未混合评分只是有限时间点快照，依赖外网、WAF/边缘配置和外部模型，答案随时间变化且不是完整抽样，分数不是排名/引用保证。AI GSC 数据从 2026-05-18 起，无 query 拆分与 position，含品牌搜索，不能拆品牌/非品牌；query 分组与每组 impression share 只在 GSC 界面，不在仓库内（脚本把 AI 曝光除以同周站点总曝光）；AI 总计必须用无维度查询（加总页面行会高估站点曝光），`allowed_hosts` 只过滤页面行而总计覆盖整个属性，图片/Lens 流量在 `webMultimodal`；带 query/searchAppearance/brandedClassification 或 type:image 会 400；无行窗口若完整是真零，加载/请求失败是 `data_error`/`ok:false`，不是 0，缺周或数据不完整为 `waiting_for_data`。仍保留人工边界：每日只开一个滚动草稿，人工审合并 diff 与预览后点一次 Publish，绝不自动改 robots.txt、删在线页、改他人本地化文案或未经明确批准和 CrUX 核查就延迟分析/广告脚本；App 的站点修改与发邮件在 Your turn 等人工确认，四个 Automations 新建默认暂停，需人启用；learned rules 只覆盖其声明范围，Agent 仍可能起草错误或有偏修改。Kylon App 源码面向 Kylon 自定义 App/Room（Data App 模板、Node >=20.9、pnpm 10.8、PostgreSQL、Next.js），按 `build-app`/`deploy-app` 技能部署，数据库初始为空、不得塞样例站点；依赖 Kylon 账号/平台 API，不是独立 SaaS，源码依赖与 Kylon 权限/数据条款另计；也可通过 Invite your agent 接入 Claude Code、Codex、Antigravity CLI 等本地 Agent，但仍受 Kylon 房间协作与外部 Agent 权限/费用约束。GSC 有 2–3 天延迟；真实排名、流量、AI 引用与转化仍受站点、内容、竞争与算法影响，不能保证增长或引用。MIT 只覆盖代码；GSC/Google API、Kylon/Claude/Codex/Antigravity 平台与商标、第三方 npm 依赖、AI 服务、用户站点/竞品内容、真实站点数据、AI 答案、房间与邮件数据及隐私/同意/保留另计；V3 免费审计属当前服务口径，可能变更。",
     "baseline": false,
-    "reviewed_at": "2026-12-11",
+    "reviewed_at": "2026-12-21",
     "readme_path": "README.md",
     "evidence": [
       {
         "path": "README.md",
         "line": 3,
-        "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L3",
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L3",
         "note": "官方 README 的开源 Agent SEO 闭环与 Skills/scripts/Automation 定位；非实机测试"
       },
       {
         "path": "README.md",
-        "line": 9,
-        "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L9",
-        "note": "官方 README 的 8x 非品牌点击自测与人工发布边界"
-      },
-      {
-        "path": "README.md",
-        "line": 13,
-        "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L13",
-        "note": "官方 README 的四步循环"
-      },
-      {
-        "path": "README.md",
-        "line": 16,
-        "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L16",
-        "note": "官方 README 的每日一个滚动 draft 与安全机械修复范围"
+        "line": 11,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L11",
+        "note": "官方 README 的 8x 非品牌点击自测（4 周、线性刻度、非品牌带来点击查询 9→51）与人工发布边界"
       },
       {
         "path": "README.md",
         "line": 17,
-        "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L17",
-        "note": "官方 README 的人工发布与禁止改 robots.txt/删页/tracking"
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L17",
+        "note": "免费 V3 live SEO & AI visibility 审计入口（托管在 kylon.io）"
       },
       {
         "path": "README.md",
-        "line": 18,
-        "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L18",
-        "note": "官方 README 的 14 天发布后回归监控"
+        "line": 19,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L19",
+        "note": "V3 审计把技术 SEO health 与 AI visibility readiness 分开评分，避免技术分掩盖零 AI 引用"
       },
       {
         "path": "README.md",
-        "line": 35,
-        "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L35",
-        "note": "官方 README 的 Skill、四轨规则与 Keyword Desk schema"
+        "line": 20,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L20",
+        "note": "V3 审计检查 robots.txt 与实时响应中的 Googlebot/Bingbot/OAI-SearchBot/Claude-SearchBot/PerplexityBot"
       },
       {
         "path": "README.md",
-        "line": 56,
-        "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L56",
-        "note": "官方 README 的 Python 3.10+ 与仅标准库要求"
+        "line": 21,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L21",
+        "note": "V3 审计跑 12 个搜索增强 ChatGPT/Gemini 买家问答，区分 cited with link 与 named without link"
+      },
+      {
+        "path": "README.md",
+        "line": 26,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L26",
+        "note": "四步循环 Find：GSC 查询/页面、过滤品牌词、找 position 4–15 且曝光上升页、记入 Keyword Desk"
+      },
+      {
+        "path": "README.md",
+        "line": 27,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L27",
+        "note": "Draft：标题/meta、canonical、FAQ/Breadcrumb JSON-LD、内链等安全修复合并为每日一个滚动草稿"
+      },
+      {
+        "path": "README.md",
+        "line": 28,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L28",
+        "note": "You publish：人工审合并 diff 后点一次 Publish，Agent 不改 robots.txt/删在线页/上未验证 tracking"
+      },
+      {
+        "path": "README.md",
+        "line": 29,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L29",
+        "note": "Watch：发布后 14 天检查 HTTP 200 与标签，对比 GSC 点击/曝光并触发回归告警"
+      },
+      {
+        "path": "README.md",
+        "line": 33,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L33",
+        "note": "四轨周报在同一 GSC 数据上分别看 Track 1/2/3/4"
+      },
+      {
+        "path": "README.md",
+        "line": 67,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L67",
+        "note": "Python 3.10+ 与仅标准库要求；本地脚本运行方式见 L69–82"
+      },
+      {
+        "path": "README.md",
+        "line": 84,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L84",
+        "note": "AI Overviews / AI Mode 数据章节：Search Console API `scope=generativeAi`"
       },
       {
         "path": "README.md",
         "line": 86,
-        "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L86",
-        "note": "官方 README：automations 与 Skill 为模板,未从该仓库实跑"
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L86",
+        "note": "脚本在传入 AI 相关数据时读取，否则保持旧行为；L89 说明 AI 数据自 2026-05-18 起"
       },
       {
         "path": "README.md",
         "line": 90,
-        "url": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/README.md#L90",
-        "note": "官方 README 的 MIT 许可"
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L90",
+        "note": "GSC AI 数据无 query 拆分与 position，含品牌搜索，无法拆分品牌/非品牌"
+      },
+      {
+        "path": "README.md",
+        "line": 91,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L91",
+        "note": "AI 无行窗口报告真实零并附注，请求失败为 `data_error` 而非零"
+      },
+      {
+        "path": "README.md",
+        "line": 92,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L92",
+        "note": "AI 行若带 position 则被判为 `data_error`，避免连接器丢字段后把整体流量当 AI 流量"
+      },
+      {
+        "path": "README.md",
+        "line": 93,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L93",
+        "note": "`scope=generativeAi` 不能按 query 分组/过滤，或用 searchAppearance/brandedClassification 或 type:image，否则 Google 400"
+      },
+      {
+        "path": "README.md",
+        "line": 95,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L95",
+        "note": "GSC 界面里的 AI query groups 与每组 impression share 不在仓库内；脚本用 AI 曝光占同周站点总曝光计算"
+      },
+      {
+        "path": "README.md",
+        "line": 105,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L105",
+        "note": "AI 总计必须用无维度查询，加总页面行会高估站点曝光；host 过滤只作用于页面行"
+      },
+      {
+        "path": "README.md",
+        "line": 114,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L114",
+        "note": "weekly_scoreboard 增加 `ai_search`、`ai_search_trend`、`ai_errors`、`tracks_ai` 输出，部分窗口/失败周有显式状态"
+      },
+      {
+        "path": "README.md",
+        "line": 115,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L115",
+        "note": "watch_guardrail 增加 `ai_traffic_check`，沿用窗口、延迟与 25% 下跌规则，AI 请求失败使 `ok:false`"
+      },
+      {
+        "path": "README.md",
+        "line": 119,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L119",
+        "note": "内置护栏：每日仅一个滚动草稿、人工发布、禁静默零、速度编辑前先看 CrUX 字段数据"
+      },
+      {
+        "path": "README.md",
+        "line": 128,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L128",
+        "note": "作者测试声明：weekly_scoreboard 在 synthetic fixture 与真实 GSC `scope=generativeAi` 域名属性上端到端通过"
+      },
+      {
+        "path": "README.md",
+        "line": 130,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L130",
+        "note": "automations 与 Skill 为生产模板，未从此新仓库实跑；App 源码未列入该测试表"
+      },
+      {
+        "path": "README.md",
+        "line": 134,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L134",
+        "note": "工作流可用 Kylon 托管 Agent，或 Claude Code、Codex、Antigravity CLI 等本地 Agent 接入"
+      },
+      {
+        "path": "README.md",
+        "line": 138,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/README.md#L138",
+        "note": "MIT 许可入口"
+      },
+      {
+        "path": "skills/self-driving-seo/SKILL.md",
+        "line": 17,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/skills/self-driving-seo/SKILL.md#L17",
+        "note": "Skill 规则：AI 搜索单独如实报告（生成式 AI 数据从 2026-05-18、无 query、总计不用页面行相加、不把 UI 分组说成 API 输出）"
+      },
+      {
+        "path": "skills/self-driving-seo/SKILL.md",
+        "line": 18,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/skills/self-driving-seo/SKILL.md#L18",
+        "note": "Skill 规则：技术 SEO health、实时爬虫访问与 AI 答案可见度不混算；V3 基线先只读检查"
+      },
+      {
+        "path": "skills/self-driving-seo/SKILL.md",
+        "line": 22,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/skills/self-driving-seo/SKILL.md#L22",
+        "note": "Setup：先从预载 V3 诊断或 sitemap 猜测域名、品牌正则与 Track 路径，再用一张预填卡让用户纠正"
+      },
+      {
+        "path": "skills/self-driving-seo/SKILL.md",
+        "line": 30,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/skills/self-driving-seo/SKILL.md#L30",
+        "note": "两个 Automation 与发布流程在明确批准后才启用，所有在线变更保留人工 Publish"
+      },
+      {
+        "path": "skills/install-seo/SKILL.md",
+        "line": 13,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/skills/install-seo/SKILL.md#L13",
+        "note": "install-seo：从免费审计导入 `scanId`，`POST /api/import-scan` 可重复执行"
+      },
+      {
+        "path": "skills/install-seo/SKILL.md",
+        "line": 21,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/skills/install-seo/SKILL.md#L21",
+        "note": "install-seo：一张预填卡确认目标、品牌、竞品、发布方式与 GSC 连接；写明会启用四个 Automations 且发布/邮件等人工"
+      },
+      {
+        "path": "skills/install-seo/SKILL.md",
+        "line": 38,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/skills/install-seo/SKILL.md#L38",
+        "note": "install-seo 规则：未经用户不改站点、不发外部内容；moves 等待在 Your turn；规则仅在其覆盖范围生效；不编造数字"
+      },
+      {
+        "path": "skills/seo-template-source/SKILL.md",
+        "line": 3,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/skills/seo-template-source/SKILL.md#L3",
+        "note": "seo-template-source：Self-driving SEO App 源码，基于 Kylon data-app 模板，可安装/重建/分叉"
+      },
+      {
+        "path": "skills/seo-template-source/SKILL.md",
+        "line": 12,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/skills/seo-template-source/SKILL.md#L12",
+        "note": "手工安装需在 Room 创建自定义 App、复制 source、保留 .git、改名 gitignore.txt、`pnpm install --frozen-lockfile` 与 `validate:push`"
+      },
+      {
+        "path": "skills/seo-template-source/SKILL.md",
+        "line": 13,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/skills/seo-template-source/SKILL.md#L13",
+        "note": "数据库初始为空，迁移只建表，不得塞样例站点或答案"
+      },
+      {
+        "path": "skills/seo-template-source/source/TEMPLATE_GUIDE.md",
+        "line": 18,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/skills/seo-template-source/source/TEMPLATE_GUIDE.md#L18",
+        "note": "Kylon Data App 模板命令：pnpm install、generate:contracts、validate:push、dev"
+      },
+      {
+        "path": "skills/seo-template-source/source/TEMPLATE_GUIDE.md",
+        "line": 247,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/skills/seo-template-source/source/TEMPLATE_GUIDE.md#L247",
+        "note": "新建 Automations 默认暂停，需人在 Room 中恢复；重复发布/identity 与 credit budget 受平台管理"
+      },
+      {
+        "path": "skills/seo-template-source/source/package.json",
+        "line": 7,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/skills/seo-template-source/source/package.json#L7",
+        "note": "App 模板要求 Node >=20.9.0，使用 pnpm 10.8.0、Next.js/React/PostgreSQL 等依赖"
+      },
+      {
+        "path": "skills/seo-template-source/source/INSTALL.md",
+        "line": 9,
+        "url": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/skills/seo-template-source/source/INSTALL.md#L9",
+        "note": "改变站点或发邮件的一切操作等待人工（moves 在 Your turn）"
       }
     ],
-    "evidence_commit": "d6e0cb4580a8b6cca5810a7416a24442ace42813",
+    "evidence_commit": "f7e969cda0c6dc96d77540ae599240b147c19d4d",
     "license_review": {
       "status": "verified",
       "label": "MIT",
-      "source": "https://github.com/KylonAI/self-driving-seo/blob/d6e0cb4580a8b6cca5810a7416a24442ace42813/LICENSE",
-      "note": "仓库 LICENSE 为 MIT（Copyright 2026 Pure Reason Inc.）；GSC 数据、Kylon/Claude/Codex 平台、第三方内容与商标各自条款；示例与 fixture 使用 synthetic example.com 数据。"
+      "source": "https://github.com/KylonAI/self-driving-seo/blob/f7e969cda0c6dc96d77540ae599240b147c19d4d/LICENSE",
+      "note": "仓库 LICENSE 为 MIT（Copyright 2026 Pure Reason Inc.）；GSC/Google API 数据、Kylon 平台/模板与商标、Claude Code/Codex/Antigravity 等客户端、第三方 npm 依赖、AI 服务、用户站点与竞品内容、真实审计/房间/邮件数据与隐私各自条款；仓库示例与 fixture 使用 synthetic example.com 数据。"
     }
   },
   {
