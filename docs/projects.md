@@ -9,7 +9,7 @@ Installable skill library with 3,967+ skills, including a 17-skill Marketing, SE
 
 - Category: Marketing Skills and agent workflows; Adjacent infrastructure.
 - Scope boundary: A general skill library rather than a marketing-only product. Original code is MIT, original writing is CC BY 4.0, and third-party skills remain under their own terms. Review each skill, platform, and agent runtime before installation or use.
-- Maintenance: Commits within the last 90 days; 396 commits in 30 days, 1089 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 396 commits in 30 days, 1085 commits in 90 days.
 - License: [MIT (code); CC BY 4.0 (original writing); third-party terms](https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/LICENSE); Composite/conditional license. The repository LICENSE is MIT. The README also states CC BY 4.0 for original writing and separate third-party terms, so check the specific skill before use.
 - Feature verified: 2026-12-26; [Source 1](https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/README.md#L9) · [Source 2](https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/README.md#L59) · [Source 3](https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/README.md#L243).
 
@@ -19,7 +19,7 @@ A marketing skill collection for Claude Code, Codex and other agents covering CR
 
 - Category: Marketing Skills and agent workflows; Core candidate.
 - Scope boundary: The skills supply processes and templates, not ad budget, brand strategy or legal review; example metrics and outcomes are author claims and were not independently retested. A host agent with Skills support is required.
-- Maintenance: Commits within the last 90 days; 193 commits in 30 days, 1341 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 192 commits in 30 days, 1341 commits in 90 days.
 - License: [MIT](https://github.com/coreyhaines31/marketingskills/blob/b985a4d730746020a35e0cc5b40b41ce09b296d4/LICENSE); Open license verified. Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/coreyhaines31/marketingskills/blob/b985a4d730746020a35e0cc5b40b41ce09b296d4/README.md#L1).
 
@@ -253,6 +253,16 @@ A browser extension that publishes content to multiple social platforms in one c
 - License: [Apache-2.0](https://github.com/leaperone/MultiPost-Extension/blob/5522ca01100a58572de3a652aebd7851f5fa648a/LICENSE); Open license verified. Repo LICENSE identified as Apache-2.0; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/leaperone/MultiPost-Extension/blob/5522ca01100a58572de3a652aebd7851f5fa648a/README.md#L4).
 
+## [TokPortal](https://github.com/tokportal/tokportal-mcp)
+
+Official TokPortal MCP server. Schedule posts and track results on TikTok and Instagram accounts operated by human managers.
+
+- Category: Scheduling, publishing and distribution; Core candidate.
+- Scope boundary: Connect with OAuth or a workspace API key. Request a country-specific quote before ordering a paid managed account. Check account permissions, content rights, privacy and platform rules before publishing.
+- Maintenance: Commits within the last 90 days; 22 commits in 30 days, 30 commits in 90 days.
+- License: [MIT](https://github.com/tokportal/tokportal-mcp/blob/45df4d2ffbaae4323b61546b0e57c3cbedd77311/LICENSE); Open license verified. The MIT license covers the MCP code in the repository. Hosted services have separate terms.
+- Feature verified: 2026-12-26; [Source 1](https://github.com/tokportal/tokportal-mcp/blob/45df4d2ffbaae4323b61546b0e57c3cbedd77311/README.md#L7) · [Source 2](https://github.com/tokportal/tokportal-mcp/blob/45df4d2ffbaae4323b61546b0e57c3cbedd77311/README.md#L32) · [Source 3](https://github.com/tokportal/tokportal-mcp/blob/45df4d2ffbaae4323b61546b0e57c3cbedd77311/README.md#L255).
+
 ## [Claude SEO](https://github.com/AgriciDaniel/claude-seo)
 
 A universal SEO skill for Claude Code: 29 sub-skills and 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO and llms.txt.
@@ -439,7 +449,7 @@ An open-source marketing automation platform for contacts, segments, email, land
 
 - Category: CRM, lifecycle and email; Core candidate.
 - Scope boundary: Self-hosting needs a LAMP stack, database and cron, with upgrade and plugin compatibility work; email compliance and CRM data governance stay with the deployer.
-- Maintenance: Commits within the last 90 days; 1251 commits in 30 days, 4846 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 1243 commits in 30 days, 4846 commits in 90 days.
 - License: [GPL-3.0-or-later](https://github.com/mautic/mautic/blob/6f990688d4fc852f8994666ea3ecf76c4cc6bf07/LICENSE.txt); Open license verified. LICENSE is GPL-3.0-or-later; plugins, themes and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/mautic/mautic/blob/6f990688d4fc852f8994666ea3ecf76c4cc6bf07/README.md#L4).
 
@@ -519,7 +529,7 @@ The leading free/libre open digital analytics platform, positioned as a free-sof
 
 - Category: Analytics, attribution and conversion; Core candidate.
 - Scope boundary: Self-hosting needs server and database operations; the plugin ecosystem, GeoIP database and Matomo Cloud have separate terms, cloud and self-hosted features differ, and metric definitions need your own validation rather than a marketing-effect endorsement.
-- Maintenance: Commits within the last 90 days; 148 commits in 30 days, 392 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 147 commits in 30 days, 392 commits in 90 days.
 - License: [GPL-3.0](https://github.com/matomo-org/matomo/blob/8138ece8ab003ce5bbc618fdf371ae9405bfd38f/LICENSE); Open license verified. Repo LICENSE identified as GPL-3.0; plugins, the GeoIP database, third-party libraries and Matomo Cloud services have separate terms.
 - Feature verified: 2026-12-19; [Source 1](https://github.com/matomo-org/matomo/blob/8138ece8ab003ce5bbc618fdf371ae9405bfd38f/README.md#L14) · [Source 2](https://github.com/matomo-org/matomo/blob/8138ece8ab003ce5bbc618fdf371ae9405bfd38f/README.md#L20).
 
@@ -599,7 +609,7 @@ An open-source workbench that turns a reference video into editable motion graph
 
 - Category: Content production and marketing automation; Adjacent infrastructure.
 - Scope boundary: It needs Node 22.18+ and a local rendering environment; templates, fonts, music and brand assets are licensed separately, and output quality needs human review.
-- Maintenance: Commits within the last 90 days; 124 commits in 30 days, 950 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 123 commits in 30 days, 950 commits in 90 days.
 - License: [Apache-2.0](https://github.com/nexu-io/openmotion/blob/0333fdb5a8189107ff57de5d1abddf0cf82c5770/LICENSE); Open license verified. Repo LICENSE identified as Apache-2.0; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/nexu-io/openmotion/blob/0333fdb5a8189107ff57de5d1abddf0cf82c5770/README.md#L40).
 
@@ -619,7 +629,7 @@ A DeepSeek Harness self-media workbench plugin: an inspiration wall turns one li
 
 - Category: Content production and marketing automation; Core candidate.
 - Scope boundary: A community plugin, not an official DeepSeek product; it needs DeepSeek Harness 0.2.x (0.2.1-rc.5+, tested on the 0.2.2-rc.1 desktop and web builds). Text generation uses the model you already configured; covers, illustrations and storyboards need your own OpenAI-compatible or Alibaba Cloud Bailian image key, or a DSH subscription image tool, otherwise only a text-only cover is produced. Importing your own account goes through the third-party Monid and is billed per call (about $0.02 per Xiaohongshu account, under $0.01 elsewhere), reads public content only, and cannot read play counts on Xiaohongshu or Douyin; WeChat Official Accounts, Channels and YouTube cannot be imported yet. It cannot publish directly, so you copy or export a folder; data stays locally in ~/.dsh/media-desk/. The sample data and output quality are the author's demonstration, not independently verified; platform terms, model costs and generated-content compliance are yours to check.
-- Maintenance: Commits within the last 90 days; 34 commits in 30 days, 92 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 33 commits in 30 days, 92 commits in 90 days.
 - License: [MIT](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/LICENSE); Open license verified. Repo LICENSE is MIT (Copyright 2026 woniuniuniu); the DeepSeek Harness name and marks belong to their owner, and Monid, image-model APIs, platform content and sample assets keep their own terms.
 - Feature verified: 2026-12-08; [Source 1](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L10) · [Source 2](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L49) · [Source 3](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L53) · [Source 4](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L169) · [Source 5](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L207) · [Source 6](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L213) · [Source 7](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L259) · [Source 8](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L267).
 

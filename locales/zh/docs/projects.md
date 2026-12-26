@@ -9,7 +9,7 @@
 
 - 分类：营销 Skills 与 agent 工作流；相邻基础设施。
 - 范围边界：通用技能库而非营销专用产品；原代码 MIT、原写作 CC BY 4.0、第三方技能受各自条款约束。安装或运行前需按具体技能、平台与 Agent 运行时规则复核；本条目未安装、未运行。
-- 维护状态：近 90 天有提交；30 天 396 次提交，90 天 1089 次提交。
+- 维护状态：近 90 天有提交；30 天 396 次提交，90 天 1085 次提交。
 - 许可：[MIT (code); CC BY 4.0 (original writing); third-party terms](https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/LICENSE)；复合/条件许可。仓库 LICENSE 为 MIT；README 另说明原写作 CC BY 4.0 与第三方技能各自条款，组合许可需按具体技能复核。
 - 功能核验：2026-12-26；[来源 1](https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/README.md#L9) · [来源 2](https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/README.md#L59) · [来源 3](https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/README.md#L243)。
 
@@ -19,7 +19,7 @@ Claude Code、Codex 等 agent 的营销技能集合，覆盖 CRO、文案、SEO�
 
 - 分类：营销 Skills 与 agent 工作流；核心候选。
 - 范围边界：技能提供流程与模板，不替代投放预算、品牌策略与法务审查；示例指标与效果为作者自述，未独立复测。需宿主 agent 支持 Skills。
-- 维护状态：近 90 天有提交；30 天 193 次提交，90 天 1341 次提交。
+- 维护状态：近 90 天有提交；30 天 192 次提交，90 天 1341 次提交。
 - 许可：[MIT](https://github.com/coreyhaines31/marketingskills/blob/b985a4d730746020a35e0cc5b40b41ce09b296d4/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 MIT；第三方依赖、素材、数据源与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/coreyhaines31/marketingskills/blob/b985a4d730746020a35e0cc5b40b41ce09b296d4/README.md#L1)。
 
@@ -253,6 +253,16 @@ Agent 原生的社媒调度与目录发布 Content OS：写排社媒帖、发布
 - 许可：[Apache-2.0](https://github.com/leaperone/MultiPost-Extension/blob/5522ca01100a58572de3a652aebd7851f5fa648a/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 Apache-2.0；第三方依赖、素材、数据源与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/leaperone/MultiPost-Extension/blob/5522ca01100a58572de3a652aebd7851f5fa648a/README.md#L4)。
 
+## [TokPortal](https://github.com/tokportal/tokportal-mcp)
+
+TokPortal 官方 MCP 服务器，可为人工运营的 TikTok 和 Instagram 账号安排发帖并跟踪效果。
+
+- 分类：排期、发布与分发；核心候选。
+- 范围边界：通过 OAuth 或工作区 API 密钥连接。可先按国家查询报价，托管账号需要付费。发布前应核对账号权限、内容版权、隐私要求和平台规则。
+- 维护状态：近 90 天有提交；30 天 22 次提交，90 天 30 次提交。
+- 许可：[MIT](https://github.com/tokportal/tokportal-mcp/blob/45df4d2ffbaae4323b61546b0e57c3cbedd77311/LICENSE)；开放许可证已核验。MIT 许可适用于仓库中的 MCP 代码。托管服务另有条款。
+- 功能核验：2026-12-26；[来源 1](https://github.com/tokportal/tokportal-mcp/blob/45df4d2ffbaae4323b61546b0e57c3cbedd77311/README.md#L7) · [来源 2](https://github.com/tokportal/tokportal-mcp/blob/45df4d2ffbaae4323b61546b0e57c3cbedd77311/README.md#L32) · [来源 3](https://github.com/tokportal/tokportal-mcp/blob/45df4d2ffbaae4323b61546b0e57c3cbedd77311/README.md#L255)。
+
 ## [Claude SEO](https://github.com/AgriciDaniel/claude-seo)
 
 面向 Claude Code 的通用 SEO Skill：29 个子技能与 20 个子 agent，覆盖技术 SEO、E-E-A-T、schema、GEO/AEO 与 llms.txt。
@@ -439,7 +449,7 @@ Next.js 的 SEO 管理插件：meta、Open Graph、JSON-LD、canonical 与 sitem
 
 - 分类：CRM、生命周期与邮件；核心候选。
 - 范围边界：自托管需 LAMP/数据库与 cron，升级与插件兼容需维护；邮件发送合规与 CRM 数据治理由部署方负责。
-- 维护状态：近 90 天有提交；30 天 1251 次提交，90 天 4846 次提交。
+- 维护状态：近 90 天有提交；30 天 1243 次提交，90 天 4846 次提交。
 - 许可：[GPL-3.0-or-later](https://github.com/mautic/mautic/blob/6f990688d4fc852f8994666ea3ecf76c4cc6bf07/LICENSE.txt)；开放许可证已核验。LICENSE 为 GPL-3.0-or-later 正文；插件、主题与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/mautic/mautic/blob/6f990688d4fc852f8994666ea3ecf76c4cc6bf07/README.md#L4)。
 
@@ -519,7 +529,7 @@ Reply.io 出品的开源 AI SDR，运行在你已用的 AI 代理（Claude Code�
 
 - 分类：分析、归因与转化；核心候选。
 - 范围边界：自托管需服务器与数据库运维；插件生态、GeoIP 数据库与 Matomo Cloud 各自条款另计，云版与自托管功能有差异，指标口径需自行核验，非营销效果背书。
-- 维护状态：近 90 天有提交；30 天 148 次提交，90 天 392 次提交。
+- 维护状态：近 90 天有提交；30 天 147 次提交，90 天 392 次提交。
 - 许可：[GPL-3.0](https://github.com/matomo-org/matomo/blob/8138ece8ab003ce5bbc618fdf371ae9405bfd38f/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 GPL-3.0；插件、GeoIP 数据、第三方库与 Matomo Cloud 服务条款另计。
 - 功能核验：2026-12-19；[来源 1](https://github.com/matomo-org/matomo/blob/8138ece8ab003ce5bbc618fdf371ae9405bfd38f/README.md#L14) · [来源 2](https://github.com/matomo-org/matomo/blob/8138ece8ab003ce5bbc618fdf371ae9405bfd38f/README.md#L20)。
 
@@ -599,7 +609,7 @@ Laravel 跨境电商平台，含多语言/多币种、插件与 AI agent/MCP 集
 
 - 分类：内容生产与营销自动化；相邻基础设施。
 - 范围边界：需 Node 22.18+ 与本地渲染环境；模板、字体、音乐与品牌素材授权另计，成片质量需人工复核。
-- 维护状态：近 90 天有提交；30 天 124 次提交，90 天 950 次提交。
+- 维护状态：近 90 天有提交；30 天 123 次提交，90 天 950 次提交。
 - 许可：[Apache-2.0](https://github.com/nexu-io/openmotion/blob/0333fdb5a8189107ff57de5d1abddf0cf82c5770/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 Apache-2.0；第三方依赖、素材、数据源与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/nexu-io/openmotion/blob/0333fdb5a8189107ff57de5d1abddf0cf82c5770/README.md#L40)。
 
@@ -619,7 +629,7 @@ DeepSeek Harness 自媒体工作台插件：灵感墙 → 一句话生成标题�
 
 - 分类：内容生产与营销自动化；核心候选。
 - 范围边界：社区插件，非 DeepSeek 官方；要求 DeepSeek Harness 0.2.x（0.2.1-rc.5+，已在 0.2.2-rc.1 桌面版与网页版测试）。文字生成走你已配置的模型；封面、配图与分镜需自备 OpenAI 兼容或阿里云百炼生图 Key、或 DSH 订阅生图工具，否则只出纯文字封面。导入自己的账号走第三方 Monid，按次计费（小红书约 0.02 美元/账号，其他平台不到 1 美分），只读公开内容，小红书与抖音读不到播放量；公众号、视频号、YouTube 暂不支持导入。不能直接发布，需自行复制或导出文件夹；数据只存本机 ~/.dsh/media-desk/。示例数据与成稿质量为作者演示，未独立验证；平台条款、模型费用与生成内容合规需自行核对。
-- 维护状态：近 90 天有提交；30 天 34 次提交，90 天 92 次提交。
+- 维护状态：近 90 天有提交；30 天 33 次提交，90 天 92 次提交。
 - 许可：[MIT](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/LICENSE)；开放许可证已核验。仓库 LICENSE 为 MIT（Copyright 2026 woniuniuniu / 蜗牛的科技笔记）；DeepSeek Harness 名称与标识归其所有者，Monid、生图模型 API、平台内容与示例素材各自条款。
 - 功能核验：2026-12-08；[来源 1](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L10) · [来源 2](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L49) · [来源 3](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L53) · [来源 4](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L169) · [来源 5](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L207) · [来源 6](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L213) · [来源 7](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L259) · [来源 8](https://github.com/woniuniuniu/dsh-media-desk/blob/d51464345705489b942bdcec242375ee3930c2b6/README.md#L267)。
 

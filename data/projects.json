@@ -2564,5 +2564,43 @@
       "source": "https://github.com/sajaddp/sonjoo-seo-audit/blob/758bc0fcee06036f88bee02e8724e458ac1d96e8/LICENSE",
       "note": "仓库 LICENSE 为 MIT。"
     }
+  },
+  {
+    "repo": "tokportal/tokportal-mcp",
+    "name": "TokPortal",
+    "category": "publishing",
+    "scope": "core",
+    "description": "TokPortal 官方 MCP 服务器，可为人工运营的 TikTok 和 Instagram 账号安排发帖并跟踪效果。",
+    "boundary": "通过 OAuth 或工作区 API 密钥连接。可先按国家查询报价，托管账号需要付费。发布前应核对账号权限、内容版权、隐私要求和平台规则。",
+    "baseline": false,
+    "reviewed_at": "2026-12-26",
+    "readme_path": "README.md",
+    "evidence": [
+      {
+        "path": "README.md",
+        "line": 7,
+        "url": "https://github.com/tokportal/tokportal-mcp/blob/45df4d2ffbaae4323b61546b0e57c3cbedd77311/README.md#L7",
+        "note": "官方 README 说明账号由人工运营。"
+      },
+      {
+        "path": "README.md",
+        "line": 32,
+        "url": "https://github.com/tokportal/tokportal-mcp/blob/45df4d2ffbaae4323b61546b0e57c3cbedd77311/README.md#L32",
+        "note": "通过 OAuth 连接并按国家查询费用。"
+      },
+      {
+        "path": "README.md",
+        "line": 255,
+        "url": "https://github.com/tokportal/tokportal-mcp/blob/45df4d2ffbaae4323b61546b0e57c3cbedd77311/README.md#L255",
+        "note": "可获取的 Instagram 和 TikTok 指标。"
+      }
+    ],
+    "evidence_commit": "45df4d2ffbaae4323b61546b0e57c3cbedd77311",
+    "license_review": {
+      "status": "verified",
+      "label": "MIT",
+      "source": "https://github.com/tokportal/tokportal-mcp/blob/45df4d2ffbaae4323b61546b0e57c3cbedd77311/LICENSE",
+      "note": "MIT 许可适用于仓库中的 MCP 代码。托管服务另有条款。"
+    }
   }
 ]
