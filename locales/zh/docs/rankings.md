@@ -60,6 +60,7 @@
 | [Agentic SEO](https://github.com/dalroot/agentic-seo) | SEO 与生成式引擎优化 | 近 90 天有提交 | 32 | 19 | 2026-12-29 | 52.97 |
 | [Oil Tone](https://github.com/oil-oil/oil-tone) | 营销 Skills 与 agent 工作流 | 近 90 天有提交 | 313 | 6 | 2026-12-17 | 51.93 |
 | [Screaming Frog SEO Spider MCP (headless)](https://github.com/bzsasson/screaming-frog-mcp) | SEO 与生成式引擎优化 | 近 90 天有提交 | 102 | 13 | 2026-12-16 | 51.67 |
+| [TokPortal](https://github.com/tokportal/tokportal-mcp) | 排期、发布与分发 | 近 90 天有提交 | 3 | 31 | 2026-12-28 | 48.05 |
 | [Publish Precheck](https://github.com/yuwen-cool/yuwen-publish-precheck) | 营销 Skills 与 agent 工作流 | 近 90 天有提交 | 855 | 2 | 2026-10-08 | 39.26 |
 | [GSC · Bing · Yandex Dashboard](https://github.com/chainepic/gsc-bing-yandex-dashboard) | SEO 与生成式引擎优化 | 近 90 天有提交 | 92 | 8 | 2026-10-12 | 38.2 |
 | [open-gtm](https://github.com/NabilEarly/open-gtm) | 营销 Skills 与 agent 工作流 | 近 90 天有提交 | 1 | 13 | 2026-12-08 | 36.16 |
@@ -132,6 +133,7 @@
 | [Agentic SEO](https://github.com/dalroot/agentic-seo) | SEO 与生成式引擎优化 | 近 90 天有提交 | 32 | 19 | 2026-12-29 | 52.97 |
 | [EmailKit](https://github.com/kulwantnagi/emailkit) | CRM、生命周期与邮件 | 近 90 天有提交 | 16 | 96 | 2026-12-27 | 59.04 |
 | [Sonjoo SEO Audit](https://github.com/sajaddp/sonjoo-seo-audit) | SEO 与生成式引擎优化 | 近 90 天有提交 | 8 | 108 | 2027-01-01 | 58.83 |
+| [TokPortal](https://github.com/tokportal/tokportal-mcp) | 排期、发布与分发 | 近 90 天有提交 | 3 | 31 | 2026-12-28 | 48.05 |
 | [open-gtm](https://github.com/NabilEarly/open-gtm) | 营销 Skills 与 agent 工作流 | 近 90 天有提交 | 1 | 13 | 2026-12-08 | 36.16 |
 | [BillionMail](https://github.com/Billionmail/BillionMail) | CRM、生命周期与邮件 | 91–365 天未提交 | 16593 | 0 | 2026-06-11 | 36.32 |
 | [Next SEO](https://github.com/garmeeh/next-seo) | SEO 与生成式引擎优化 | 91–365 天未提交 | 8556 | 0 | 2026-07-29 | 35.85 |
@@ -186,6 +188,7 @@
 | [Self-media Content Workflow](https://github.com/yanhua1010/self-media-content-workflow) | 营销 Skills 与 agent 工作流 | 近 90 天有提交 | 810 | 40 | 2026-12-20 | 65.76 |
 | [BeikeShop](https://github.com/beikeshop/beikeshop) | 电商、PIM 与店面 | 近 90 天有提交 | 2013 | 35 | 2026-12-29 | 70.5 |
 | [Reverse Engineer Marketing](https://github.com/dansugc/reverse-engineer-marketing) | 社媒数据、监控与调研 | 近 90 天有提交 | 1766 | 34 | 2026-12-11 | 65.51 |
+| [TokPortal](https://github.com/tokportal/tokportal-mcp) | 排期、发布与分发 | 近 90 天有提交 | 3 | 31 | 2026-12-28 | 48.05 |
 | [XHS-Downloader](https://github.com/JoeanAmier/XHS-Downloader) | 社媒数据、监控与调研 | 近 90 天有提交 | 13839 | 24 | 2026-12-12 | 71.06 |
 | [BeatGEO](https://github.com/BeatAPI/BeatGEO) | SEO 与生成式引擎优化 | 近 90 天有提交 | 72 | 23 | 2026-12-30 | 57.04 |
 | [social-auto-upload](https://github.com/dreammis/social-auto-upload) | 排期、发布与分发 | 近 90 天有提交 | 17977 | 21 | 2026-11-27 | 68.15 |
@@ -245,6 +248,7 @@
 | [Short Video Factory](https://github.com/YILS-LIN/short-video-factory) | 内容生产与营销自动化 | 近 90 天有提交 | 6597 | 62 | 2026-12-29 | 77.76 |
 | [OpenMotion](https://github.com/nexu-io/openmotion) | 内容生产与营销自动化 | 近 90 天有提交 | 21991 | 955 | 2026-12-29 | 93.57 |
 | [Jason AI GTM Harness](https://github.com/reply-team/jason-ai) | CRM、生命周期与邮件 | 近 90 天有提交 | 370 | 328 | 2026-12-29 | 77.01 |
+| [TokPortal](https://github.com/tokportal/tokportal-mcp) | 排期、发布与分发 | 近 90 天有提交 | 3 | 31 | 2026-12-28 | 48.05 |
 | [Agent Reach](https://github.com/Panniantong/Agent-Reach) | 社媒数据、监控与调研 | 近 90 天有提交 | 132396 | 221 | 2026-12-28 | 94.06 |
 | [EmailKit](https://github.com/kulwantnagi/emailkit) | CRM、生命周期与邮件 | 近 90 天有提交 | 16 | 96 | 2026-12-27 | 59.04 |
 | [Dub Links](https://github.com/dubinc/dub.link) | 分析、归因与转化 | 近 90 天有提交 | 25378 | 935 | 2026-12-26 | 93.33 |
