@@ -34,7 +34,7 @@ flowchart LR
 
 ## 当前收录
 
-**首版收录 65 个项目。** 功能核验：2026-12-26；指标快照：`2027-01-02T09:37:02+00:00`（UTC）。
+**首版收录 66 个项目。** 功能核验：2026-12-28；指标快照：`2027-01-02T09:37:02+00:00`（UTC）。
 
 每个分类内先按维护状态分层，再按 Star（40%）、90 天默认分支提交（35%）与最后提交时间（25%）综合排序。维护分不代表营销效果、增长影响或生产可用性。
 
@@ -65,7 +65,7 @@ flowchart LR
 | --- | --- | --- |
 | 营销 Skills 与 agent 工作流 | 10 | Agentic Awesome Skills、Marketing Skills、Digital Marketing Pro |
 | 社媒数据、监控与调研 | 8 | Last 30 Days、changedetection.io、Agent Reach |
-| 排期、发布与分发 | 7 | Postiz、AiToEarn、TryPost |
+| 排期、发布与分发 | 8 | Postiz、AiToEarn、TryPost |
 | SEO 与生成式引擎优化 | 16 | Claude SEO、NiubiGEO、GEOInflow |
 | CRM、生命周期与邮件 | 9 | Twenty、listmonk、Mautic |
 | 分析、归因与转化 | 4 | Umami、Dub Links、Matomo |
@@ -112,6 +112,7 @@ flowchart LR
 | [OpenQuok](https://github.com/Ratimon/openquok-monorepo) | Agent 原生的社媒调度与目录发布 Content OS：写排社媒帖、发布前人工审阅、用浏览器扩展自动填目录表单，支持仪表盘、CLI、MCP 与公共 API 并自托管。 | 125 | 291 | 2026-12-31 | 73.4 | AGPL-3.0 |
 | [social-auto-upload](https://github.com/dreammis/social-auto-upload) | 自动上传视频到抖音、小红书、视频号、TikTok、YouTube 与 B 站的工具，支持多账号与定时发布。 | 17,977 | 21 | 2026-11-27 | 68.2 | MIT |
 | [MultiPost Extension](https://github.com/leaperone/MultiPost-Extension) | 浏览器扩展，一键把内容发布到多个社媒平台。 | 4,047 | 4 | 2026-12-31 | 62.4 | Apache-2.0 |
+| [TokPortal](https://github.com/tokportal/tokportal-mcp) | TokPortal 官方 MCP 服务器，可为人工运营的 TikTok 和 Instagram 账号安排发帖并跟踪效果。 | 3 | 31 | 2026-12-28 | 48.0 | MIT |
 
 ### SEO 与生成式引擎优化
 

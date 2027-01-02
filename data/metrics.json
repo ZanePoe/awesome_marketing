@@ -1513,6 +1513,26 @@
       },
       "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
+    },
+    "tokportal/tokportal-mcp": {
+      "canonical_repo": "tokportal/tokportal-mcp",
+      "url": "https://github.com/tokportal/tokportal-mcp",
+      "stars": 3,
+      "forks": 0,
+      "archived": false,
+      "disabled": false,
+      "license_spdx": "MIT",
+      "license_name": "MIT License",
+      "default_branch": "main",
+      "head_sha": "f77f737c3094bf5e2fb58422492da605efa8c05c",
+      "last_commit_at": "2026-12-28T16:02:02Z",
+      "commits_30d": 20,
+      "commits_90d": 31,
+      "pushed_at": "2026-12-28T16:02:38Z",
+      "updated_at": "2026-12-27T10:01:57Z",
+      "latest_release": null,
+      "collected_at": "2027-01-02T16:04:10+00:00",
+      "source": "https://api.github.com/graphql"
     }
   }
 }

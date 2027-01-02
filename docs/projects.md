@@ -253,6 +253,16 @@ A browser extension that publishes content to multiple social platforms in one c
 - License: [Apache-2.0](https://github.com/leaperone/MultiPost-Extension/blob/5522ca01100a58572de3a652aebd7851f5fa648a/LICENSE); Open license verified. Repo LICENSE identified as Apache-2.0; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/leaperone/MultiPost-Extension/blob/5522ca01100a58572de3a652aebd7851f5fa648a/README.md#L4).
 
+## [TokPortal](https://github.com/tokportal/tokportal-mcp)
+
+Official TokPortal MCP server. Schedule posts and track results on TikTok and Instagram accounts operated by human managers.
+
+- Category: Scheduling, publishing and distribution; Core candidate.
+- Scope boundary: Connect with OAuth or a workspace API key. Request a country-specific quote before ordering a paid managed account. Check account permissions, content rights, privacy and platform rules before publishing.
+- Maintenance: Commits within the last 90 days; 20 commits in 30 days, 31 commits in 90 days.
+- License: [MIT](https://github.com/tokportal/tokportal-mcp/blob/f77f737c3094bf5e2fb58422492da605efa8c05c/LICENSE); Open license verified. The MIT license covers the MCP code in the repository. Hosted services have separate terms.
+- Feature verified: 2026-12-28; [Source 1](https://github.com/tokportal/tokportal-mcp/blob/f77f737c3094bf5e2fb58422492da605efa8c05c/README.md#L7) · [Source 2](https://github.com/tokportal/tokportal-mcp/blob/f77f737c3094bf5e2fb58422492da605efa8c05c/README.md#L32) · [Source 3](https://github.com/tokportal/tokportal-mcp/blob/f77f737c3094bf5e2fb58422492da605efa8c05c/README.md#L255).
+
 ## [Claude SEO](https://github.com/AgriciDaniel/claude-seo)
 
 A universal SEO skill for Claude Code: 29 sub-skills and 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO and llms.txt.

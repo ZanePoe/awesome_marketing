@@ -34,7 +34,7 @@ License verdicts are per repository and are not legal advice. Several entries ha
 
 ## Current coverage
 
-**65 projects in the first release.** Feature verification: 2026-12-26; metrics snapshot: `2027-01-02T09:37:02+00:00` (UTC).
+**66 projects in the first release.** Feature verification: 2026-12-28; metrics snapshot: `2027-01-02T09:37:02+00:00` (UTC).
 
 Within each category, projects are first tiered by maintenance status, then ranked by a blend of stars (40%), 90-day default-branch commits (35%) and recency of the last commit (25%). The maintenance score does not represent marketing performance, growth impact or production readiness.
 
@@ -65,7 +65,7 @@ Each repository appears in one primary category only; the project details record
 | --- | --- | --- |
 | Marketing Skills and agent workflows | 10 | Agentic Awesome Skills, Marketing Skills, Digital Marketing Pro |
 | Social data, monitoring and research | 8 | Last 30 Days, changedetection.io, Agent Reach |
-| Scheduling, publishing and distribution | 7 | Postiz, AiToEarn, TryPost |
+| Scheduling, publishing and distribution | 8 | Postiz, AiToEarn, TryPost |
 | SEO and generative-engine optimization | 16 | Claude SEO, NiubiGEO, GEOInflow |
 | CRM, lifecycle and email | 9 | Twenty, listmonk, Mautic |
 | Analytics, attribution and conversion | 4 | Umami, Dub Links, Matomo |
@@ -112,6 +112,7 @@ Each repository appears in one primary category only; the project details record
 | [OpenQuok](https://github.com/Ratimon/openquok-monorepo) | An agent-native Content OS for social scheduling and directory launch: draft and schedule posts with human sign-off before publish, autofill directory forms with the browser extension, and use the dashboard, CLI, MCP and public API while self-hosting. | 125 | 291 | 2026-12-31 | 73.4 | AGPL-3.0 |
 | [social-auto-upload](https://github.com/dreammis/social-auto-upload) | A tool for automatically uploading videos to Douyin, Xiaohongshu, WeChat Channels, TikTok, YouTube and Bilibili, with multi-account and scheduled publishing. | 17,977 | 21 | 2026-11-27 | 68.2 | MIT |
 | [MultiPost Extension](https://github.com/leaperone/MultiPost-Extension) | A browser extension that publishes content to multiple social platforms in one click. | 4,047 | 4 | 2026-12-31 | 62.4 | Apache-2.0 |
+| [TokPortal](https://github.com/tokportal/tokportal-mcp) | Official TokPortal MCP server. Schedule posts and track results on TikTok and Instagram accounts operated by human managers. | 3 | 31 | 2026-12-28 | 48.0 | MIT |
 
 ### SEO and generative-engine optimization
 

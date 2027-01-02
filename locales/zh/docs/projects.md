@@ -253,6 +253,16 @@ Agent 原生的社媒调度与目录发布 Content OS：写排社媒帖、发布
 - 许可：[Apache-2.0](https://github.com/leaperone/MultiPost-Extension/blob/5522ca01100a58572de3a652aebd7851f5fa648a/LICENSE)；开放许可证已核验。仓库 LICENSE 识别为 Apache-2.0；第三方依赖、素材、数据源与托管服务条款另计。
 - 功能核验：2026-12-07；[来源 1](https://github.com/leaperone/MultiPost-Extension/blob/5522ca01100a58572de3a652aebd7851f5fa648a/README.md#L4)。
 
+## [TokPortal](https://github.com/tokportal/tokportal-mcp)
+
+TokPortal 官方 MCP 服务器，可为人工运营的 TikTok 和 Instagram 账号安排发帖并跟踪效果。
+
+- 分类：排期、发布与分发；核心候选。
+- 范围边界：通过 OAuth 或工作区 API 密钥连接。可先按国家查询报价，托管账号需要付费。发布前应核对账号权限、内容版权、隐私要求和平台规则。
+- 维护状态：近 90 天有提交；30 天 20 次提交，90 天 31 次提交。
+- 许可：[MIT](https://github.com/tokportal/tokportal-mcp/blob/f77f737c3094bf5e2fb58422492da605efa8c05c/LICENSE)；开放许可证已核验。MIT 许可适用于仓库中的 MCP 代码。托管服务另有条款。
+- 功能核验：2026-12-28；[来源 1](https://github.com/tokportal/tokportal-mcp/blob/f77f737c3094bf5e2fb58422492da605efa8c05c/README.md#L7) · [来源 2](https://github.com/tokportal/tokportal-mcp/blob/f77f737c3094bf5e2fb58422492da605efa8c05c/README.md#L32) · [来源 3](https://github.com/tokportal/tokportal-mcp/blob/f77f737c3094bf5e2fb58422492da605efa8c05c/README.md#L255)。
+
 ## [Claude SEO](https://github.com/AgriciDaniel/claude-seo)
 
 面向 Claude Code 的通用 SEO Skill：29 个子技能与 20 个子 agent，覆盖技术 SEO、E-E-A-T、schema、GEO/AEO 与 llms.txt。
