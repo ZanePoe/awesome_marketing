@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2027-01-02T07:05:23+00:00",
+  "as_of": "2027-01-02T09:37:02+00:00",
   "window_days": [
     30,
     90
@@ -27,7 +27,7 @@
         "publishedAt": "2026-12-22T18:17:52Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "feichanggege/ecommerce-visual-copywriting-skill": {
@@ -45,20 +45,20 @@
       "commits_30d": 2,
       "commits_90d": 14,
       "pushed_at": "2026-12-22T01:02:48Z",
-      "updated_at": "2027-01-02T06:39:51Z",
+      "updated_at": "2027-01-02T07:57:41Z",
       "latest_release": {
         "tagName": "v3.0.0",
         "publishedAt": "2026-09-17T02:40:28Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "coreyhaines31/marketingskills": {
       "canonical_repo": "coreyhaines31/marketingskills",
       "url": "https://github.com/coreyhaines31/marketingskills",
-      "stars": 70638,
-      "forks": 10575,
+      "stars": 70658,
+      "forks": 10584,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -69,13 +69,13 @@
       "commits_30d": 216,
       "commits_90d": 1184,
       "pushed_at": "2026-12-29T08:53:44Z",
-      "updated_at": "2027-01-02T06:55:46Z",
+      "updated_at": "2027-01-02T09:17:19Z",
       "latest_release": {
         "tagName": "v2.14.66",
         "publishedAt": "2026-12-29T08:53:45Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "oil-oil/oil-tone": {
@@ -95,13 +95,13 @@
       "pushed_at": "2026-12-17T17:05:02Z",
       "updated_at": "2026-12-29T06:12:26Z",
       "latest_release": null,
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "yuwen-cool/yuwen-publish-precheck": {
       "canonical_repo": "yuwen-cool/yuwen-publish-precheck",
       "url": "https://github.com/yuwen-cool/yuwen-publish-precheck",
-      "stars": 854,
+      "stars": 855,
       "forks": 79,
       "archived": false,
       "disabled": false,
@@ -113,13 +113,13 @@
       "commits_30d": 0,
       "commits_90d": 2,
       "pushed_at": "2026-12-30T14:06:53Z",
-      "updated_at": "2026-12-30T12:40:16Z",
+      "updated_at": "2027-01-02T07:11:57Z",
       "latest_release": {
         "tagName": "v1.0.6",
         "publishedAt": "2026-09-16T05:45:06Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "yanhua1010/self-media-content-workflow": {
@@ -143,13 +143,13 @@
         "publishedAt": "2026-07-26T09:42:22Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "ScrapeCreators/social-media-research-skills": {
       "canonical_repo": "ScrapeCreators/social-media-research-skills",
       "url": "https://github.com/ScrapeCreators/social-media-research-skills",
-      "stars": 10547,
+      "stars": 10556,
       "forks": 426,
       "archived": false,
       "disabled": false,
@@ -161,16 +161,16 @@
       "commits_30d": 2,
       "commits_90d": 2,
       "pushed_at": "2026-12-11T22:12:35Z",
-      "updated_at": "2027-01-02T06:45:23Z",
+      "updated_at": "2027-01-02T09:05:33Z",
       "latest_release": null,
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Panniantong/Agent-Reach": {
       "canonical_repo": "Panniantong/Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 132343,
-      "forks": 11882,
+      "stars": 132396,
+      "forks": 11891,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -181,19 +181,19 @@
       "commits_30d": 46,
       "commits_90d": 221,
       "pushed_at": "2026-12-28T09:25:09Z",
-      "updated_at": "2027-01-02T07:04:35Z",
+      "updated_at": "2027-01-02T09:29:02Z",
       "latest_release": {
         "tagName": "v1.6.3",
         "publishedAt": "2026-12-22T08:48:39Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "dgtlmoon/changedetection.io": {
       "canonical_repo": "dgtlmoon/changedetection.io",
       "url": "https://github.com/dgtlmoon/changedetection.io",
-      "stars": 36812,
+      "stars": 36814,
       "forks": 2389,
       "archived": false,
       "disabled": false,
@@ -205,19 +205,19 @@
       "commits_30d": 202,
       "commits_90d": 511,
       "pushed_at": "2027-01-01T21:23:49Z",
-      "updated_at": "2027-01-02T05:55:37Z",
+      "updated_at": "2027-01-02T08:39:04Z",
       "latest_release": {
         "tagName": "0.71.5",
         "publishedAt": "2026-12-22T16:03:38Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Evil0ctal/Douyin_TikTok_Download_API": {
       "canonical_repo": "Evil0ctal/Douyin_TikTok_Download_API",
       "url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
-      "stars": 22242,
+      "stars": 22244,
       "forks": 3090,
       "archived": false,
       "disabled": false,
@@ -229,19 +229,19 @@
       "commits_30d": 42,
       "commits_90d": 307,
       "pushed_at": "2027-01-01T00:53:16Z",
-      "updated_at": "2027-01-02T05:09:28Z",
+      "updated_at": "2027-01-02T08:01:21Z",
       "latest_release": {
         "tagName": "v5.2.1",
         "publishedAt": "2026-12-25T16:30:54Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "ZJU-REAL/Easel": {
       "canonical_repo": "ZJU-REAL/Easel",
       "url": "https://github.com/ZJU-REAL/Easel",
-      "stars": 5714,
+      "stars": 5715,
       "forks": 937,
       "archived": false,
       "disabled": false,
@@ -253,20 +253,20 @@
       "commits_30d": 25,
       "commits_90d": 293,
       "pushed_at": "2026-12-21T08:52:00Z",
-      "updated_at": "2027-01-02T04:26:35Z",
+      "updated_at": "2027-01-02T07:09:34Z",
       "latest_release": {
         "tagName": "v0.3.0",
         "publishedAt": "2026-10-12T09:54:49Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "mvanhorn/last30days-skill": {
       "canonical_repo": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "stars": 89394,
-      "forks": 7988,
+      "stars": 89411,
+      "forks": 7991,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -277,13 +277,13 @@
       "commits_30d": 243,
       "commits_90d": 692,
       "pushed_at": "2027-01-02T06:25:40Z",
-      "updated_at": "2027-01-02T07:01:09Z",
+      "updated_at": "2027-01-02T09:10:25Z",
       "latest_release": {
         "tagName": "v5.1.2",
         "publishedAt": "2026-12-21T14:23:19Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "ericciarla/trendFinder": {
@@ -303,7 +303,7 @@
       "pushed_at": "2025-02-17T00:10:52Z",
       "updated_at": "2027-01-02T05:43:50Z",
       "latest_release": null,
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "JoeanAmier/XHS-Downloader": {
@@ -327,14 +327,14 @@
         "publishedAt": "2026-12-06T02:40:12Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "yikart/AiToEarn": {
       "canonical_repo": "yikart/AiToEarn",
       "url": "https://github.com/yikart/AiToEarn",
-      "stars": 31507,
-      "forks": 5467,
+      "stars": 31512,
+      "forks": 5468,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -345,19 +345,19 @@
       "commits_30d": 33,
       "commits_90d": 88,
       "pushed_at": "2026-12-31T06:30:43Z",
-      "updated_at": "2027-01-02T06:56:33Z",
+      "updated_at": "2027-01-02T09:19:18Z",
       "latest_release": {
         "tagName": "v2.5.0",
         "publishedAt": "2026-06-24T05:13:17Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "leaperone/MultiPost-Extension": {
       "canonical_repo": "leaperone/MultiPost-Extension",
       "url": "https://github.com/leaperone/MultiPost-Extension",
-      "stars": 4046,
+      "stars": 4047,
       "forks": 478,
       "archived": false,
       "disabled": false,
@@ -369,44 +369,44 @@
       "commits_30d": 1,
       "commits_90d": 4,
       "pushed_at": "2026-12-31T08:03:20Z",
-      "updated_at": "2027-01-01T13:53:41Z",
+      "updated_at": "2027-01-02T08:59:37Z",
       "latest_release": {
         "tagName": "extension-v1.5.0",
         "publishedAt": "2026-09-28T03:45:03Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "gitroomhq/postiz-app": {
       "canonical_repo": "gitroomhq/postiz-app",
       "url": "https://github.com/gitroomhq/postiz-app",
-      "stars": 45014,
+      "stars": 45018,
       "forks": 8764,
       "archived": false,
       "disabled": false,
       "license_spdx": "AGPL-3.0",
       "license_name": "GNU Affero General Public License v3.0",
       "default_branch": "main",
-      "head_sha": "f151345932751706e961ba712e6477d0e7c77c86",
-      "last_commit_at": "2027-01-01T09:35:42Z",
-      "commits_30d": 288,
-      "commits_90d": 868,
-      "pushed_at": "2027-01-01T10:05:43Z",
-      "updated_at": "2027-01-02T06:34:25Z",
+      "head_sha": "8d8be4a16db00d90f67dd8f9fad870961f4b25cd",
+      "last_commit_at": "2027-01-02T08:28:19Z",
+      "commits_30d": 296,
+      "commits_90d": 877,
+      "pushed_at": "2027-01-02T08:48:21Z",
+      "updated_at": "2027-01-02T09:32:11Z",
       "latest_release": {
         "tagName": "v2.33.0",
         "publishedAt": "2027-01-01T10:05:53Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "dreammis/social-auto-upload": {
       "canonical_repo": "dreammis/social-auto-upload",
       "url": "https://github.com/dreammis/social-auto-upload",
-      "stars": 17972,
-      "forks": 3036,
+      "stars": 17977,
+      "forks": 3037,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -417,13 +417,13 @@
       "commits_30d": 0,
       "commits_90d": 21,
       "pushed_at": "2026-11-27T03:07:43Z",
-      "updated_at": "2027-01-02T05:20:13Z",
+      "updated_at": "2027-01-02T09:23:31Z",
       "latest_release": {
         "tagName": "v1.0.0-skills.2",
         "publishedAt": "2026-10-22T18:15:56Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "BeatAPI/BeatGEO": {
@@ -443,14 +443,14 @@
       "pushed_at": "2026-12-30T17:17:20Z",
       "updated_at": "2027-01-01T16:07:56Z",
       "latest_release": null,
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "AgriciDaniel/claude-seo": {
       "canonical_repo": "AgriciDaniel/claude-seo",
       "url": "https://github.com/AgriciDaniel/claude-seo",
-      "stars": 37506,
-      "forks": 4931,
+      "stars": 37513,
+      "forks": 4933,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -461,13 +461,13 @@
       "commits_30d": 30,
       "commits_90d": 421,
       "pushed_at": "2027-01-01T12:59:20Z",
-      "updated_at": "2027-01-02T06:55:17Z",
+      "updated_at": "2027-01-02T09:02:45Z",
       "latest_release": {
         "tagName": "v3.0.1",
         "publishedAt": "2026-12-24T11:20:23Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "yaojingang/GEOInflow": {
@@ -483,11 +483,11 @@
       "head_sha": "dbcbf0e5c16e71c2f15ceff56440d49cdcf1e141",
       "last_commit_at": "2026-12-14T07:39:35Z",
       "commits_30d": 8,
-      "commits_90d": 487,
+      "commits_90d": 471,
       "pushed_at": "2026-12-14T07:39:38Z",
       "updated_at": "2027-01-02T02:45:42Z",
       "latest_release": null,
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "aigclink/geolook": {
@@ -511,7 +511,7 @@
         "publishedAt": "2026-08-08T13:28:57Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "goenning/google-indexing-script": {
@@ -535,7 +535,7 @@
         "publishedAt": "2024-07-08T17:45:26Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "yuzushi-dev/hermes-seo": {
@@ -559,7 +559,7 @@
         "publishedAt": "2026-10-22T15:51:55Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "garmeeh/next-seo": {
@@ -583,7 +583,7 @@
         "publishedAt": "2026-07-29T19:47:07Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Billionmail/BillionMail": {
@@ -601,19 +601,19 @@
       "commits_30d": 0,
       "commits_90d": 0,
       "pushed_at": "2026-06-11T06:44:04Z",
-      "updated_at": "2027-01-02T03:24:01Z",
+      "updated_at": "2027-01-02T09:01:58Z",
       "latest_release": {
         "tagName": "v4.9",
         "publishedAt": "2025-12-11T10:37:13Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "knadh/listmonk": {
       "canonical_repo": "knadh/listmonk",
       "url": "https://github.com/knadh/listmonk",
-      "stars": 24942,
+      "stars": 24945,
       "forks": 2954,
       "archived": false,
       "disabled": false,
@@ -622,22 +622,22 @@
       "default_branch": "master",
       "head_sha": "78932780f138a046de2ec185710ee477904b035b",
       "last_commit_at": "2026-12-31T18:48:57Z",
-      "commits_30d": 91,
+      "commits_30d": 90,
       "commits_90d": 423,
       "pushed_at": "2027-01-01T02:17:15Z",
-      "updated_at": "2027-01-02T03:48:04Z",
+      "updated_at": "2027-01-02T09:04:13Z",
       "latest_release": {
         "tagName": "nightly",
         "publishedAt": "2027-01-01T02:17:15Z",
         "isPrerelease": true
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "mautic/mautic": {
       "canonical_repo": "mautic/mautic",
       "url": "https://github.com/mautic/mautic",
-      "stars": 11315,
+      "stars": 11316,
       "forks": 3643,
       "archived": false,
       "disabled": false,
@@ -646,22 +646,22 @@
       "default_branch": "8.x",
       "head_sha": "d604f82cd38248c67e450b7ff54174a698a8c5d8",
       "last_commit_at": "2027-01-01T19:35:09Z",
-      "commits_30d": 951,
-      "commits_90d": 4749,
-      "pushed_at": "2027-01-02T00:04:09Z",
-      "updated_at": "2027-01-02T00:45:09Z",
+      "commits_30d": 936,
+      "commits_90d": 4748,
+      "pushed_at": "2027-01-02T07:18:57Z",
+      "updated_at": "2027-01-02T09:09:38Z",
       "latest_release": {
         "tagName": "7.3.0",
         "publishedAt": "2026-12-10T10:19:13Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "twentyhq/twenty": {
       "canonical_repo": "twentyhq/twenty",
       "url": "https://github.com/twentyhq/twenty",
-      "stars": 63055,
+      "stars": 63058,
       "forks": 10642,
       "archived": false,
       "disabled": false,
@@ -670,23 +670,23 @@
       "default_branch": "main",
       "head_sha": "53b3f77c968949762378a3594983f95cb565e622",
       "last_commit_at": "2027-01-01T22:22:36Z",
-      "commits_30d": 2012,
-      "commits_90d": 5487,
+      "commits_30d": 2000,
+      "commits_90d": 5485,
       "pushed_at": "2027-01-02T06:02:32Z",
-      "updated_at": "2027-01-02T06:07:24Z",
+      "updated_at": "2027-01-02T09:34:29Z",
       "latest_release": {
         "tagName": "twenty/v2.77.0",
         "publishedAt": "2026-12-30T13:48:42Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "dubinc/dub.link": {
       "canonical_repo": "dubinc/dub.link",
       "url": "https://github.com/dubinc/dub.link",
-      "stars": 25379,
-      "forks": 3450,
+      "stars": 25378,
+      "forks": 3451,
       "archived": false,
       "disabled": false,
       "license_spdx": "NOASSERTION",
@@ -697,9 +697,9 @@
       "commits_30d": 2,
       "commits_90d": 935,
       "pushed_at": "2026-12-26T06:46:31Z",
-      "updated_at": "2027-01-02T02:13:35Z",
+      "updated_at": "2027-01-02T08:19:35Z",
       "latest_release": null,
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "plausible/analytics": {
@@ -723,13 +723,13 @@
         "publishedAt": "2026-11-23T17:07:28Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "umami-software/umami": {
       "canonical_repo": "umami-software/umami",
       "url": "https://github.com/umami-software/umami",
-      "stars": 41192,
+      "stars": 41196,
       "forks": 9005,
       "archived": false,
       "disabled": false,
@@ -738,16 +738,16 @@
       "default_branch": "master",
       "head_sha": "5144ae1138a2d43e56389ce7f052315bcdac2579",
       "last_commit_at": "2027-01-01T22:33:02Z",
-      "commits_30d": 282,
+      "commits_30d": 281,
       "commits_90d": 673,
       "pushed_at": "2027-01-01T23:36:36Z",
-      "updated_at": "2027-01-02T06:24:19Z",
+      "updated_at": "2027-01-02T09:10:28Z",
       "latest_release": {
         "tagName": "v3.6.0",
         "publishedAt": "2027-01-01T23:36:36Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "beikeshop/beikeshop": {
@@ -771,14 +771,14 @@
         "publishedAt": "2026-12-15T03:35:19Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "vercel/commerce": {
       "canonical_repo": "vercel/commerce",
       "url": "https://github.com/vercel/commerce",
       "stars": 14298,
-      "forks": 5428,
+      "forks": 5427,
       "archived": true,
       "disabled": false,
       "license_spdx": "MIT",
@@ -795,7 +795,7 @@
         "publishedAt": "2023-04-18T01:49:47Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "pimcore/pimcore": {
@@ -810,7 +810,7 @@
       "default_branch": "2026.x",
       "head_sha": "4cc4489e4dbd24a4325a4b29210a99491a3c69ae",
       "last_commit_at": "2026-12-30T16:14:21Z",
-      "commits_30d": 127,
+      "commits_30d": 123,
       "commits_90d": 510,
       "pushed_at": "2027-01-01T14:35:41Z",
       "updated_at": "2026-12-30T12:55:43Z",
@@ -819,7 +819,7 @@
         "publishedAt": "2026-12-15T12:36:51Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "saleor/saleor": {
@@ -834,7 +834,7 @@
       "default_branch": "main",
       "head_sha": "30e96205b5ec2045a8f298aea62f831a296eecfe",
       "last_commit_at": "2026-12-22T08:34:45Z",
-      "commits_30d": 20,
+      "commits_30d": 18,
       "commits_90d": 73,
       "pushed_at": "2026-12-28T02:17:56Z",
       "updated_at": "2027-01-02T01:52:20Z",
@@ -843,7 +843,7 @@
         "publishedAt": "2026-12-18T13:48:31Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "woocommerce/woocommerce": {
@@ -858,7 +858,7 @@
       "default_branch": "trunk",
       "head_sha": "5b8edaafdcb4cb222b2a640e87f2f650d04b1a5c",
       "last_commit_at": "2027-01-02T05:31:46Z",
-      "commits_30d": 547,
+      "commits_30d": 545,
       "commits_90d": 1906,
       "pushed_at": "2027-01-02T05:52:10Z",
       "updated_at": "2027-01-02T06:12:00Z",
@@ -867,7 +867,7 @@
         "publishedAt": "2020-04-28T02:15:56Z",
         "isPrerelease": true
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "ALwrity/ALwrity": {
@@ -885,20 +885,20 @@
       "commits_30d": 0,
       "commits_90d": 21,
       "pushed_at": "2026-11-30T05:41:55Z",
-      "updated_at": "2026-12-31T14:00:08Z",
+      "updated_at": "2027-01-02T08:32:57Z",
       "latest_release": {
         "tagName": "v0.5.1",
         "publishedAt": "2026-06-05T06:46:02Z",
         "isPrerelease": true
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "nexu-io/openmotion": {
       "canonical_repo": "nexu-io/openmotion",
       "url": "https://github.com/nexu-io/openmotion",
-      "stars": 21979,
-      "forks": 2217,
+      "stars": 21991,
+      "forks": 2219,
       "archived": false,
       "disabled": false,
       "license_spdx": "Apache-2.0",
@@ -909,13 +909,13 @@
       "commits_30d": 54,
       "commits_90d": 955,
       "pushed_at": "2027-01-02T00:34:14Z",
-      "updated_at": "2027-01-02T06:39:06Z",
+      "updated_at": "2027-01-02T09:31:28Z",
       "latest_release": {
         "tagName": "v0.2.1",
         "publishedAt": "2026-11-21T10:30:45Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "YILS-LIN/short-video-factory": {
@@ -939,7 +939,7 @@
         "publishedAt": "2026-12-12T08:04:28Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "langchain-ai/social-media-agent": {
@@ -959,7 +959,7 @@
       "pushed_at": "2026-12-15T16:48:40Z",
       "updated_at": "2027-01-01T14:06:17Z",
       "latest_release": null,
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "naxiaoduo/1000UserGuide": {
@@ -979,7 +979,7 @@
       "pushed_at": "2026-11-19T12:53:54Z",
       "updated_at": "2027-01-02T05:56:56Z",
       "latest_release": null,
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Albert-Weasker/niubigeo": {
@@ -1003,7 +1003,7 @@
         "publishedAt": "2026-12-28T07:29:36Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "yaojingang/yao-geo-skills": {
@@ -1023,7 +1023,7 @@
       "pushed_at": "2026-12-16T13:41:34Z",
       "updated_at": "2027-01-01T09:15:27Z",
       "latest_release": null,
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "yaojingang/GEORank": {
@@ -1047,14 +1047,14 @@
         "publishedAt": "2026-07-15T22:00:22Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit": {
       "canonical_repo": "heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit",
       "url": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit",
-      "stars": 1727,
-      "forks": 1247,
+      "stars": 1729,
+      "forks": 1249,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -1065,16 +1065,16 @@
       "commits_30d": 0,
       "commits_90d": 18,
       "pushed_at": "2026-10-18T06:48:08Z",
-      "updated_at": "2027-01-02T05:36:38Z",
+      "updated_at": "2027-01-02T08:47:09Z",
       "latest_release": null,
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "woniuniuniu/dsh-media-desk": {
       "canonical_repo": "woniuniuniu/dsh-media-desk",
       "url": "https://github.com/woniuniuniu/dsh-media-desk",
       "stars": 2046,
-      "forks": 246,
+      "forks": 247,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -1091,14 +1091,14 @@
         "publishedAt": "2026-12-14T17:25:56Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "dansugc/reverse-engineer-marketing": {
       "canonical_repo": "dansugc/reverse-engineer-marketing",
       "url": "https://github.com/dansugc/reverse-engineer-marketing",
-      "stars": 1765,
-      "forks": 242,
+      "stars": 1766,
+      "forks": 243,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
@@ -1109,13 +1109,13 @@
       "commits_30d": 28,
       "commits_90d": 34,
       "pushed_at": "2026-12-14T05:40:57Z",
-      "updated_at": "2027-01-02T06:25:30Z",
+      "updated_at": "2027-01-02T08:50:41Z",
       "latest_release": {
         "tagName": "v0.2.0",
         "publishedAt": "2026-12-10T06:49:44Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "chainepic/gsc-bing-yandex-dashboard": {
@@ -1139,7 +1139,7 @@
         "publishedAt": "2026-10-11T04:03:00Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "KylonAI/self-driving-seo": {
@@ -1159,14 +1159,14 @@
       "pushed_at": "2026-12-31T01:54:33Z",
       "updated_at": "2026-12-30T01:49:48Z",
       "latest_release": null,
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "ethanplusai/sellbird": {
       "canonical_repo": "ethanplusai/sellbird",
       "url": "https://github.com/ethanplusai/sellbird",
-      "stars": 13471,
-      "forks": 2692,
+      "stars": 13478,
+      "forks": 2696,
       "archived": false,
       "disabled": false,
       "license_spdx": "AGPL-3.0",
@@ -1177,13 +1177,13 @@
       "commits_30d": 5,
       "commits_90d": 531,
       "pushed_at": "2027-01-01T05:32:43Z",
-      "updated_at": "2027-01-02T06:49:54Z",
+      "updated_at": "2027-01-02T09:32:51Z",
       "latest_release": {
         "tagName": "v0.5.0",
         "publishedAt": "2026-11-25T08:37:30Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "warmbly/warmbly": {
@@ -1198,16 +1198,16 @@
       "default_branch": "main",
       "head_sha": "a9d83ad944c2e2f27cf51ddb89e71445dc1207bd",
       "last_commit_at": "2027-01-02T06:43:52Z",
-      "commits_30d": 807,
-      "commits_90d": 2616,
-      "pushed_at": "2027-01-02T06:49:46Z",
+      "commits_30d": 806,
+      "commits_90d": 2601,
+      "pushed_at": "2027-01-02T09:29:48Z",
       "updated_at": "2027-01-01T21:50:17Z",
       "latest_release": {
         "tagName": "v1.0.4",
         "publishedAt": "2026-12-31T17:01:05Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "trypostit/trypost": {
@@ -1231,7 +1231,7 @@
         "publishedAt": "2026-12-21T20:12:59Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "saurabhsharma2u/search-console-mcp": {
@@ -1255,7 +1255,7 @@
         "publishedAt": "2026-12-25T00:09:44Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "dalroot/agentic-seo": {
@@ -1279,7 +1279,7 @@
         "publishedAt": "2026-09-22T21:12:06Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "reply-team/jason-ai": {
@@ -1303,13 +1303,13 @@
         "publishedAt": "2026-12-29T01:26:41Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "abhinavxd/libredesk": {
       "canonical_repo": "abhinavxd/libredesk",
       "url": "https://github.com/abhinavxd/libredesk",
-      "stars": 5939,
+      "stars": 5943,
       "forks": 564,
       "archived": false,
       "disabled": false,
@@ -1321,13 +1321,13 @@
       "commits_30d": 361,
       "commits_90d": 744,
       "pushed_at": "2027-01-01T07:32:57Z",
-      "updated_at": "2027-01-02T05:02:45Z",
+      "updated_at": "2027-01-02T09:33:19Z",
       "latest_release": {
         "tagName": "v2.11.0-rc.4",
         "publishedAt": "2026-12-23T18:26:25Z",
         "isPrerelease": true
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "postmill-ai/postmill-app": {
@@ -1342,7 +1342,7 @@
       "default_branch": "main",
       "head_sha": "00652c2b38404d7bbf201c2ac85c2fb65245335f",
       "last_commit_at": "2026-12-24T16:02:31Z",
-      "commits_30d": 8610,
+      "commits_30d": 8609,
       "commits_90d": 9498,
       "pushed_at": "2026-12-24T16:02:31Z",
       "updated_at": "2026-12-29T23:27:08Z",
@@ -1351,7 +1351,7 @@
         "publishedAt": "2026-12-20T17:13:24Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "Ratimon/openquok-monorepo": {
@@ -1375,7 +1375,7 @@
         "publishedAt": "2026-10-22T13:38:28Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "matomo-org/matomo": {
@@ -1399,7 +1399,7 @@
         "publishedAt": "2026-12-31T18:15:31Z",
         "isPrerelease": true
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "bzsasson/screaming-frog-mcp": {
@@ -1423,7 +1423,7 @@
         "publishedAt": "2026-12-16T10:53:43Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "NabilEarly/open-gtm": {
@@ -1443,31 +1443,31 @@
       "pushed_at": "2026-12-08T04:25:31Z",
       "updated_at": "2026-12-08T13:11:44Z",
       "latest_release": null,
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "sickn33/agentic-awesome-skills": {
       "canonical_repo": "sickn33/agentic-awesome-skills",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "stars": 56273,
-      "forks": 8082,
+      "stars": 56287,
+      "forks": 8084,
       "archived": false,
       "disabled": false,
       "license_spdx": "MIT",
       "license_name": "MIT License",
       "default_branch": "main",
-      "head_sha": "e3dec6c6717b981ea54ec075472056d8607c5414",
-      "last_commit_at": "2027-01-02T04:07:41Z",
-      "commits_30d": 336,
-      "commits_90d": 1006,
-      "pushed_at": "2027-01-02T04:07:44Z",
-      "updated_at": "2027-01-02T07:01:06Z",
+      "head_sha": "70f70d190cc92c457456610ccf219e73dacd30d0",
+      "last_commit_at": "2027-01-02T09:06:41Z",
+      "commits_30d": 337,
+      "commits_90d": 1005,
+      "pushed_at": "2027-01-02T09:06:43Z",
+      "updated_at": "2027-01-02T09:29:55Z",
       "latest_release": {
         "tagName": "v23.10.0",
         "publishedAt": "2027-01-02T03:26:38Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "kulwantnagi/emailkit": {
@@ -1487,7 +1487,7 @@
       "pushed_at": "2026-12-27T14:22:40Z",
       "updated_at": "2026-12-24T14:38:36Z",
       "latest_release": null,
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     },
     "sajaddp/sonjoo-seo-audit": {
@@ -1511,7 +1511,7 @@
         "publishedAt": "2026-12-31T09:49:09Z",
         "isPrerelease": false
       },
-      "collected_at": "2027-01-02T07:05:23+00:00",
+      "collected_at": "2027-01-02T09:37:02+00:00",
       "source": "https://api.github.com/graphql"
     }
   }

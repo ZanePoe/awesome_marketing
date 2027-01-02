@@ -9,7 +9,7 @@ Installable skill library with 3,967+ skills, including a 17-skill Marketing, SE
 
 - Category: Marketing Skills and agent workflows; Adjacent infrastructure.
 - Scope boundary: A general skill library rather than a marketing-only product. Original code is MIT, original writing is CC BY 4.0, and third-party skills remain under their own terms. Review each skill, platform, and agent runtime before installation or use.
-- Maintenance: Commits within the last 90 days; 336 commits in 30 days, 1006 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 337 commits in 30 days, 1005 commits in 90 days.
 - License: [MIT (code); CC BY 4.0 (original writing); third-party terms](https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/LICENSE); Composite/conditional license. The repository LICENSE is MIT. The README also states CC BY 4.0 for original writing and separate third-party terms, so check the specific skill before use.
 - Feature verified: 2026-12-26; [Source 1](https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/README.md#L9) · [Source 2](https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/README.md#L59) · [Source 3](https://github.com/sickn33/agentic-awesome-skills/blob/52ba43324506791ece6c93a3dbe6d335635eecb6/README.md#L243).
 
@@ -189,7 +189,7 @@ An open-source social scheduling and publishing platform with multi-platform acc
 
 - Category: Scheduling, publishing and distribution; Core candidate.
 - Scope boundary: Self-hosting needs a database, queue, OAuth apps and ongoing upgrades; platform API review and posting limits apply separately, and the hosted edition has paid terms.
-- Maintenance: Commits within the last 90 days; 288 commits in 30 days, 868 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 296 commits in 30 days, 877 commits in 90 days.
 - License: [AGPL-3.0](https://github.com/gitroomhq/postiz-app/blob/49b808b2309fa1d8d05d6697fa3aa433f01dc1d8/LICENSE); Open license verified. Repo LICENSE identified as AGPL-3.0; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/gitroomhq/postiz-app/blob/49b808b2309fa1d8d05d6697fa3aa433f01dc1d8/README.md#L20).
 
@@ -219,7 +219,7 @@ An open-source, AI-native social media management, design and scheduling platfor
 
 - Category: Scheduling, publishing and distribution; Core candidate.
 - Scope boundary: Self-hosting puts infrastructure under your control, but each social channel API, platform app keys and model vendors have separate terms; one-click OAuth is default only on the hosted service, and screenshots are official examples rather than a proven outcome.
-- Maintenance: Commits within the last 90 days; 8610 commits in 30 days, 9498 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 8609 commits in 30 days, 9498 commits in 90 days.
 - License: [AGPL-3.0](https://github.com/postmill-ai/postmill-app/blob/21505377e1fdb4560b26856d86c9ab19465953c4/LICENSE); Open license verified. Repo LICENSE identified as AGPL-3.0; network distribution carries AGPL duties, and social platform APIs, assets and model services have separate terms.
 - Feature verified: 2026-12-19; [Source 1](https://github.com/postmill-ai/postmill-app/blob/21505377e1fdb4560b26856d86c9ab19465953c4/README.md#L26) · [Source 2](https://github.com/postmill-ai/postmill-app/blob/21505377e1fdb4560b26856d86c9ab19465953c4/README.md#L28).
 
@@ -279,7 +279,7 @@ Self-hosted web and AI-crawler analytics for GEO: track visitors, AI-search cita
 
 - Category: SEO and generative-engine optimization; Core candidate.
 - Scope boundary: GEO metrics have no shared standard and AI answers change with model and time; self-hosting needs a database and collection pipeline, and data compliance stays with the deployer.
-- Maintenance: Commits within the last 90 days; 8 commits in 30 days, 487 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 8 commits in 30 days, 471 commits in 90 days.
 - License: [MIT](https://github.com/yaojingang/GEOInflow/blob/53fa631a075449a5fc4e0f996fcbef3d7fdec739/LICENSE); Open license verified. Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/yaojingang/GEOInflow/blob/53fa631a075449a5fc4e0f996fcbef3d7fdec739/README.md#L1).
 
@@ -419,7 +419,7 @@ An open-source CRM positioned as a Salesforce alternative, built for AI-assisted
 
 - Category: CRM, lifecycle and email; Core candidate.
 - Scope boundary: AGPL-3.0 plus commercial terms for files marked @license Enterprise and MIT for some packages; self-hosting needs Postgres/Redis operations, and email, calendar and AI features depend on external services.
-- Maintenance: Commits within the last 90 days; 2012 commits in 30 days, 5487 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 2000 commits in 30 days, 5485 commits in 90 days.
 - License: [AGPL-3.0 + commercial terms for Enterprise files + MIT packages](https://github.com/twentyhq/twenty/blob/991f0e5c8aa7e62e7bbc4b7e99f9c80493333e4b/LICENSE); Composite/conditional license. Licensed under AGPL-3.0, with commercial terms for files marked @license Enterprise and MIT for some packages; self-hosting and third-party services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/twentyhq/twenty/blob/991f0e5c8aa7e62e7bbc4b7e99f9c80493333e4b/README.md#L7).
 
@@ -429,7 +429,7 @@ A high-performance self-hosted newsletter and mailing-list manager shipped as a 
 
 - Category: CRM, lifecycle and email; Core candidate.
 - Scope boundary: Sending needs your own SMTP service and compliance with anti-spam law such as GDPR or CAN-SPAM; unsubscribe, domain authentication (SPF/DKIM/DMARC) and deliverability stay with the deployer.
-- Maintenance: Commits within the last 90 days; 91 commits in 30 days, 423 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 90 commits in 30 days, 423 commits in 90 days.
 - License: [AGPL-3.0](https://github.com/knadh/listmonk/blob/185b0a6fd2a939bb8590900f16f2e3aa7b2e0e48/LICENSE); Open license verified. Repo LICENSE identified as AGPL-3.0; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/knadh/listmonk/blob/185b0a6fd2a939bb8590900f16f2e3aa7b2e0e48/README.md#L5).
 
@@ -439,7 +439,7 @@ An open-source marketing automation platform for contacts, segments, email, land
 
 - Category: CRM, lifecycle and email; Core candidate.
 - Scope boundary: Self-hosting needs a LAMP stack, database and cron, with upgrade and plugin compatibility work; email compliance and CRM data governance stay with the deployer.
-- Maintenance: Commits within the last 90 days; 951 commits in 30 days, 4749 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 936 commits in 30 days, 4748 commits in 90 days.
 - License: [GPL-3.0-or-later](https://github.com/mautic/mautic/blob/6f990688d4fc852f8994666ea3ecf76c4cc6bf07/LICENSE.txt); Open license verified. LICENSE is GPL-3.0-or-later; plugins, themes and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/mautic/mautic/blob/6f990688d4fc852f8994666ea3ecf76c4cc6bf07/README.md#L4).
 
@@ -469,7 +469,7 @@ Open-source agentic cold email and warmup platform: a self-hosted B2B cold outre
 
 - Category: CRM, lifecycle and email; Core candidate.
 - Scope boundary: Automated sending and warmup must respect Gmail/Outlook-style anti-spam and rate policies, and aggressive warmup can get a domain throttled; self-hosting means running your own database and queue workers; you own sending-domain reputation, SPF/DKIM/DMARC and recipient opt-out duties. “Largest open source” is the author's claim and features are not independently tested here.
-- Maintenance: Commits within the last 90 days; 807 commits in 30 days, 2616 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 806 commits in 30 days, 2601 commits in 90 days.
 - License: [Apache-2.0](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/LICENSE); Open license verified. Repo LICENSE is Apache-2.0; mailbox provider APIs and third-party model services keep their own terms.
 - Feature verified: 2026-12-12; [Source 1](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L8) · [Source 2](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L36) · [Source 3](https://github.com/warmbly/warmbly/blob/2340a10072efa5f8b7828f1e260e3b34a02eaf01/README.md#L49).
 
@@ -509,7 +509,7 @@ A privacy-first web and product analytics platform for traffic, campaigns, behav
 
 - Category: Analytics, attribution and conversion; Core candidate.
 - Scope boundary: Self-hosting needs a database and upgrade operations; cookie/privacy compliance and retention policy stay with the deployer, and the cloud edition is paid.
-- Maintenance: Commits within the last 90 days; 282 commits in 30 days, 673 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 281 commits in 30 days, 673 commits in 90 days.
 - License: [MIT](https://github.com/umami-software/umami/blob/71b7be542490e6b7b342e4cf6873af592fbc1833/LICENSE); Open license verified. Repo LICENSE identified as MIT; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/umami-software/umami/blob/71b7be542490e6b7b342e4cf6873af592fbc1833/README.md#L5).
 
@@ -549,7 +549,7 @@ An open-source e-commerce plugin for WordPress covering products, orders, paymen
 
 - Category: Commerce, PIM and storefronts; Core candidate.
 - Scope boundary: It depends on WordPress hosting and the plugin/theme ecosystem, whose quality and licenses vary; payments, tax and PCI compliance stay with the site owner.
-- Maintenance: Commits within the last 90 days; 547 commits in 30 days, 1906 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 545 commits in 30 days, 1906 commits in 90 days.
 - License: [GPL-2.0](https://github.com/woocommerce/woocommerce/blob/509fbf87d4af05fbfdb734c388b3df9616e4b4b0/LICENSE); Open license verified. Repo LICENSE identified as GPL-2.0; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/woocommerce/woocommerce/blob/509fbf87d4af05fbfdb734c388b3df9616e4b4b0/README.md#L1).
 
@@ -559,7 +559,7 @@ An open-core PIM/MDM/CDP/DAM/DXP platform for product data and multi-channel exp
 
 - Category: Commerce, PIM and storefronts; Core candidate.
 - Scope boundary: POCL (Pimcore Open Core License) is not OSI open source; some enterprise features need a commercial license; self-hosting needs PHP/MySQL operations and data migration is costly.
-- Maintenance: Commits within the last 90 days; 127 commits in 30 days, 510 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 123 commits in 30 days, 510 commits in 90 days.
 - License: [POCL (Pimcore Open Core License)](https://github.com/pimcore/pimcore/blob/75b55ae5034366d4fe897cc4da1dd30774778a3f/LICENSE.md); Source-available, not OSI open source. LICENSE is POCL, an open-core rather than OSI open-source license; some enterprise features need a commercial license; third-party components and hosted services have their own terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/pimcore/pimcore/blob/75b55ae5034366d4fe897cc4da1dd30774778a3f/README.md#L29).
 
@@ -569,7 +569,7 @@ A high-performance, composable headless commerce API (Saleor Core).
 
 - Category: Commerce, PIM and storefronts; Core candidate.
 - Scope boundary: It is a backend API only, so front end, payments, shipping and search must be built or integrated; transaction compliance and payment terms apply separately, and the cloud edition is managed.
-- Maintenance: Commits within the last 90 days; 20 commits in 30 days, 73 commits in 90 days.
+- Maintenance: Commits within the last 90 days; 18 commits in 30 days, 73 commits in 90 days.
 - License: [BSD-3-Clause](https://github.com/saleor/saleor/blob/f2f4d44476e0237916c37ff3cffcda2e8b87af8e/LICENSE); Open license verified. Repo LICENSE identified as BSD-3-Clause; third-party dependencies, assets, data sources and hosted services have separate terms.
 - Feature verified: 2026-12-07; [Source 1](https://github.com/saleor/saleor/blob/f2f4d44476e0237916c37ff3cffcda2e8b87af8e/README.md#L16).
 
